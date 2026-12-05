@@ -14,8 +14,6 @@ lightgbm>=4.0
 optuna>=3.0
 torch>=2.0
 xgboost>=2.0
-# Optional Bayesian hierarchical model (models/bayesian_win_model.py)
-pymc>=5.0
 
 # Web scraping
 playwright>=1.40

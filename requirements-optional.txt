@@ -1,0 +1,5 @@
+# Optional extras kept out of requirements.txt so the CI workflows do not
+# install them. Install with: pip install -r requirements-optional.txt
+
+# Bayesian hierarchical win model (models/bayesian_win_model.py)
+pymc>=5.0
