@@ -1,4 +1,7 @@
-"""Optional Bayesian hierarchical win model. PyMC is required only to train it."""
+"""Optional Bayesian hierarchical win model. PyMC is required only to train it.
+
+Install the extra with: pip install -r requirements-optional.txt
+"""
 from __future__ import annotations
 import pandas as pd
 
