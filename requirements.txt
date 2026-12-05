@@ -28,6 +28,10 @@ pdfplumber>=0.10
 # Visualization
 plotly>=5.0
 
+# DFS optimization (utils/betting_tools.py integer program)
+# Pinned <4: PuLP 4 removes the LpVariable/PULP_CBC_CMD API used here.
+pulp>=2.8,<4
+
 # Database
 sqlalchemy>=2.0
 

@@ -1,7 +1,6 @@
 """Pricing, DFS, matchup, Pick 6, exposure, and season-simulation tools."""
 from __future__ import annotations
 from collections import defaultdict
-import itertools
 import math
 import numpy as np
 import pandas as pd
@@ -33,25 +32,104 @@ def each_way_expected_value(win_prob: float, top5_prob: float, win_odds: float, 
     return {"places": places, "win_ev": round(win_ev, 4), "place_ev": round(place_ev, 4), "each_way_ev": round(value, 4), "recommendation": "BET" if value > .05 else "PASS"}
 
 
-def optimize_golf_lineup(players: pd.DataFrame, captain: bool = False, salary_cap: int = 50_000) -> pd.DataFrame:
-    """Portable exhaustive DFS optimizer; avoids requiring a solver dependency."""
-    required = {"salary", "proj_dk_pts"}; missing = required - set(players.columns)
-    if missing: raise ValueError(f"Missing lineup columns: {sorted(missing)}")
-    if len(players) < 6: raise ValueError("At least six players are required.")
-    best, best_score = None, -math.inf
-    for selection in itertools.combinations(players.index, 6):
-        lineup = players.loc[list(selection)]
-        if not captain:
-            salary, score = lineup.salary.sum(), lineup.proj_dk_pts.sum()
-            if salary <= salary_cap and score > best_score: best, best_score = lineup.assign(slot="FLEX"), score
-        else:
-            for cap in selection:
-                salary = lineup.salary.sum() + .5 * players.at[cap, "salary"]
-                score = lineup.proj_dk_pts.sum() + .5 * players.at[cap, "proj_dk_pts"]
-                if salary <= salary_cap and score > best_score:
-                    result = lineup.assign(slot="FLEX").copy(); result.loc[cap, "slot"] = "Captain"; best, best_score = result, score
-    if best is None: raise ValueError("No lineup fits the salary cap.")
-    return best
+DK_GOLF_SALARY_CAP = 50_000
+DK_CAPTAIN_MULTIPLIER = 1.5
+DK_LINEUP_SIZE = 6
+
+
+def optimize_golf_lineup(
+    players: pd.DataFrame,
+    captain: bool = False,
+    salary_cap: int = DK_GOLF_SALARY_CAP,
+    captain_multiplier: float = DK_CAPTAIN_MULTIPLIER,
+) -> pd.DataFrame:
+    """Solve the optimal six-golfer DK lineup with an integer program.
+
+    An exhaustive search over C(n, 6) is intractable for a real field (a
+    150-player field is ~14 billion combinations), so this uses PuLP/CBC.
+    With ``captain`` the selected captain costs and scores 1.5x.
+    """
+    try:
+        import pulp
+    except ImportError as exc:  # pragma: no cover - dependency is declared
+        raise ImportError("Install pulp to optimize DFS lineups (pip install pulp).") from exc
+
+    required = {"salary", "proj_dk_pts"}
+    missing = required - set(players.columns)
+    if missing:
+        raise ValueError(f"Missing lineup columns: {sorted(missing)}")
+
+    frame = players.copy()
+    frame["salary"] = pd.to_numeric(frame["salary"], errors="coerce")
+    frame["proj_dk_pts"] = pd.to_numeric(frame["proj_dk_pts"], errors="coerce")
+    frame = frame.dropna(subset=["salary", "proj_dk_pts"])
+    if (frame["salary"] <= 0).any():
+        raise ValueError("Salaries must be positive.")
+    if len(frame) < DK_LINEUP_SIZE:
+        raise ValueError(f"At least {DK_LINEUP_SIZE} priced players are required.")
+
+    # Deterministic input order keeps CBC's tie-breaking stable.
+    frame = frame.sort_values(["proj_dk_pts", "salary"], ascending=[False, True]).reset_index(drop=True)
+    indices = list(frame.index)
+
+    problem = pulp.LpProblem("DFS_Golf", pulp.LpMaximize)
+    flex = {i: pulp.LpVariable(f"flex_{i}", cat="Binary") for i in indices}
+    objective = pulp.lpSum(frame.at[i, "proj_dk_pts"] * flex[i] for i in indices)
+    salary = pulp.lpSum(frame.at[i, "salary"] * flex[i] for i in indices)
+    cap = {}
+
+    if captain:
+        cap = {i: pulp.LpVariable(f"cap_{i}", cat="Binary") for i in indices}
+        objective += pulp.lpSum(captain_multiplier * frame.at[i, "proj_dk_pts"] * cap[i] for i in indices)
+        salary += pulp.lpSum(captain_multiplier * frame.at[i, "salary"] * cap[i] for i in indices)
+
+    problem += objective
+    problem += salary <= salary_cap
+
+    if captain:
+        problem += pulp.lpSum(cap.values()) == 1
+        problem += pulp.lpSum(flex.values()) == DK_LINEUP_SIZE - 1
+        for i in indices:
+            problem += cap[i] + flex[i] <= 1
+    else:
+        problem += pulp.lpSum(flex.values()) == DK_LINEUP_SIZE
+
+    problem.solve(pulp.PULP_CBC_CMD(msg=0))
+    if pulp.LpStatus[problem.status] != "Optimal":
+        raise ValueError("No lineup fits the salary cap.")
+
+    selected = sorted(
+        (i, "FLEX") for i in indices if pulp.value(flex[i]) > 0.5
+    )
+    if captain:
+        selected += [(i, "Captain") for i in indices if pulp.value(cap[i]) > 0.5]
+
+    rows = []
+    for i, slot in selected:
+        row = frame.loc[i].copy()
+        multiplier = captain_multiplier if slot == "Captain" else 1.0
+        row["slot"] = slot
+        row["salary_used"] = float(row["salary"]) * multiplier
+        row["points_used"] = float(row["proj_dk_pts"]) * multiplier
+        rows.append(row)
+
+    return pd.DataFrame(rows).sort_values("points_used", ascending=False).reset_index(drop=True)
+
+
+def project_dk_points(win_probability, base: float = 45.0, spread: float = 45.0) -> np.ndarray:
+    """Heuristic DK points projection from field win probabilities.
+
+    Maps each golfer's share of the top field probability onto
+    ``[base, base + spread]``. This is a documented placeholder until a
+    birdie/par scoring model exists; callers may supply ``proj_dk_pts``
+    directly to :func:`optimize_golf_lineup` instead.
+    """
+    from utils.probability import normalize_within_field
+
+    probabilities = normalize_within_field(win_probability)
+    peak = probabilities.max() if len(probabilities) else 0.0
+    share = probabilities / peak if peak > 0 else probabilities
+    return base + spread * np.sqrt(np.clip(share, 0.0, 1.0))
 
 
 FEDEX_POINTS = {1: 500, 2: 300, 3: 190, 4: 135, 5: 110, 6: 95, 7: 80, 8: 70, 9: 65, 10: 60}
