@@ -1326,6 +1326,15 @@ else:
     except Exception as e:
         st.error(f"Could not build odds comparison: {e}")
 
+# ── Extended product surfaces ────────────────────────────────────────────────
+try:
+    from utils.intelligence_hub import render_intelligence_hub
+    render_intelligence_hub(st, tournament, globals().get("predictions"))
+except Exception as exc:
+    # The primary prediction workflow must remain usable if an optional tool
+    # has incomplete upstream data.
+    st.caption(f"Tournament intelligence is unavailable: {exc}")
+
 # ── Footer ───────────────────────────────────────────────────────────────────
 
 # Include shared footer component if available
