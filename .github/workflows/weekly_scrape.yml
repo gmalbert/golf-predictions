@@ -52,6 +52,12 @@ jobs:
         env:
           PYTHONPATH: .
 
+      - name: Fit probability calibrator
+        run: python scripts/fit_calibrator.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true   # Calibration is optional; predictions still run
+
       # ── Predictions ──────────────────────────────────────────────────────
       - name: Generate predictions for next tournament
         run: python models/predict_upcoming.py --save
@@ -67,6 +73,7 @@ jobs:
             data_files/espn_with_extended_features.parquet
             data_files/espn_with_owgr_features.parquet
             models/saved_models/latest_predictions.csv
+            models/saved_models/winner_probability_calibrator.json
 
       # ── Upload artifacts ─────────────────────────────────────────────────
       - name: Upload latest predictions
