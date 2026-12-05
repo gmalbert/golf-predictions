@@ -14,11 +14,13 @@ Usage
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from pathlib import Path
 
 import pandas as pd
+import numpy as np
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,6 +36,7 @@ ESPN_LEADERBOARD_URL = (
 ESPN_SCHEDULE_URL = (
     "https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard"
 )
+TRAJECTORY_DIR = ROOT / "data_files" / "live_trajectories"
 
 
 def get_active_event_ids() -> list[dict]:
@@ -89,7 +92,35 @@ def get_leaderboard(event_id: str) -> pd.DataFrame:
 
 # ── Prediction refresh ───────────────────────────────────────────────────────
 
-def _refresh_predictions(leaderboard: pd.DataFrame, tournament_name: str) -> None:
+def update_live_probabilities(predictions: pd.DataFrame, leaderboard: pd.DataFrame) -> pd.DataFrame:
+    """Overlay position/score evidence on pre-event probabilities coherently."""
+    lb = leaderboard[["name", "position", "total_score", "thru"]].copy()
+    lb["name_key"] = lb["name"].str.strip().str.lower()
+    result = predictions.copy()
+    result["name_key"] = result["name"].str.strip().str.lower()
+    result = result.merge(lb, on="name_key", how="left", suffixes=("", "_live"))
+    score = pd.to_numeric(result["total_score"].astype(str).str.replace("E", "0").str.replace("+", "", regex=False), errors="coerce")
+    position = pd.to_numeric(result["position"].astype(str).str.extract(r"(\d+)")[0], errors="coerce")
+    score = score.fillna(score.median() if score.notna().any() else 0)
+    position = position.fillna(position.median() if position.notna().any() else len(result) / 2)
+    factor = np.exp(-.18 * (score - score.min()) - .025 * (position - 1))
+    result["live_win_probability"] = result["win_probability"] * factor
+    result["live_win_probability"] /= result["live_win_probability"].sum()
+    return result.sort_values("live_win_probability", ascending=False).reset_index(drop=True)
+
+
+def append_probability_trajectory(event_id: str, probabilities: pd.DataFrame) -> Path:
+    """Persist a compact per-update trajectory used by the live dashboard."""
+    TRAJECTORY_DIR.mkdir(parents=True, exist_ok=True)
+    path = TRAJECTORY_DIR / f"{event_id}.parquet"
+    snapshot = probabilities[["name", "live_win_probability"]].copy()
+    snapshot["captured_at"] = pd.Timestamp.now(tz="UTC")
+    existing = pd.read_parquet(path) if path.exists() else pd.DataFrame(columns=snapshot.columns)
+    pd.concat([existing, snapshot], ignore_index=True).to_parquet(path, index=False)
+    return path
+
+
+def _refresh_predictions(leaderboard: pd.DataFrame, tournament_name: str, event_id: str | None = None) -> None:
     """
     Merge current position info with player feature data and re-score.
     Prints updated top-10 win-probability ranking.
@@ -101,11 +132,9 @@ def _refresh_predictions(leaderboard: pd.DataFrame, tournament_name: str) -> Non
             print("[INFO] No model predictions available yet.")
             return
 
-        # Enrich with live position
-        lb = leaderboard[["name", "position", "total_score", "thru"]].copy()
-        lb["name_key"] = lb["name"].str.strip().str.lower()
-        preds["name_key"] = preds["name"].str.strip().str.lower()
-        merged = preds.merge(lb, on="name_key", how="left", suffixes=("", "_live"))
+        merged = update_live_probabilities(preds, leaderboard)
+        if event_id:
+            append_probability_trajectory(event_id, merged)
 
         print(
             f"\n{'Rank':<5} {'Player':<30} {'Win%':>7}  {'Pos':>5}  {'Score':>6}  {'Thru':>5}"
@@ -113,7 +142,7 @@ def _refresh_predictions(leaderboard: pd.DataFrame, tournament_name: str) -> Non
         print("─" * 65)
         for i, row in merged.head(15).iterrows():
             print(
-                f"{i+1:<5} {row['name']:<30} {row['win_probability']*100:>6.2f}%"
+                f"{i+1:<5} {row['name']:<30} {row['live_win_probability']*100:>6.2f}%"
                 f"  {str(row.get('position', '–')):>5}  "
                 f"{str(row.get('total_score', '–')):>6}  "
                 f"{str(row.get('thru', '–')):>5}"
@@ -155,7 +184,7 @@ def track_tournament(
         if leaderboard.empty:
             print("  No leaderboard data yet. Tournament may not have started.")
         else:
-            _refresh_predictions(leaderboard, tournament_name)
+            _refresh_predictions(leaderboard, tournament_name, event_id)
 
         if iteration < max_iters:
             print(f"\n  Next update in {interval_minutes} min …")

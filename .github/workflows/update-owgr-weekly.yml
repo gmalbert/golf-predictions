@@ -2,8 +2,8 @@ name: Update OWGR Rankings Weekly
 
 on:
   schedule:
-    # Run every Tuesday at 1 AM ET (6 AM UTC)
-    - cron: '0 6 * * 2'
+    # Run every Monday at 1 AM ET (6 AM UTC).
+    - cron: '0 6 * * 1'
   workflow_dispatch:  # Allow manual trigger
 
 jobs:

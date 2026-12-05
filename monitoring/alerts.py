@@ -24,6 +24,43 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+
+def detect_live_value_bet_alerts(
+    leaderboard: pd.DataFrame,
+    value_bets: pd.DataFrame,
+    low_round_threshold: int = 62,
+) -> list[str]:
+    """Return deduplicated, actionable lead/low-round alert messages.
+
+    The caller chooses delivery (Discord/email); no network request is made by
+    this pure detection function, making scheduled runs safe and testable.
+    """
+    if leaderboard.empty or value_bets.empty:
+        return []
+    value_names = set(value_bets.get("name", value_bets.get("player", pd.Series(dtype=str))).astype(str).str.casefold())
+    alerts: list[str] = []
+    for _, row in leaderboard.iterrows():
+        name = str(row.get("name", row.get("player", "")))
+        if name.casefold() not in value_names:
+            continue
+        position = str(row.get("position", ""))
+        if position in {"1", "T1", "1T"}:
+            alerts.append(f"🏌️ Value-bet player {name} has the lead.")
+        today = pd.to_numeric(pd.Series([row.get("today")]), errors="coerce").iloc[0]
+        if pd.notna(today) and today <= low_round_threshold:
+            alerts.append(f"🏌️ Value-bet player {name} is on a {int(today)} or better round.")
+    return list(dict.fromkeys(alerts))
+
+
+def send_live_value_bet_alerts(leaderboard: pd.DataFrame, value_bets: pd.DataFrame) -> list[str]:
+    """Dispatch each new live alert to configured channels and return the text."""
+    messages = detect_live_value_bet_alerts(leaderboard, value_bets)
+    for message in messages:
+        send_discord_alert(message)
+        subject = "Fairway Oracle — Live value-bet alert"
+        send_email_alert(subject, f"<html><body><p>{message}</p></body></html>")
+    return messages
+
 # ── Discord ───────────────────────────────────────────────────────────────────
 
 def send_discord_alert(
