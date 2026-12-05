@@ -1,0 +1,163 @@
+{
+  "generated_at": "2026-12-05T20:12:52.717173+00:00",
+  "events": [
+    {
+      "id": "401850982",
+      "name": "Hero World Challenge",
+      "status": "in",
+      "active": true
+    }
+  ],
+  "active": [
+    {
+      "id": "401850982",
+      "name": "Hero World Challenge"
+    }
+  ],
+  "leaderboards": {
+    "401850982": [
+      {
+        "name": "Cameron Young",
+        "position": "1",
+        "total_score": "-14",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Scottie Scheffler",
+        "position": "2",
+        "total_score": "-13",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Xander Schauffele",
+        "position": "3",
+        "total_score": "-12",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Sam Burns",
+        "position": "4",
+        "total_score": "-11",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Matt Fitzpatrick",
+        "position": "5",
+        "total_score": "-10",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "J.J. Spaun",
+        "position": "6",
+        "total_score": "-10",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Jacob Bridgeman",
+        "position": "7",
+        "total_score": "-9",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Si Woo Kim",
+        "position": "8",
+        "total_score": "-9",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Ryan Gerard",
+        "position": "9",
+        "total_score": "-8",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Michael Brennan",
+        "position": "10",
+        "total_score": "-7",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Keegan Bradley",
+        "position": "11",
+        "total_score": "-6",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Hideki Matsuyama",
+        "position": "12",
+        "total_score": "-6",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Rickie Fowler",
+        "position": "13",
+        "total_score": "-5",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Tom Kim",
+        "position": "14",
+        "total_score": "-4",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Sepp Straka",
+        "position": "15",
+        "total_score": "-4",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Chris Gotterup",
+        "position": "16",
+        "total_score": "-1",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Akshay Bhatia",
+        "position": "17",
+        "total_score": "E",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Robert MacIntyre",
+        "position": "18",
+        "total_score": "+3",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Tiger Woods",
+        "position": "19",
+        "total_score": "+9",
+        "thru": "",
+        "round": 0
+      },
+      {
+        "name": "Justin Thomas",
+        "position": "20",
+        "total_score": "+2",
+        "thru": "",
+        "round": 0
+      }
+    ]
+  },
+  "trajectories": {},
+  "error": null
+}

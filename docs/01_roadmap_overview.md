@@ -1,5 +1,7 @@
 # Fairway Oracle – Project Roadmap
 
+> **Status (2026):** the front end is now a static React site under `web/` hosted on Cloudflare Pages. References to Streamlit in this roadmap are historical.
+
 > **Goal:** Build a data-driven PGA tournament prediction system that provides
 > actionable betting insights using 5–10 years of historical data, modern ML
 > models, and a polished Streamlit front-end.

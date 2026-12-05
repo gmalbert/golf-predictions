@@ -47,6 +47,7 @@ def download_latest_owgr():
     
     # Check if we already have data for this week
     existing_file = Path('data_files/owgr_rankings.parquet')
+    latest_year, latest_week = 0, 0
     if existing_file.exists():
         existing = pd.read_parquet(existing_file)
         latest_year = existing['source_year'].max()
@@ -81,137 +82,67 @@ def download_latest_owgr():
             print(f"\n✅ Found existing PDF: {existing_pdf.name}")
             return existing_pdf
     
-    # Download only the current week
-    print(f"\n🌐 Downloading Week {week} PDF for {year}...")
-    
-    # Use Playwright to download just the latest ranking PDF
-    from playwright.sync_api import sync_playwright
-    
+    # Fetch the latest ranking PDF from the OWGR content API.  The public
+    # archive is a Next.js app; scraping its download buttons is brittle, but
+    # the Kontent.ai content API exposes the PDF asset URL directly.
+    print(f"\n🌐 Looking up the latest OWGR PDF for {year}...")
+    import re
+    import requests
+
+    kontent_url = "https://deliver.kontent.ai/00be6aeb-6ab1-00f0-f77a-4c8f38e69314/items"
+    params = {
+        "system.type": "archive_item",
+        "elements.published_date[gte]": f"{year}-01-01",
+        "elements.published_date[lt]": f"{year + 1}-01-01",
+        "depth": "6",
+        "limit": "100",
+    }
     try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            context = browser.new_context(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-            )
-            page = context.new_page()
-            
-            url = f"https://www.owgr.com/archive/{year}"
-            page.goto(url, wait_until="networkidle", timeout=30000)
-            
-            import time
-            time.sleep(2)
-            
-            # Close any modals
-            try:
-                cookie_buttons = page.query_selector_all("button:has-text('Accept'), button:has-text('OK'), button:has-text('Close')")
-                for btn in cookie_buttons[:1]:
-                    try:
-                        btn.click(timeout=2000)
-                        time.sleep(1)
-                        break
-                    except Exception:
-                        pass
-            except Exception:
-                pass
-            
-            # Select year in dropdown
-            try:
-                dropdown = page.query_selector("div.custom__select__control")
-                if dropdown:
-                    dropdown.click()
-                    time.sleep(1)
-                    year_option = page.query_selector(f"div[id*='react-select'][id*='option']:has-text('{year}')")
-                    if year_option:
-                        year_option.click()
-                        time.sleep(2)
-            except Exception:
-                pass
-            
-            # Wait for archive items
-            try:
-                page.wait_for_selector("a[href*='.pdf'], div.archivePageComponent", timeout=10000)
-                time.sleep(1)
-            except Exception:
-                pass
-            
-            # Get page HTML to see structure
-            html = page.content()
-            from bs4 import BeautifulSoup
-            soup = BeautifulSoup(html, 'html.parser')
-            
-            # Find all download buttons
-            download_buttons = page.query_selector_all("div.archiveItemComponent_download__ju9MG")
-            
-            if not download_buttons:
-                print("❌ No download buttons found")
-                browser.close()
-                return None
-            
-            print(f"   Found {len(download_buttons)} download buttons")
-            
-            # The page shows newest week first, and each week has 2 buttons (rankings + federation)
-            # We want the first button (rankings) of the first week
-            button = download_buttons[0]
-            
-            captured_url = []
-            def handle_response(response):
-                url = response.url
-                if '.pdf' in url.lower():
-                    # Capture any PDF response
-                    captured_url.append(url)
-                    print(f"   📄 Captured: {url.split('/')[-1][:50]}...")
-            
-            page.on("response", handle_response)
-            
-            print(f"   Clicking download button...")
-            button.scroll_into_view_if_needed()
-            time.sleep(0.5)
-            button.click(force=True, timeout=5000)
-            time.sleep(3)  # Wait longer for response
-            
-            page.remove_listener("response", handle_response)
-            
-            browser.close()
-            
-            if captured_url:
-                # Download the PDF
-                import requests
-                import urllib.parse
-                
-                pdf_url = captured_url[0]
-                
-                # Skip federation rankings - only get main OWGR rankings
-                if 'federation' in pdf_url.lower():
-                    print("   ⚠️  First button was Federation rankings, not main OWGR")
-                    print("      (This is expected - OWGR may not have published Week {week} yet)")
-                    return None
-                print(f"   📥 Downloading from: {pdf_url}")
-                
-                resp = requests.get(pdf_url, timeout=30)
-                if resp.status_code == 200:
-                    # Extract filename
-                    parsed_url = urllib.parse.urlparse(pdf_url)
-                    filename = parsed_url.path.split('/')[-1]
-                    filename = urllib.parse.unquote(filename)
-                    filename = filename.replace("/", "_").replace("\\", "_").replace(":", "-")
-                    filename = f"{year}_{filename}"
-                    
-                    filepath = pdf_dir / filename
-                    filepath.write_bytes(resp.content)
-                    file_size = len(resp.content) / 1024
-                    print(f"   ✓ Saved: {filename} ({file_size:.1f} KB)")
-                    return filepath
-                else:
-                    print(f"   ✗ Download failed ({resp.status_code})")
-                    return None
-            else:
-                print("   ❌ No PDF URL captured")
-                return None
-                
-    except Exception as e:
-        print(f"❌ Download error: {e}")
-        import traceback
-        traceback.print_exc()
+        response = requests.get(kontent_url, params=params, timeout=30)
+        response.raise_for_status()
+        items = response.json().get("items", [])
+    except Exception as exc:
+        print(f"❌ Could not query OWGR archive API: {exc}")
+        return None
+
+    items.sort(
+        key=lambda item: item.get("elements", {}).get("published_date", {}).get("value", ""),
+        reverse=True,
+    )
+    asset = None
+    for item in items:
+        candidates = item.get("elements", {}).get("download_rankings", {}).get("value") or []
+        if candidates and candidates[0].get("url"):
+            asset = candidates[0]
+            break
+
+    if not asset:
+        print("❌ No ranking PDF asset found in the OWGR archive")
+        return None
+
+    filename = asset.get("name") or asset["url"].split("/")[-1]
+    filename = filename.replace("/", "_").replace("\\", "_").replace(":", "-")
+    match = re.search(r"owgr(\d+)f(\d{4})", filename, re.IGNORECASE)
+    if match:
+        pdf_week, pdf_year = int(match.group(1)), int(match.group(2))
+        if pdf_year < latest_year or (pdf_year == latest_year and pdf_week <= latest_week):
+            print(f"\n✅ Latest PDF is Week {pdf_week} {pdf_year}; data already has Week {latest_week} {latest_year}")
+            return None
+
+    filepath = pdf_dir / f"{year}_{filename}"
+    if filepath.exists():
+        print(f"\n✅ Found existing PDF: {filepath.name}")
+        return filepath
+
+    print(f"\n🌐 Downloading {filename}...")
+    try:
+        pdf_response = requests.get(asset["url"], timeout=60)
+        pdf_response.raise_for_status()
+        filepath.write_bytes(pdf_response.content)
+        print(f"   ✓ Saved: {filepath.name} ({len(pdf_response.content) / 1024:.1f} KB)")
+        return filepath
+    except Exception as exc:
+        print(f"❌ Download error: {exc}")
         return None
 
 

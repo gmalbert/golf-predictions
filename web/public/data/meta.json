@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-05T20:12:56.489466+00:00",
+  "modelAvailable": true,
+  "oddsAvailable": true,
+  "featureFile": "espn_with_extended_features.parquet",
+  "data": {
+    "rows": 42531,
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "players": 1762
+  },
+  "predictions": {
+    "historical": 370,
+    "upcoming": 9
+  }
+}

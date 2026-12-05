@@ -1,5 +1,7 @@
 # 06 – Medium-Term Plan (3–9 Months)
 
+> **Status (2026):** the Streamlit front end has been replaced by a static React site under `web/`. Streamlit snippets in this historical plan are superseded by the React pages and `scripts/export_site_data.py`.
+
 > **Objective:** Level up from MVP to a robust, multi-model prediction system
 > with betting-aware evaluation, odds integration, and automated pipelines.
 

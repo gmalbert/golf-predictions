@@ -79,13 +79,20 @@ def get_leaderboard(event_id: str) -> pd.DataFrame:
     for event in data.get("events", []):
         for comp in event.get("competitions", []):
             for entry in comp.get("competitors", []):
-                athlete = entry.get("athlete", {})
+                athlete = entry.get("athlete", {}) or {}
+                status = entry.get("status") or {}
+                score = entry.get("score", "E")
+                if isinstance(score, dict):
+                    score = score.get("displayValue", "E")
+                position = (status.get("position") or {}).get("displayName", "") if isinstance(status, dict) else ""
+                if not position:
+                    position = str(entry.get("order", "") or "")
                 rows.append({
                     "name":        athlete.get("displayName", ""),
-                    "position":    entry.get("status", {}).get("position", {}).get("displayName", ""),
-                    "total_score": entry.get("score", {}).get("displayValue", "E"),
-                    "thru":        entry.get("status", {}).get("thru", ""),
-                    "round":       entry.get("status", {}).get("period", 0),
+                    "position":    position,
+                    "total_score": score or "E",
+                    "thru":        status.get("thru", "") if isinstance(status, dict) else "",
+                    "round":       status.get("period", 0) if isinstance(status, dict) else 0,
                 })
     return pd.DataFrame(rows)
 

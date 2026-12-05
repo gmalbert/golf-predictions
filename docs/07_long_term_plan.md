@@ -1,5 +1,7 @@
 # 07 – Long-Term Plan (9–18+ Months)
 
+> **Status (2026):** the Streamlit front end has been replaced by a static React site under `web/`, hosted on Cloudflare Pages. Streamlit/Docker snippets in this historical plan are superseded.
+
 > **Objective:** Evolve Fairway Oracle into a production-grade prediction
 > platform with deep learning, live data, automated betting analysis, and
 > potential monetisation paths.

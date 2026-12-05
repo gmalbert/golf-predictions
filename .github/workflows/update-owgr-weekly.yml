@@ -27,11 +27,6 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
       
-      - name: Install Playwright browsers
-        run: |
-          playwright install chromium
-          playwright install-deps chromium
-
       - name: Run linters & tests (quick)
         run: |
           pre-commit run --all-files || true
@@ -46,6 +41,11 @@ jobs:
           python tools/update_owgr_weekly.py
         env:
           PYTHONUNBUFFERED: 1
+
+      - name: Export static site data
+        run: python scripts/export_site_data.py
+        env:
+          PYTHONPATH: .
       
       - name: Check for changes
         id: check_changes
@@ -71,6 +71,7 @@ jobs:
           git add data_files/owgr_rankings_with_ids.parquet
           git add data_files/espn_with_owgr_features.parquet
           git add data_files/player_registry.parquet
+          git add web/public/data
           
           git commit -m "Update OWGR rankings - ${YEAR} Week ${WEEK}" || echo "No changes to commit"
           git push

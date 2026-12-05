@@ -48,7 +48,7 @@ python models/train_improved_model.py   # Train on valid features
 1. **models/train_improved_model.py** - Use espn_player_tournament_features.parquet
 2. **models/test_model_v2.py** - Use espn_player_tournament_features.parquet  
 3. **models/predict_tournament.py** - Use winner_predictor_v2.joblib
-4. **predictions.py** - Use correct data/model files
+4. **scripts/export_site_data.py** - Use correct data/model files
 
 ## Lessons Learned
 

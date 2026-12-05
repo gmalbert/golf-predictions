@@ -1,0 +1,2705 @@
+{
+  "generated_at": "2026-12-05T20:12:48.882946+00:00",
+  "historical": [
+    {
+      "key": "3m_open_2026",
+      "display": "3M Open (2026)",
+      "tournament": "3M Open",
+      "year": 2026,
+      "fieldSize": 144
+    },
+    {
+      "key": "3m_open_2025",
+      "display": "3M Open (2025)",
+      "tournament": "3M Open",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "3m_open_2024",
+      "display": "3M Open (2024)",
+      "tournament": "3M Open",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "3m_open_2023",
+      "display": "3M Open (2023)",
+      "tournament": "3M Open",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "3m_open_2022",
+      "display": "3M Open (2022)",
+      "tournament": "3M Open",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "3m_open_2021",
+      "display": "3M Open (2021)",
+      "tournament": "3M Open",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "3m_open_2020",
+      "display": "3M Open (2020)",
+      "tournament": "3M Open",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_american_express_2026",
+      "display": "The American Express (2026)",
+      "tournament": "The American Express",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_american_express_2025",
+      "display": "The American Express (2025)",
+      "tournament": "The American Express",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_american_express_2024",
+      "display": "The American Express (2024)",
+      "tournament": "The American Express",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_american_express_2023",
+      "display": "The American Express (2023)",
+      "tournament": "The American Express",
+      "year": 2023,
+      "fieldSize": 157
+    },
+    {
+      "key": "the_american_express_2022",
+      "display": "The American Express (2022)",
+      "tournament": "The American Express",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_american_express_2020",
+      "display": "The American Express (2020)",
+      "tournament": "The American Express",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2026",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2026)",
+      "tournament": "Arnold Palmer Invitational pres. by Mastercard",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2025",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2025)",
+      "tournament": "Arnold Palmer Invitational pres. by Mastercard",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2024",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2024)",
+      "tournament": "Arnold Palmer Invitational pres. by Mastercard",
+      "year": 2024,
+      "fieldSize": 69
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2023",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2023)",
+      "tournament": "Arnold Palmer Invitational pres. by Mastercard",
+      "year": 2023,
+      "fieldSize": 120
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2022",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2022)",
+      "tournament": "Arnold Palmer Invitational pres. by Mastercard",
+      "year": 2022,
+      "fieldSize": 120
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2020",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2020)",
+      "tournament": "Arnold Palmer Invitational Pres. By Mastercard",
+      "year": 2020,
+      "fieldSize": 121
+    },
+    {
+      "key": "arnold_palmer_invitational_pres_by_mastercard_2019",
+      "display": "Arnold Palmer Invitational PRES. By Mastercard (2019)",
+      "tournament": "Arnold Palmer Invitational Pres. By Mastercard",
+      "year": 2019,
+      "fieldSize": 123
+    },
+    {
+      "key": "arnold_palmer_invitational_presented_by_mastercard_2018",
+      "display": "Arnold Palmer Invitational Presented By Mastercard (2018)",
+      "tournament": "Arnold Palmer Invitational presented by Mastercard",
+      "year": 2018,
+      "fieldSize": 120
+    },
+    {
+      "key": "at_t_byron_nelson_2021",
+      "display": "AT&T Byron Nelson (2021)",
+      "tournament": "AT&T Byron Nelson",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "at_t_byron_nelson_2019",
+      "display": "AT&T Byron Nelson (2019)",
+      "tournament": "AT&T Byron Nelson",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2026",
+      "display": "AT&T Pebble Beach Pro-Am (2026)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2026,
+      "fieldSize": 80
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2025",
+      "display": "AT&T Pebble Beach Pro-Am (2025)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2025,
+      "fieldSize": 80
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2024",
+      "display": "AT&T Pebble Beach Pro-Am (2024)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2024,
+      "fieldSize": 80
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2023",
+      "display": "AT&T Pebble Beach Pro-Am (2023)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2022",
+      "display": "AT&T Pebble Beach Pro-Am (2022)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2021",
+      "display": "AT&T Pebble Beach Pro-Am (2021)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2020",
+      "display": "AT&T Pebble Beach Pro-Am (2020)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "at_t_pebble_beach_pro_am_2019",
+      "display": "AT&T Pebble Beach Pro-Am (2019)",
+      "tournament": "AT&T Pebble Beach Pro-Am",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "bank_of_utah_championship_2026",
+      "display": "Bank Of Utah Championship (2026)",
+      "tournament": "Bank of Utah Championship",
+      "year": 2026,
+      "fieldSize": 120
+    },
+    {
+      "key": "bank_of_utah_championship_2025",
+      "display": "Bank Of Utah Championship (2025)",
+      "tournament": "Bank of Utah Championship",
+      "year": 2025,
+      "fieldSize": 132
+    },
+    {
+      "key": "barbasol_championship_2023",
+      "display": "Barbasol Championship (2023)",
+      "tournament": "Barbasol Championship",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "barbasol_championship_2019",
+      "display": "Barbasol Championship (2019)",
+      "tournament": "Barbasol Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "barbasol_championship_2018",
+      "display": "Barbasol Championship (2018)",
+      "tournament": "Barbasol Championship",
+      "year": 2018,
+      "fieldSize": 132
+    },
+    {
+      "key": "barracuda_championship_2025",
+      "display": "Barracuda Championship (2025)",
+      "tournament": "Barracuda Championship",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "barracuda_championship_2024",
+      "display": "Barracuda Championship (2024)",
+      "tournament": "Barracuda Championship",
+      "year": 2024,
+      "fieldSize": 157
+    },
+    {
+      "key": "barracuda_championship_2023",
+      "display": "Barracuda Championship (2023)",
+      "tournament": "Barracuda Championship",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "barracuda_championship_2022",
+      "display": "Barracuda Championship (2022)",
+      "tournament": "Barracuda Championship",
+      "year": 2022,
+      "fieldSize": 158
+    },
+    {
+      "key": "barracuda_championship_2021",
+      "display": "Barracuda Championship (2021)",
+      "tournament": "Barracuda Championship",
+      "year": 2021,
+      "fieldSize": 66
+    },
+    {
+      "key": "barracuda_championship_2020",
+      "display": "Barracuda Championship (2020)",
+      "tournament": "Barracuda Championship",
+      "year": 2020,
+      "fieldSize": 78
+    },
+    {
+      "key": "barracuda_championship_2019",
+      "display": "Barracuda Championship (2019)",
+      "tournament": "Barracuda Championship",
+      "year": 2019,
+      "fieldSize": 63
+    },
+    {
+      "key": "baycurrent_classic_2026",
+      "display": "Baycurrent Classic (2026)",
+      "tournament": "Baycurrent Classic",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "baycurrent_classic_2025",
+      "display": "Baycurrent Classic (2025)",
+      "tournament": "Baycurrent Classic",
+      "year": 2025,
+      "fieldSize": 78
+    },
+    {
+      "key": "bermuda_championship_2019",
+      "display": "Bermuda Championship (2019)",
+      "tournament": "Bermuda Championship",
+      "year": 2019,
+      "fieldSize": 78
+    },
+    {
+      "key": "biltmore_championship_asheville_2026",
+      "display": "Biltmore Championship Asheville (2026)",
+      "tournament": "Biltmore Championship Asheville",
+      "year": 2026,
+      "fieldSize": 132
+    },
+    {
+      "key": "black_desert_championship_2024",
+      "display": "Black Desert Championship (2024)",
+      "tournament": "Black Desert Championship",
+      "year": 2024,
+      "fieldSize": 132
+    },
+    {
+      "key": "bmw_championship_2026",
+      "display": "Bmw Championship (2026)",
+      "tournament": "BMW Championship",
+      "year": 2026,
+      "fieldSize": 50
+    },
+    {
+      "key": "bmw_championship_2025",
+      "display": "Bmw Championship (2025)",
+      "tournament": "BMW Championship",
+      "year": 2025,
+      "fieldSize": 49
+    },
+    {
+      "key": "bmw_championship_2024",
+      "display": "Bmw Championship (2024)",
+      "tournament": "BMW Championship",
+      "year": 2024,
+      "fieldSize": 50
+    },
+    {
+      "key": "bmw_championship_2023",
+      "display": "Bmw Championship (2023)",
+      "tournament": "BMW Championship",
+      "year": 2023,
+      "fieldSize": 50
+    },
+    {
+      "key": "bmw_championship_2022",
+      "display": "Bmw Championship (2022)",
+      "tournament": "BMW Championship",
+      "year": 2022,
+      "fieldSize": 68
+    },
+    {
+      "key": "bmw_championship_2021",
+      "display": "Bmw Championship (2021)",
+      "tournament": "BMW Championship",
+      "year": 2021,
+      "fieldSize": 69
+    },
+    {
+      "key": "bmw_championship_2020",
+      "display": "Bmw Championship (2020)",
+      "tournament": "BMW Championship",
+      "year": 2020,
+      "fieldSize": 69
+    },
+    {
+      "key": "bmw_championship_2019",
+      "display": "Bmw Championship (2019)",
+      "tournament": "BMW Championship",
+      "year": 2019,
+      "fieldSize": 69
+    },
+    {
+      "key": "bmw_championship_2018",
+      "display": "Bmw Championship (2018)",
+      "tournament": "BMW Championship",
+      "year": 2018,
+      "fieldSize": 69
+    },
+    {
+      "key": "butterfield_bermuda_championship_2026",
+      "display": "Butterfield Bermuda Championship (2026)",
+      "tournament": "Butterfield Bermuda Championship",
+      "year": 2026,
+      "fieldSize": 120
+    },
+    {
+      "key": "butterfield_bermuda_championship_2025",
+      "display": "Butterfield Bermuda Championship (2025)",
+      "tournament": "Butterfield Bermuda Championship",
+      "year": 2025,
+      "fieldSize": 120
+    },
+    {
+      "key": "butterfield_bermuda_championship_2024",
+      "display": "Butterfield Bermuda Championship (2024)",
+      "tournament": "Butterfield Bermuda Championship",
+      "year": 2024,
+      "fieldSize": 120
+    },
+    {
+      "key": "butterfield_bermuda_championship_2023",
+      "display": "Butterfield Bermuda Championship (2023)",
+      "tournament": "Butterfield Bermuda Championship",
+      "year": 2023,
+      "fieldSize": 132
+    },
+    {
+      "key": "butterfield_bermuda_championship_2022",
+      "display": "Butterfield Bermuda Championship (2022)",
+      "tournament": "Butterfield Bermuda Championship",
+      "year": 2022,
+      "fieldSize": 132
+    },
+    {
+      "key": "butterfield_bermuda_championship_2021",
+      "display": "Butterfield Bermuda Championship (2021)",
+      "tournament": "Butterfield Bermuda Championship",
+      "year": 2021,
+      "fieldSize": 126
+    },
+    {
+      "key": "cadillac_championship_2026",
+      "display": "Cadillac Championship (2026)",
+      "tournament": "Cadillac Championship",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "careerbuilder_challenge_2018",
+      "display": "Careerbuilder Challenge (2018)",
+      "tournament": "CareerBuilder Challenge",
+      "year": 2018,
+      "fieldSize": 156
+    },
+    {
+      "key": "charles_schwab_challenge_2026",
+      "display": "Charles Schwab Challenge (2026)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2026,
+      "fieldSize": 132
+    },
+    {
+      "key": "charles_schwab_challenge_2025",
+      "display": "Charles Schwab Challenge (2025)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2025,
+      "fieldSize": 135
+    },
+    {
+      "key": "charles_schwab_challenge_2024",
+      "display": "Charles Schwab Challenge (2024)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2024,
+      "fieldSize": 132
+    },
+    {
+      "key": "charles_schwab_challenge_2023",
+      "display": "Charles Schwab Challenge (2023)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2023,
+      "fieldSize": 120
+    },
+    {
+      "key": "charles_schwab_challenge_2022",
+      "display": "Charles Schwab Challenge (2022)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2022,
+      "fieldSize": 120
+    },
+    {
+      "key": "charles_schwab_challenge_2020",
+      "display": "Charles Schwab Challenge (2020)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2020,
+      "fieldSize": 148
+    },
+    {
+      "key": "charles_schwab_challenge_2019",
+      "display": "Charles Schwab Challenge (2019)",
+      "tournament": "Charles Schwab Challenge",
+      "year": 2019,
+      "fieldSize": 122
+    },
+    {
+      "key": "cimb_classic_2018",
+      "display": "Cimb Classic (2018)",
+      "tournament": "CIMB Classic",
+      "year": 2018,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_cj_cup_nine_bridges_2019",
+      "display": "The CJ Cup @ Nine Bridges (2019)",
+      "tournament": "THE CJ CUP @ NINE BRIDGES",
+      "year": 2019,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_cj_cup_nine_bridges_2018",
+      "display": "The CJ Cup @ Nine Bridges (2018)",
+      "tournament": "THE CJ CUP @ NINE BRIDGES",
+      "year": 2018,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_cj_cup_shadow_creek_2020",
+      "display": "The CJ Cup @ Shadow Creek (2020)",
+      "tournament": "THE CJ CUP @ SHADOW CREEK",
+      "year": 2020,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_cj_cup_summit_2021",
+      "display": "The CJ Cup @ Summit (2021)",
+      "tournament": "THE CJ CUP @ SUMMIT",
+      "year": 2021,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_cj_cup_byron_nelson_2026",
+      "display": "The CJ Cup Byron Nelson (2026)",
+      "tournament": "THE CJ CUP Byron Nelson",
+      "year": 2026,
+      "fieldSize": 147
+    },
+    {
+      "key": "the_cj_cup_byron_nelson_2025",
+      "display": "The CJ Cup Byron Nelson (2025)",
+      "tournament": "THE CJ CUP Byron Nelson",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_cj_cup_byron_nelson_2024",
+      "display": "The CJ Cup Byron Nelson (2024)",
+      "tournament": "THE CJ CUP Byron Nelson",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_cj_cup_in_south_carolina_2022",
+      "display": "The CJ Cup In South Carolina (2022)",
+      "tournament": "THE CJ CUP in South Carolina",
+      "year": 2022,
+      "fieldSize": 78
+    },
+    {
+      "key": "cognizant_classic_2024",
+      "display": "Cognizant Classic (2024)",
+      "tournament": "Cognizant Classic",
+      "year": 2024,
+      "fieldSize": 144
+    },
+    {
+      "key": "cognizant_classic_in_the_palm_beaches_2026",
+      "display": "Cognizant Classic In The Palm Beaches (2026)",
+      "tournament": "Cognizant Classic in The Palm Beaches",
+      "year": 2026,
+      "fieldSize": 123
+    },
+    {
+      "key": "cognizant_classic_in_the_palm_beaches_2025",
+      "display": "Cognizant Classic In The Palm Beaches (2025)",
+      "tournament": "Cognizant Classic in The Palm Beaches",
+      "year": 2025,
+      "fieldSize": 144
+    },
+    {
+      "key": "corales_puntacana_championship_2026",
+      "display": "Corales Puntacana Championship (2026)",
+      "tournament": "Corales Puntacana Championship",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "corales_puntacana_championship_2025",
+      "display": "Corales Puntacana Championship (2025)",
+      "tournament": "Corales Puntacana Championship",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "corales_puntacana_championship_2024",
+      "display": "Corales Puntacana Championship (2024)",
+      "tournament": "Corales Puntacana Championship",
+      "year": 2024,
+      "fieldSize": 69
+    },
+    {
+      "key": "crypto_com_showdown_2024",
+      "display": "CRYPTO.COM Showdown (2024)",
+      "tournament": "Crypto.com Showdown",
+      "year": 2024,
+      "fieldSize": 1
+    },
+    {
+      "key": "dell_technologies_championship_2018",
+      "display": "Dell Technologies Championship (2018)",
+      "tournament": "Dell Technologies Championship",
+      "year": 2018,
+      "fieldSize": 98
+    },
+    {
+      "key": "desert_classic_2019",
+      "display": "Desert Classic (2019)",
+      "tournament": "Desert Classic",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "farmers_insurance_open_2026",
+      "display": "Farmers Insurance Open (2026)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2026,
+      "fieldSize": 147
+    },
+    {
+      "key": "farmers_insurance_open_2025",
+      "display": "Farmers Insurance Open (2025)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2025,
+      "fieldSize": 155
+    },
+    {
+      "key": "farmers_insurance_open_2024",
+      "display": "Farmers Insurance Open (2024)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "farmers_insurance_open_2023",
+      "display": "Farmers Insurance Open (2023)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "farmers_insurance_open_2021",
+      "display": "Farmers Insurance Open (2021)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "farmers_insurance_open_2020",
+      "display": "Farmers Insurance Open (2020)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "farmers_insurance_open_2019",
+      "display": "Farmers Insurance Open (2019)",
+      "tournament": "Farmers Insurance Open",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "fedex_st_jude_championship_2026",
+      "display": "Fedex ST. Jude Championship (2026)",
+      "tournament": "FedEx St. Jude Championship",
+      "year": 2026,
+      "fieldSize": 69
+    },
+    {
+      "key": "fedex_st_jude_championship_2025",
+      "display": "Fedex ST. Jude Championship (2025)",
+      "tournament": "FedEx St. Jude Championship",
+      "year": 2025,
+      "fieldSize": 69
+    },
+    {
+      "key": "fedex_st_jude_championship_2024",
+      "display": "Fedex ST. Jude Championship (2024)",
+      "tournament": "FedEx St. Jude Championship",
+      "year": 2024,
+      "fieldSize": 70
+    },
+    {
+      "key": "fedex_st_jude_championship_2023",
+      "display": "Fedex ST. Jude Championship (2023)",
+      "tournament": "FedEx St. Jude Championship",
+      "year": 2023,
+      "fieldSize": 70
+    },
+    {
+      "key": "fedex_st_jude_championship_2022",
+      "display": "Fedex ST. Jude Championship (2022)",
+      "tournament": "FedEx St. Jude Championship",
+      "year": 2022,
+      "fieldSize": 120
+    },
+    {
+      "key": "fedex_st_jude_classic_2018",
+      "display": "Fedex ST. Jude Classic (2018)",
+      "tournament": "FedEx St. Jude Classic",
+      "year": 2018,
+      "fieldSize": 156
+    },
+    {
+      "key": "fort_worth_invitational_2018",
+      "display": "Fort Worth Invitational (2018)",
+      "tournament": "Fort Worth Invitational",
+      "year": 2018,
+      "fieldSize": 121
+    },
+    {
+      "key": "fortinet_championship_2023",
+      "display": "Fortinet Championship (2023)",
+      "tournament": "Fortinet Championship",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_genesis_invitational_2026",
+      "display": "The Genesis Invitational (2026)",
+      "tournament": "The Genesis Invitational",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "the_genesis_invitational_2025",
+      "display": "The Genesis Invitational (2025)",
+      "tournament": "The Genesis Invitational",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "the_genesis_invitational_2024",
+      "display": "The Genesis Invitational (2024)",
+      "tournament": "The Genesis Invitational",
+      "year": 2024,
+      "fieldSize": 70
+    },
+    {
+      "key": "the_genesis_invitational_2023",
+      "display": "The Genesis Invitational (2023)",
+      "tournament": "The Genesis Invitational",
+      "year": 2023,
+      "fieldSize": 129
+    },
+    {
+      "key": "the_genesis_invitational_2022",
+      "display": "The Genesis Invitational (2022)",
+      "tournament": "The Genesis Invitational",
+      "year": 2022,
+      "fieldSize": 120
+    },
+    {
+      "key": "the_genesis_invitational_2021",
+      "display": "The Genesis Invitational (2021)",
+      "tournament": "The Genesis Invitational",
+      "year": 2021,
+      "fieldSize": 120
+    },
+    {
+      "key": "the_genesis_invitational_2020",
+      "display": "The Genesis Invitational (2020)",
+      "tournament": "The Genesis Invitational",
+      "year": 2020,
+      "fieldSize": 120
+    },
+    {
+      "key": "genesis_open_2019",
+      "display": "Genesis Open (2019)",
+      "tournament": "Genesis Open",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "genesis_scottish_open_2026",
+      "display": "Genesis Scottish Open (2026)",
+      "tournament": "Genesis Scottish Open",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "genesis_scottish_open_2025",
+      "display": "Genesis Scottish Open (2025)",
+      "tournament": "Genesis Scottish Open",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "genesis_scottish_open_2024",
+      "display": "Genesis Scottish Open (2024)",
+      "tournament": "Genesis Scottish Open",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "genesis_scottish_open_2023",
+      "display": "Genesis Scottish Open (2023)",
+      "tournament": "Genesis Scottish Open",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "genesis_scottish_open_2022",
+      "display": "Genesis Scottish Open (2022)",
+      "tournament": "Genesis Scottish Open",
+      "year": 2022,
+      "fieldSize": 160
+    },
+    {
+      "key": "good_good_championship_2026",
+      "display": "Good Good Championship (2026)",
+      "tournament": "Good Good Championship",
+      "year": 2026,
+      "fieldSize": 120
+    },
+    {
+      "key": "hero_world_challenge_2026",
+      "display": "Hero World Challenge (2026)",
+      "tournament": "Hero World Challenge",
+      "year": 2026,
+      "fieldSize": 20
+    },
+    {
+      "key": "hero_world_challenge_2025",
+      "display": "Hero World Challenge (2025)",
+      "tournament": "Hero World Challenge",
+      "year": 2025,
+      "fieldSize": 20
+    },
+    {
+      "key": "hero_world_challenge_2024",
+      "display": "Hero World Challenge (2024)",
+      "tournament": "Hero World Challenge",
+      "year": 2024,
+      "fieldSize": 20
+    },
+    {
+      "key": "hero_world_challenge_2023",
+      "display": "Hero World Challenge (2023)",
+      "tournament": "Hero World Challenge",
+      "year": 2023,
+      "fieldSize": 20
+    },
+    {
+      "key": "hero_world_challenge_2022",
+      "display": "Hero World Challenge (2022)",
+      "tournament": "Hero World Challenge",
+      "year": 2022,
+      "fieldSize": 20
+    },
+    {
+      "key": "hero_world_challenge_2021",
+      "display": "Hero World Challenge (2021)",
+      "tournament": "Hero World Challenge",
+      "year": 2021,
+      "fieldSize": 20
+    },
+    {
+      "key": "hero_world_challenge_2020",
+      "display": "Hero World Challenge (2020)",
+      "tournament": "Hero World Challenge",
+      "year": 2020,
+      "fieldSize": 132
+    },
+    {
+      "key": "hero_world_challenge_2019",
+      "display": "Hero World Challenge (2019)",
+      "tournament": "Hero World Challenge",
+      "year": 2019,
+      "fieldSize": 18
+    },
+    {
+      "key": "hero_world_challenge_2018",
+      "display": "Hero World Challenge (2018)",
+      "tournament": "Hero World Challenge",
+      "year": 2018,
+      "fieldSize": 18
+    },
+    {
+      "key": "the_honda_classic_2023",
+      "display": "The Honda Classic (2023)",
+      "tournament": "The Honda Classic",
+      "year": 2023,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_honda_classic_2022",
+      "display": "The Honda Classic (2022)",
+      "tournament": "The Honda Classic",
+      "year": 2022,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_honda_classic_2021",
+      "display": "The Honda Classic (2021)",
+      "tournament": "The Honda Classic",
+      "year": 2021,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_honda_classic_2020",
+      "display": "The Honda Classic (2020)",
+      "tournament": "The Honda Classic",
+      "year": 2020,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_honda_classic_2019",
+      "display": "The Honda Classic (2019)",
+      "tournament": "The Honda Classic",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "houston_open_2021",
+      "display": "Houston Open (2021)",
+      "tournament": "Houston Open",
+      "year": 2021,
+      "fieldSize": 132
+    },
+    {
+      "key": "houston_open_2019",
+      "display": "Houston Open (2019)",
+      "tournament": "Houston Open",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "houston_open_2018",
+      "display": "Houston Open (2018)",
+      "tournament": "Houston Open",
+      "year": 2018,
+      "fieldSize": 144
+    },
+    {
+      "key": "isco_championship_2026",
+      "display": "Isco Championship (2026)",
+      "tournament": "ISCO Championship",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "isco_championship_2025",
+      "display": "Isco Championship (2025)",
+      "tournament": "ISCO Championship",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "isco_championship_2024",
+      "display": "Isco Championship (2024)",
+      "tournament": "ISCO Championship",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "john_deere_classic_2026",
+      "display": "John Deere Classic (2026)",
+      "tournament": "John Deere Classic",
+      "year": 2026,
+      "fieldSize": 144
+    },
+    {
+      "key": "john_deere_classic_2025",
+      "display": "John Deere Classic (2025)",
+      "tournament": "John Deere Classic",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "john_deere_classic_2024",
+      "display": "John Deere Classic (2024)",
+      "tournament": "John Deere Classic",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "john_deere_classic_2023",
+      "display": "John Deere Classic (2023)",
+      "tournament": "John Deere Classic",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "john_deere_classic_2019",
+      "display": "John Deere Classic (2019)",
+      "tournament": "John Deere Classic",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "masters_tournament_2026",
+      "display": "Masters Tournament (2026)",
+      "tournament": "Masters Tournament",
+      "year": 2026,
+      "fieldSize": 91
+    },
+    {
+      "key": "masters_tournament_2025",
+      "display": "Masters Tournament (2025)",
+      "tournament": "Masters Tournament",
+      "year": 2025,
+      "fieldSize": 95
+    },
+    {
+      "key": "masters_tournament_2024",
+      "display": "Masters Tournament (2024)",
+      "tournament": "Masters Tournament",
+      "year": 2024,
+      "fieldSize": 89
+    },
+    {
+      "key": "masters_tournament_2023",
+      "display": "Masters Tournament (2023)",
+      "tournament": "Masters Tournament",
+      "year": 2023,
+      "fieldSize": 88
+    },
+    {
+      "key": "masters_tournament_2022",
+      "display": "Masters Tournament (2022)",
+      "tournament": "Masters Tournament",
+      "year": 2022,
+      "fieldSize": 91
+    },
+    {
+      "key": "2021_masters_tournament_2021",
+      "display": "Masters Tournament (2021)",
+      "tournament": "2021 Masters Tournament",
+      "year": 2021,
+      "fieldSize": 88
+    },
+    {
+      "key": "2020_masters_tournament_2020",
+      "display": "Masters Tournament (2020)",
+      "tournament": "2020 Masters Tournament",
+      "year": 2020,
+      "fieldSize": 92
+    },
+    {
+      "key": "2019_masters_tournament_2019",
+      "display": "Masters Tournament (2019)",
+      "tournament": "2019 Masters Tournament",
+      "year": 2019,
+      "fieldSize": 87
+    },
+    {
+      "key": "2018_masters_tournament_2018",
+      "display": "Masters Tournament (2018)",
+      "tournament": "2018 Masters Tournament",
+      "year": 2018,
+      "fieldSize": 87
+    },
+    {
+      "key": "the_match_2023",
+      "display": "The Match (2023)",
+      "tournament": "The Match",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_match_2022",
+      "display": "The Match (2022)",
+      "tournament": "The Match",
+      "year": 2022,
+      "fieldSize": 2
+    },
+    {
+      "key": "the_match_2021",
+      "display": "The Match (2021)",
+      "tournament": "The Match",
+      "year": 2021,
+      "fieldSize": 3
+    },
+    {
+      "key": "the_match_champions_for_change_2020",
+      "display": "The Match: Champions For Change (2020)",
+      "tournament": "The Match: Champions for Change",
+      "year": 2020,
+      "fieldSize": 1
+    },
+    {
+      "key": "the_match_champions_for_charity_2020",
+      "display": "The Match: Champions For Charity (2020)",
+      "tournament": "The Match: Champions for Charity",
+      "year": 2020,
+      "fieldSize": 1
+    },
+    {
+      "key": "mayakoba_golf_classic_2019",
+      "display": "Mayakoba Golf Classic (2019)",
+      "tournament": "Mayakoba Golf Classic",
+      "year": 2019,
+      "fieldSize": 132
+    },
+    {
+      "key": "mayakoba_golf_classic_presented_by_unifin_2020",
+      "display": "Mayakoba Golf Classic Presented By Unifin (2020)",
+      "tournament": "Mayakoba Golf Classic presented by UNIFIN",
+      "year": 2020,
+      "fieldSize": 132
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_nationwide_2021",
+      "display": "The Memorial Tournament PRES. By Nationwide (2021)",
+      "tournament": "the Memorial Tournament pres. by Nationwide",
+      "year": 2021,
+      "fieldSize": 120
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_nationwide_2019",
+      "display": "The Memorial Tournament PRES. By Nationwide (2019)",
+      "tournament": "the Memorial Tournament pres. by Nationwide",
+      "year": 2019,
+      "fieldSize": 120
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_workday_2026",
+      "display": "The Memorial Tournament PRES. By Workday (2026)",
+      "tournament": "the Memorial Tournament pres. by Workday",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_workday_2025",
+      "display": "The Memorial Tournament PRES. By Workday (2025)",
+      "tournament": "the Memorial Tournament pres. by Workday",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_workday_2024",
+      "display": "The Memorial Tournament PRES. By Workday (2024)",
+      "tournament": "the Memorial Tournament pres. by Workday",
+      "year": 2024,
+      "fieldSize": 73
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_workday_2023",
+      "display": "The Memorial Tournament PRES. By Workday (2023)",
+      "tournament": "The Memorial Tournament pres. by Workday",
+      "year": 2023,
+      "fieldSize": 120
+    },
+    {
+      "key": "the_memorial_tournament_pres_by_workday_2022",
+      "display": "The Memorial Tournament PRES. By Workday (2022)",
+      "tournament": "the Memorial Tournament pres. by Workday",
+      "year": 2022,
+      "fieldSize": 1
+    },
+    {
+      "key": "mexico_open_at_vidanta_2024",
+      "display": "Mexico Open At Vidanta (2024)",
+      "tournament": "Mexico Open at Vidanta",
+      "year": 2024,
+      "fieldSize": 132
+    },
+    {
+      "key": "mexico_open_at_vidantaworld_2025",
+      "display": "Mexico Open At Vidantaworld (2025)",
+      "tournament": "Mexico Open at VidantaWorld",
+      "year": 2025,
+      "fieldSize": 132
+    },
+    {
+      "key": "a_military_tribute_at_the_greenbrier_2019",
+      "display": "A Military Tribute At The Greenbrier (2019)",
+      "tournament": "A Military Tribute at The Greenbrier",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "myrtle_beach_classic_2024",
+      "display": "Myrtle Beach Classic (2024)",
+      "tournament": "Myrtle Beach Classic",
+      "year": 2024,
+      "fieldSize": 68
+    },
+    {
+      "key": "the_northern_trust_2021",
+      "display": "The Northern Trust (2021)",
+      "tournament": "THE NORTHERN TRUST",
+      "year": 2021,
+      "fieldSize": 123
+    },
+    {
+      "key": "the_northern_trust_2020",
+      "display": "The Northern Trust (2020)",
+      "tournament": "THE NORTHERN TRUST",
+      "year": 2020,
+      "fieldSize": 123
+    },
+    {
+      "key": "the_northern_trust_2019",
+      "display": "The Northern Trust (2019)",
+      "tournament": "THE NORTHERN TRUST",
+      "year": 2019,
+      "fieldSize": 121
+    },
+    {
+      "key": "the_northern_trust_2018",
+      "display": "The Northern Trust (2018)",
+      "tournament": "THE NORTHERN TRUST",
+      "year": 2018,
+      "fieldSize": 119
+    },
+    {
+      "key": "oneflight_myrtle_beach_classic_2026",
+      "display": "Oneflight Myrtle Beach Classic (2026)",
+      "tournament": "ONEflight Myrtle Beach Classic",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "oneflight_myrtle_beach_classic_2025",
+      "display": "Oneflight Myrtle Beach Classic (2025)",
+      "tournament": "ONEflight Myrtle Beach Classic",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "the_open_2026",
+      "display": "The Open (2026)",
+      "tournament": "The Open",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_open_2025",
+      "display": "The Open (2025)",
+      "tournament": "The Open",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_open_2024",
+      "display": "The Open (2024)",
+      "tournament": "The Open",
+      "year": 2024,
+      "fieldSize": 157
+    },
+    {
+      "key": "the_open_2023",
+      "display": "The Open (2023)",
+      "tournament": "The Open",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_open_2022",
+      "display": "The Open (2022)",
+      "tournament": "The Open",
+      "year": 2022,
+      "fieldSize": 158
+    },
+    {
+      "key": "the_open_championship_2019",
+      "display": "The Open Championship (2019)",
+      "tournament": "The Open Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2026",
+      "display": "PGA Championship (2026)",
+      "tournament": "PGA Championship",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2025",
+      "display": "PGA Championship (2025)",
+      "tournament": "PGA Championship",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2024",
+      "display": "PGA Championship (2024)",
+      "tournament": "PGA Championship",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2023",
+      "display": "PGA Championship (2023)",
+      "tournament": "PGA Championship",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2021",
+      "display": "PGA Championship (2021)",
+      "tournament": "PGA Championship",
+      "year": 2021,
+      "fieldSize": 157
+    },
+    {
+      "key": "pga_championship_2020",
+      "display": "PGA Championship (2020)",
+      "tournament": "PGA Championship",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2019",
+      "display": "PGA Championship (2019)",
+      "tournament": "PGA Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_championship_2018",
+      "display": "PGA Championship (2018)",
+      "tournament": "PGA Championship",
+      "year": 2018,
+      "fieldSize": 156
+    },
+    {
+      "key": "pga_tour_q_school_presented_by_korn_ferry_2025",
+      "display": "PGA Tour Q-School Presented By Korn Ferry (2025)",
+      "tournament": "PGA TOUR Q-School presented by Korn Ferry",
+      "year": 2025,
+      "fieldSize": 174
+    },
+    {
+      "key": "pga_tour_q_school_presented_by_korn_ferry_2024",
+      "display": "PGA Tour Q-School Presented By Korn Ferry (2024)",
+      "tournament": "PGA TOUR Q-School presented by Korn Ferry",
+      "year": 2024,
+      "fieldSize": 170
+    },
+    {
+      "key": "pga_tour_q_school_presented_by_korn_ferry_2023",
+      "display": "PGA Tour Q-School Presented By Korn Ferry (2023)",
+      "tournament": "PGA TOUR Q-School presented by Korn Ferry",
+      "year": 2023,
+      "fieldSize": 165
+    },
+    {
+      "key": "the_players_championship_2026",
+      "display": "The Players Championship (2026)",
+      "tournament": "THE PLAYERS Championship",
+      "year": 2026,
+      "fieldSize": 123
+    },
+    {
+      "key": "the_players_championship_2025",
+      "display": "The Players Championship (2025)",
+      "tournament": "THE PLAYERS Championship",
+      "year": 2025,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_players_championship_2024",
+      "display": "The Players Championship (2024)",
+      "tournament": "THE PLAYERS Championship",
+      "year": 2024,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_players_championship_2023",
+      "display": "The Players Championship (2023)",
+      "tournament": "THE PLAYERS Championship",
+      "year": 2023,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_players_championship_2021",
+      "display": "The Players Championship (2021)",
+      "tournament": "THE PLAYERS Championship",
+      "year": 2021,
+      "fieldSize": 154
+    },
+    {
+      "key": "the_players_championship_2019",
+      "display": "The Players Championship (2019)",
+      "tournament": "THE PLAYERS Championship",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "the_players_championship_2018",
+      "display": "The Players Championship (2018)",
+      "tournament": "The Players Championship",
+      "year": 2018,
+      "fieldSize": 144
+    },
+    {
+      "key": "presidents_cup_2026",
+      "display": "Presidents Cup (2026)",
+      "tournament": "Presidents Cup",
+      "year": 2026,
+      "fieldSize": 1
+    },
+    {
+      "key": "presidents_cup_2024",
+      "display": "Presidents Cup (2024)",
+      "tournament": "Presidents Cup",
+      "year": 2024,
+      "fieldSize": 1
+    },
+    {
+      "key": "presidents_cup_2022",
+      "display": "Presidents Cup (2022)",
+      "tournament": "Presidents Cup",
+      "year": 2022,
+      "fieldSize": 1
+    },
+    {
+      "key": "presidents_cup_2019",
+      "display": "Presidents Cup (2019)",
+      "tournament": "Presidents Cup",
+      "year": 2019,
+      "fieldSize": 1
+    },
+    {
+      "key": "procore_championship_2025",
+      "display": "Procore Championship (2025)",
+      "tournament": "Procore Championship",
+      "year": 2025,
+      "fieldSize": 144
+    },
+    {
+      "key": "procore_championship_2024",
+      "display": "Procore Championship (2024)",
+      "tournament": "Procore Championship",
+      "year": 2024,
+      "fieldSize": 144
+    },
+    {
+      "key": "puerto_rico_open_2026",
+      "display": "Puerto Rico Open (2026)",
+      "tournament": "Puerto Rico Open",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "puerto_rico_open_2025",
+      "display": "Puerto Rico Open (2025)",
+      "tournament": "Puerto Rico Open",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "puerto_rico_open_2024",
+      "display": "Puerto Rico Open (2024)",
+      "tournament": "Puerto Rico Open",
+      "year": 2024,
+      "fieldSize": 69
+    },
+    {
+      "key": "puerto_rico_open_2023",
+      "display": "Puerto Rico Open (2023)",
+      "tournament": "Puerto Rico Open",
+      "year": 2023,
+      "fieldSize": 120
+    },
+    {
+      "key": "puerto_rico_open_2022",
+      "display": "Puerto Rico Open (2022)",
+      "tournament": "Puerto Rico Open",
+      "year": 2022,
+      "fieldSize": 120
+    },
+    {
+      "key": "puerto_rico_open_2021",
+      "display": "Puerto Rico Open (2021)",
+      "tournament": "Puerto Rico Open",
+      "year": 2021,
+      "fieldSize": 72
+    },
+    {
+      "key": "puerto_rico_open_2020",
+      "display": "Puerto Rico Open (2020)",
+      "tournament": "Puerto Rico Open",
+      "year": 2020,
+      "fieldSize": 120
+    },
+    {
+      "key": "puerto_rico_open_2019",
+      "display": "Puerto Rico Open (2019)",
+      "tournament": "Puerto Rico Open",
+      "year": 2019,
+      "fieldSize": 132
+    },
+    {
+      "key": "quicken_loans_national_2018",
+      "display": "Quicken Loans National (2018)",
+      "tournament": "Quicken Loans National",
+      "year": 2018,
+      "fieldSize": 120
+    },
+    {
+      "key": "rbc_canadian_open_2026",
+      "display": "RBC Canadian Open (2026)",
+      "tournament": "RBC Canadian Open",
+      "year": 2026,
+      "fieldSize": 147
+    },
+    {
+      "key": "rbc_canadian_open_2025",
+      "display": "RBC Canadian Open (2025)",
+      "tournament": "RBC Canadian Open",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "rbc_canadian_open_2024",
+      "display": "RBC Canadian Open (2024)",
+      "tournament": "RBC Canadian Open",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "rbc_canadian_open_2023",
+      "display": "RBC Canadian Open (2023)",
+      "tournament": "RBC Canadian Open",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "rbc_canadian_open_2022",
+      "display": "RBC Canadian Open (2022)",
+      "tournament": "RBC Canadian Open",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "rbc_canadian_open_2020",
+      "display": "RBC Canadian Open (2020)",
+      "tournament": "RBC Canadian Open",
+      "year": 2020,
+      "fieldSize": 148
+    },
+    {
+      "key": "rbc_canadian_open_2019",
+      "display": "RBC Canadian Open (2019)",
+      "tournament": "RBC Canadian Open",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "rbc_heritage_2026",
+      "display": "RBC Heritage (2026)",
+      "tournament": "RBC Heritage",
+      "year": 2026,
+      "fieldSize": 82
+    },
+    {
+      "key": "rbc_heritage_2025",
+      "display": "RBC Heritage (2025)",
+      "tournament": "RBC Heritage",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "rbc_heritage_2024",
+      "display": "RBC Heritage (2024)",
+      "tournament": "RBC Heritage",
+      "year": 2024,
+      "fieldSize": 69
+    },
+    {
+      "key": "rbc_heritage_2023",
+      "display": "RBC Heritage (2023)",
+      "tournament": "RBC Heritage",
+      "year": 2023,
+      "fieldSize": 143
+    },
+    {
+      "key": "rbc_heritage_2022",
+      "display": "RBC Heritage (2022)",
+      "tournament": "RBC Heritage",
+      "year": 2022,
+      "fieldSize": 132
+    },
+    {
+      "key": "rbc_heritage_2021",
+      "display": "RBC Heritage (2021)",
+      "tournament": "RBC Heritage",
+      "year": 2021,
+      "fieldSize": 134
+    },
+    {
+      "key": "rbc_heritage_2020",
+      "display": "RBC Heritage (2020)",
+      "tournament": "RBC Heritage",
+      "year": 2020,
+      "fieldSize": 151
+    },
+    {
+      "key": "rbc_heritage_2019",
+      "display": "RBC Heritage (2019)",
+      "tournament": "RBC Heritage",
+      "year": 2019,
+      "fieldSize": 132
+    },
+    {
+      "key": "rbc_heritage_2018",
+      "display": "RBC Heritage (2018)",
+      "tournament": "RBC Heritage",
+      "year": 2018,
+      "fieldSize": 132
+    },
+    {
+      "key": "rocket_classic_2026",
+      "display": "Rocket Classic (2026)",
+      "tournament": "Rocket Classic",
+      "year": 2026,
+      "fieldSize": 147
+    },
+    {
+      "key": "rocket_classic_2025",
+      "display": "Rocket Classic (2025)",
+      "tournament": "Rocket Classic",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "rocket_mortgage_classic_2024",
+      "display": "Rocket Mortgage Classic (2024)",
+      "tournament": "Rocket Mortgage Classic",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "rocket_mortgage_classic_2023",
+      "display": "Rocket Mortgage Classic (2023)",
+      "tournament": "Rocket Mortgage Classic",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "rocket_mortgage_classic_2022",
+      "display": "Rocket Mortgage Classic (2022)",
+      "tournament": "Rocket Mortgage Classic",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "rocket_mortgage_classic_2021",
+      "display": "Rocket Mortgage Classic (2021)",
+      "tournament": "Rocket Mortgage Classic",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "rocket_mortgage_classic_2020",
+      "display": "Rocket Mortgage Classic (2020)",
+      "tournament": "Rocket Mortgage Classic",
+      "year": 2020,
+      "fieldSize": 157
+    },
+    {
+      "key": "rocket_mortgage_classic_2019",
+      "display": "Rocket Mortgage Classic (2019)",
+      "tournament": "Rocket Mortgage Classic",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_rsm_classic_2026",
+      "display": "The Rsm Classic (2026)",
+      "tournament": "The RSM Classic",
+      "year": 2026,
+      "fieldSize": 147
+    },
+    {
+      "key": "the_rsm_classic_2025",
+      "display": "The Rsm Classic (2025)",
+      "tournament": "The RSM Classic",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_rsm_classic_2024",
+      "display": "The Rsm Classic (2024)",
+      "tournament": "The RSM Classic",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_rsm_classic_2023",
+      "display": "The Rsm Classic (2023)",
+      "tournament": "The RSM Classic",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_rsm_classic_2021",
+      "display": "The Rsm Classic (2021)",
+      "tournament": "The RSM Classic",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_rsm_classic_2020",
+      "display": "The Rsm Classic (2020)",
+      "tournament": "The RSM Classic",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_rsm_classic_2019",
+      "display": "The Rsm Classic (2019)",
+      "tournament": "The RSM Classic",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "ryder_cup_2025",
+      "display": "Ryder Cup (2025)",
+      "tournament": "Ryder Cup",
+      "year": 2025,
+      "fieldSize": 1
+    },
+    {
+      "key": "ryder_cup_2023",
+      "display": "Ryder Cup (2023)",
+      "tournament": "Ryder Cup",
+      "year": 2023,
+      "fieldSize": 1
+    },
+    {
+      "key": "ryder_cup_2021",
+      "display": "Ryder Cup (2021)",
+      "tournament": "Ryder Cup",
+      "year": 2021,
+      "fieldSize": 1
+    },
+    {
+      "key": "ryder_cup_2018",
+      "display": "Ryder Cup (2018)",
+      "tournament": "Ryder Cup",
+      "year": 2018,
+      "fieldSize": 1
+    },
+    {
+      "key": "safeway_open_2020",
+      "display": "Safeway Open (2020)",
+      "tournament": "Safeway Open",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "safeway_open_2019",
+      "display": "Safeway Open (2019)",
+      "tournament": "Safeway Open",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "sanderson_farms_championship_2025",
+      "display": "Sanderson Farms Championship (2025)",
+      "tournament": "Sanderson Farms Championship",
+      "year": 2025,
+      "fieldSize": 132
+    },
+    {
+      "key": "sanderson_farms_championship_2024",
+      "display": "Sanderson Farms Championship (2024)",
+      "tournament": "Sanderson Farms Championship",
+      "year": 2024,
+      "fieldSize": 132
+    },
+    {
+      "key": "sanderson_farms_championship_2023",
+      "display": "Sanderson Farms Championship (2023)",
+      "tournament": "Sanderson Farms Championship",
+      "year": 2023,
+      "fieldSize": 144
+    },
+    {
+      "key": "sanderson_farms_championship_2022",
+      "display": "Sanderson Farms Championship (2022)",
+      "tournament": "Sanderson Farms Championship",
+      "year": 2022,
+      "fieldSize": 144
+    },
+    {
+      "key": "sanderson_farms_championship_2021",
+      "display": "Sanderson Farms Championship (2021)",
+      "tournament": "Sanderson Farms Championship",
+      "year": 2021,
+      "fieldSize": 144
+    },
+    {
+      "key": "sanderson_farms_championship_2019",
+      "display": "Sanderson Farms Championship (2019)",
+      "tournament": "Sanderson Farms Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "the_sentry_2025",
+      "display": "The Sentry (2025)",
+      "tournament": "The Sentry",
+      "year": 2025,
+      "fieldSize": 59
+    },
+    {
+      "key": "the_sentry_2024",
+      "display": "The Sentry (2024)",
+      "tournament": "The Sentry",
+      "year": 2024,
+      "fieldSize": 59
+    },
+    {
+      "key": "sentry_tournament_of_champions_2023",
+      "display": "Sentry Tournament Of Champions (2023)",
+      "tournament": "Sentry Tournament of Champions",
+      "year": 2023,
+      "fieldSize": 39
+    },
+    {
+      "key": "sentry_tournament_of_champions_2022",
+      "display": "Sentry Tournament Of Champions (2022)",
+      "tournament": "Sentry Tournament of Champions",
+      "year": 2022,
+      "fieldSize": 38
+    },
+    {
+      "key": "sentry_tournament_of_champions_2021",
+      "display": "Sentry Tournament Of Champions (2021)",
+      "tournament": "Sentry Tournament of Champions",
+      "year": 2021,
+      "fieldSize": 42
+    },
+    {
+      "key": "sentry_tournament_of_champions_2020",
+      "display": "Sentry Tournament Of Champions (2020)",
+      "tournament": "Sentry Tournament of Champions",
+      "year": 2020,
+      "fieldSize": 34
+    },
+    {
+      "key": "sentry_tournament_of_champions_2019",
+      "display": "Sentry Tournament Of Champions (2019)",
+      "tournament": "Sentry Tournament of Champions",
+      "year": 2019,
+      "fieldSize": 34
+    },
+    {
+      "key": "sentry_tournament_of_champions_2018",
+      "display": "Sentry Tournament Of Champions (2018)",
+      "tournament": "Sentry Tournament of Champions",
+      "year": 2018,
+      "fieldSize": 34
+    },
+    {
+      "key": "shriners_children_s_open_2024",
+      "display": "Shriners Children'S Open (2024)",
+      "tournament": "Shriners Children's Open",
+      "year": 2024,
+      "fieldSize": 132
+    },
+    {
+      "key": "shriners_children_s_open_2023",
+      "display": "Shriners Children'S Open (2023)",
+      "tournament": "Shriners Children's Open",
+      "year": 2023,
+      "fieldSize": 132
+    },
+    {
+      "key": "shriners_hospitals_for_children_open_2019",
+      "display": "Shriners Hospitals For Children Open (2019)",
+      "tournament": "Shriners Hospitals for Children Open",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "sony_open_in_hawaii_2026",
+      "display": "Sony Open In Hawaii (2026)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2026,
+      "fieldSize": 120
+    },
+    {
+      "key": "sony_open_in_hawaii_2025",
+      "display": "Sony Open In Hawaii (2025)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2025,
+      "fieldSize": 143
+    },
+    {
+      "key": "sony_open_in_hawaii_2024",
+      "display": "Sony Open In Hawaii (2024)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2024,
+      "fieldSize": 144
+    },
+    {
+      "key": "sony_open_in_hawaii_2023",
+      "display": "Sony Open In Hawaii (2023)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2023,
+      "fieldSize": 146
+    },
+    {
+      "key": "sony_open_in_hawaii_2022",
+      "display": "Sony Open In Hawaii (2022)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2022,
+      "fieldSize": 144
+    },
+    {
+      "key": "sony_open_in_hawaii_2021",
+      "display": "Sony Open In Hawaii (2021)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2021,
+      "fieldSize": 144
+    },
+    {
+      "key": "sony_open_in_hawaii_2020",
+      "display": "Sony Open In Hawaii (2020)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2020,
+      "fieldSize": 144
+    },
+    {
+      "key": "sony_open_in_hawaii_2019",
+      "display": "Sony Open In Hawaii (2019)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "sony_open_in_hawaii_2018",
+      "display": "Sony Open In Hawaii (2018)",
+      "tournament": "Sony Open in Hawaii",
+      "year": 2018,
+      "fieldSize": 144
+    },
+    {
+      "key": "texas_children_s_houston_open_2026",
+      "display": "Texas Children'S Houston Open (2026)",
+      "tournament": "Texas Children's Houston Open",
+      "year": 2026,
+      "fieldSize": 135
+    },
+    {
+      "key": "texas_children_s_houston_open_2025",
+      "display": "Texas Children'S Houston Open (2025)",
+      "tournament": "Texas Children's Houston Open",
+      "year": 2025,
+      "fieldSize": 153
+    },
+    {
+      "key": "texas_children_s_houston_open_2024",
+      "display": "Texas Children'S Houston Open (2024)",
+      "tournament": "Texas Children's Houston Open",
+      "year": 2024,
+      "fieldSize": 144
+    },
+    {
+      "key": "tour_championship_2026",
+      "display": "Tour Championship (2026)",
+      "tournament": "TOUR Championship",
+      "year": 2026,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2025",
+      "display": "Tour Championship (2025)",
+      "tournament": "TOUR Championship",
+      "year": 2025,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2024",
+      "display": "Tour Championship (2024)",
+      "tournament": "TOUR Championship",
+      "year": 2024,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2023",
+      "display": "Tour Championship (2023)",
+      "tournament": "TOUR Championship",
+      "year": 2023,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2022",
+      "display": "Tour Championship (2022)",
+      "tournament": "TOUR Championship",
+      "year": 2022,
+      "fieldSize": 29
+    },
+    {
+      "key": "tour_championship_2021",
+      "display": "Tour Championship (2021)",
+      "tournament": "TOUR Championship",
+      "year": 2021,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2020",
+      "display": "Tour Championship (2020)",
+      "tournament": "Tour Championship",
+      "year": 2020,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2019",
+      "display": "Tour Championship (2019)",
+      "tournament": "Tour Championship",
+      "year": 2019,
+      "fieldSize": 30
+    },
+    {
+      "key": "tour_championship_2018",
+      "display": "Tour Championship (2018)",
+      "tournament": "Tour Championship",
+      "year": 2018,
+      "fieldSize": 30
+    },
+    {
+      "key": "travelers_championship_2026",
+      "display": "Travelers Championship (2026)",
+      "tournament": "Travelers Championship",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "travelers_championship_2025",
+      "display": "Travelers Championship (2025)",
+      "tournament": "Travelers Championship",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "travelers_championship_2024",
+      "display": "Travelers Championship (2024)",
+      "tournament": "Travelers Championship",
+      "year": 2024,
+      "fieldSize": 71
+    },
+    {
+      "key": "travelers_championship_2022",
+      "display": "Travelers Championship (2022)",
+      "tournament": "Travelers Championship",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "travelers_championship_2021",
+      "display": "Travelers Championship (2021)",
+      "tournament": "Travelers Championship",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "travelers_championship_2020",
+      "display": "Travelers Championship (2020)",
+      "tournament": "Travelers Championship",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "travelers_championship_2019",
+      "display": "Travelers Championship (2019)",
+      "tournament": "Travelers Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "truist_championship_2026",
+      "display": "Truist Championship (2026)",
+      "tournament": "Truist Championship",
+      "year": 2026,
+      "fieldSize": 72
+    },
+    {
+      "key": "truist_championship_2025",
+      "display": "Truist Championship (2025)",
+      "tournament": "Truist Championship",
+      "year": 2025,
+      "fieldSize": 72
+    },
+    {
+      "key": "u_s_open_2026",
+      "display": "U.S. Open (2026)",
+      "tournament": "U.S. Open",
+      "year": 2026,
+      "fieldSize": 156
+    },
+    {
+      "key": "u_s_open_2025",
+      "display": "U.S. Open (2025)",
+      "tournament": "U.S. Open",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "u_s_open_2024",
+      "display": "U.S. Open (2024)",
+      "tournament": "U.S. Open",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "u_s_open_2023",
+      "display": "U.S. Open (2023)",
+      "tournament": "U.S. Open",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "u_s_open_2022",
+      "display": "U.S. Open (2022)",
+      "tournament": "U.S. Open",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "u_s_open_2021",
+      "display": "U.S. Open (2021)",
+      "tournament": "U.S. Open",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "u_s_open_2020",
+      "display": "U.S. Open (2020)",
+      "tournament": "U.S. Open",
+      "year": 2020,
+      "fieldSize": 144
+    },
+    {
+      "key": "u_s_open_2019",
+      "display": "U.S. Open (2019)",
+      "tournament": "U.S. Open",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "valero_texas_open_2026",
+      "display": "Valero Texas Open (2026)",
+      "tournament": "Valero Texas Open",
+      "year": 2026,
+      "fieldSize": 132
+    },
+    {
+      "key": "valero_texas_open_2025",
+      "display": "Valero Texas Open (2025)",
+      "tournament": "Valero Texas Open",
+      "year": 2025,
+      "fieldSize": 144
+    },
+    {
+      "key": "valero_texas_open_2024",
+      "display": "Valero Texas Open (2024)",
+      "tournament": "Valero Texas Open",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "valero_texas_open_2023",
+      "display": "Valero Texas Open (2023)",
+      "tournament": "Valero Texas Open",
+      "year": 2023,
+      "fieldSize": 144
+    },
+    {
+      "key": "valero_texas_open_2022",
+      "display": "Valero Texas Open (2022)",
+      "tournament": "Valero Texas Open",
+      "year": 2022,
+      "fieldSize": 144
+    },
+    {
+      "key": "valero_texas_open_2021",
+      "display": "Valero Texas Open (2021)",
+      "tournament": "Valero Texas Open",
+      "year": 2021,
+      "fieldSize": 144
+    },
+    {
+      "key": "valero_texas_open_2019",
+      "display": "Valero Texas Open (2019)",
+      "tournament": "Valero Texas Open",
+      "year": 2019,
+      "fieldSize": 144
+    },
+    {
+      "key": "valspar_championship_2026",
+      "display": "Valspar Championship (2026)",
+      "tournament": "Valspar Championship",
+      "year": 2026,
+      "fieldSize": 135
+    },
+    {
+      "key": "valspar_championship_2025",
+      "display": "Valspar Championship (2025)",
+      "tournament": "Valspar Championship",
+      "year": 2025,
+      "fieldSize": 154
+    },
+    {
+      "key": "valspar_championship_2024",
+      "display": "Valspar Championship (2024)",
+      "tournament": "Valspar Championship",
+      "year": 2024,
+      "fieldSize": 152
+    },
+    {
+      "key": "valspar_championship_2023",
+      "display": "Valspar Championship (2023)",
+      "tournament": "Valspar Championship",
+      "year": 2023,
+      "fieldSize": 144
+    },
+    {
+      "key": "valspar_championship_2021",
+      "display": "Valspar Championship (2021)",
+      "tournament": "Valspar Championship",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "valspar_championship_2018",
+      "display": "Valspar Championship (2018)",
+      "tournament": "Valspar Championship",
+      "year": 2018,
+      "fieldSize": 144
+    },
+    {
+      "key": "vidantaworld_mexico_open_2026",
+      "display": "Vidantaworld Mexico Open (2026)",
+      "tournament": "VidantaWorld Mexico Open",
+      "year": 2026,
+      "fieldSize": 120
+    },
+    {
+      "key": "vivint_houston_open_2020",
+      "display": "Vivint Houston Open (2020)",
+      "tournament": "Vivint Houston Open",
+      "year": 2020,
+      "fieldSize": 132
+    },
+    {
+      "key": "waste_management_phoenix_open_2021",
+      "display": "Waste Management Phoenix Open (2021)",
+      "tournament": "Waste Management Phoenix Open",
+      "year": 2021,
+      "fieldSize": 132
+    },
+    {
+      "key": "waste_management_phoenix_open_2020",
+      "display": "Waste Management Phoenix Open (2020)",
+      "tournament": "Waste Management Phoenix Open",
+      "year": 2020,
+      "fieldSize": 132
+    },
+    {
+      "key": "waste_management_phoenix_open_2019",
+      "display": "Waste Management Phoenix Open (2019)",
+      "tournament": "Waste Management Phoenix Open",
+      "year": 2019,
+      "fieldSize": 132
+    },
+    {
+      "key": "wells_fargo_championship_2024",
+      "display": "Wells Fargo Championship (2024)",
+      "tournament": "Wells Fargo Championship",
+      "year": 2024,
+      "fieldSize": 68
+    },
+    {
+      "key": "wells_fargo_championship_2023",
+      "display": "Wells Fargo Championship (2023)",
+      "tournament": "Wells Fargo Championship",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "wells_fargo_championship_2021",
+      "display": "Wells Fargo Championship (2021)",
+      "tournament": "Wells Fargo Championship",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "wells_fargo_championship_2019",
+      "display": "Wells Fargo Championship (2019)",
+      "tournament": "Wells Fargo Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "wells_fargo_championship_2018",
+      "display": "Wells Fargo Championship (2018)",
+      "tournament": "Wells Fargo Championship",
+      "year": 2018,
+      "fieldSize": 156
+    },
+    {
+      "key": "wgc_fedex_st_jude_invitational_2021",
+      "display": "Wgc-Fedex ST. Jude Invitational (2021)",
+      "tournament": "WGC-FedEx St. Jude Invitational",
+      "year": 2021,
+      "fieldSize": 66
+    },
+    {
+      "key": "wgc_fedex_st_jude_invitational_2020",
+      "display": "Wgc-Fedex ST. Jude Invitational (2020)",
+      "tournament": "WGC-FedEx St. Jude Invitational",
+      "year": 2020,
+      "fieldSize": 78
+    },
+    {
+      "key": "wgc_fedex_st_jude_invitational_2019",
+      "display": "Wgc-Fedex ST. Jude Invitational (2019)",
+      "tournament": "WGC-FedEx St. Jude Invitational",
+      "year": 2019,
+      "fieldSize": 63
+    },
+    {
+      "key": "wgc_hsbc_champions_2019",
+      "display": "Wgc-Hsbc Champions (2019)",
+      "tournament": "WGC-HSBC CHAMPIONS",
+      "year": 2019,
+      "fieldSize": 78
+    },
+    {
+      "key": "wgc_hsbc_champions_2018",
+      "display": "Wgc-Hsbc Champions (2018)",
+      "tournament": "WGC-HSBC CHAMPIONS",
+      "year": 2018,
+      "fieldSize": 78
+    },
+    {
+      "key": "wgc_mexico_championship_2020",
+      "display": "Wgc-Mexico Championship (2020)",
+      "tournament": "WGC-Mexico Championship",
+      "year": 2020,
+      "fieldSize": 120
+    },
+    {
+      "key": "wgc_mexico_championship_2019",
+      "display": "Wgc-Mexico Championship (2019)",
+      "tournament": "WGC-Mexico Championship",
+      "year": 2019,
+      "fieldSize": 132
+    },
+    {
+      "key": "wgc_workday_championship_at_the_concession_2021",
+      "display": "Wgc-Workday Championship At The Concession (2021)",
+      "tournament": "WGC-Workday Championship at The Concession",
+      "year": 2021,
+      "fieldSize": 72
+    },
+    {
+      "key": "wm_phoenix_open_2026",
+      "display": "WM Phoenix Open (2026)",
+      "tournament": "WM Phoenix Open",
+      "year": 2026,
+      "fieldSize": 123
+    },
+    {
+      "key": "wm_phoenix_open_2025",
+      "display": "WM Phoenix Open (2025)",
+      "tournament": "WM Phoenix Open",
+      "year": 2025,
+      "fieldSize": 132
+    },
+    {
+      "key": "wm_phoenix_open_2024",
+      "display": "WM Phoenix Open (2024)",
+      "tournament": "WM Phoenix Open",
+      "year": 2024,
+      "fieldSize": 132
+    },
+    {
+      "key": "wm_phoenix_open_2023",
+      "display": "WM Phoenix Open (2023)",
+      "tournament": "WM Phoenix Open",
+      "year": 2023,
+      "fieldSize": 134
+    },
+    {
+      "key": "wm_phoenix_open_2022",
+      "display": "WM Phoenix Open (2022)",
+      "tournament": "WM Phoenix Open",
+      "year": 2022,
+      "fieldSize": 132
+    },
+    {
+      "key": "world_golf_championships_mexico_championship_2018",
+      "display": "World Golf Championships-Mexico Championship (2018)",
+      "tournament": "World Golf Championships-Mexico Championship",
+      "year": 2018,
+      "fieldSize": 64
+    },
+    {
+      "key": "world_wide_technology_championship_2026",
+      "display": "World Wide Technology Championship (2026)",
+      "tournament": "World Wide Technology Championship",
+      "year": 2026,
+      "fieldSize": 120
+    },
+    {
+      "key": "world_wide_technology_championship_2025",
+      "display": "World Wide Technology Championship (2025)",
+      "tournament": "World Wide Technology Championship",
+      "year": 2025,
+      "fieldSize": 120
+    },
+    {
+      "key": "world_wide_technology_championship_2024",
+      "display": "World Wide Technology Championship (2024)",
+      "tournament": "World Wide Technology Championship",
+      "year": 2024,
+      "fieldSize": 120
+    },
+    {
+      "key": "world_wide_technology_championship_2023",
+      "display": "World Wide Technology Championship (2023)",
+      "tournament": "World Wide Technology Championship",
+      "year": 2023,
+      "fieldSize": 132
+    },
+    {
+      "key": "world_wide_technology_championship_at_mayakoba_2022",
+      "display": "World Wide Technology Championship At Mayakoba (2022)",
+      "tournament": "World Wide Technology Championship at Mayakoba",
+      "year": 2022,
+      "fieldSize": 132
+    },
+    {
+      "key": "world_wide_technology_championship_at_mayakoba_2021",
+      "display": "World Wide Technology Championship At Mayakoba (2021)",
+      "tournament": "World Wide Technology Championship at Mayakoba",
+      "year": 2021,
+      "fieldSize": 132
+    },
+    {
+      "key": "wyndham_championship_2026",
+      "display": "Wyndham Championship (2026)",
+      "tournament": "Wyndham Championship",
+      "year": 2026,
+      "fieldSize": 147
+    },
+    {
+      "key": "wyndham_championship_2025",
+      "display": "Wyndham Championship (2025)",
+      "tournament": "Wyndham Championship",
+      "year": 2025,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2024",
+      "display": "Wyndham Championship (2024)",
+      "tournament": "Wyndham Championship",
+      "year": 2024,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2023",
+      "display": "Wyndham Championship (2023)",
+      "tournament": "Wyndham Championship",
+      "year": 2023,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2022",
+      "display": "Wyndham Championship (2022)",
+      "tournament": "Wyndham Championship",
+      "year": 2022,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2021",
+      "display": "Wyndham Championship (2021)",
+      "tournament": "Wyndham Championship",
+      "year": 2021,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2020",
+      "display": "Wyndham Championship (2020)",
+      "tournament": "Wyndham Championship",
+      "year": 2020,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2019",
+      "display": "Wyndham Championship (2019)",
+      "tournament": "Wyndham Championship",
+      "year": 2019,
+      "fieldSize": 156
+    },
+    {
+      "key": "wyndham_championship_2018",
+      "display": "Wyndham Championship (2018)",
+      "tournament": "Wyndham Championship",
+      "year": 2018,
+      "fieldSize": 156
+    },
+    {
+      "key": "zozo_championship_2024",
+      "display": "Zozo Championship (2024)",
+      "tournament": "ZOZO CHAMPIONSHIP",
+      "year": 2024,
+      "fieldSize": 78
+    },
+    {
+      "key": "zozo_championship_2023",
+      "display": "Zozo Championship (2023)",
+      "tournament": "ZOZO CHAMPIONSHIP",
+      "year": 2023,
+      "fieldSize": 78
+    },
+    {
+      "key": "zozo_championship_2022",
+      "display": "Zozo Championship (2022)",
+      "tournament": "ZOZO CHAMPIONSHIP",
+      "year": 2022,
+      "fieldSize": 78
+    },
+    {
+      "key": "zozo_championship_2021",
+      "display": "Zozo Championship (2021)",
+      "tournament": "ZOZO CHAMPIONSHIP",
+      "year": 2021,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_zozo_championship_2020",
+      "display": "The Zozo Championship (2020)",
+      "tournament": "The ZOZO CHAMPIONSHIP",
+      "year": 2020,
+      "fieldSize": 78
+    },
+    {
+      "key": "the_zozo_championship_2019",
+      "display": "The Zozo Championship (2019)",
+      "tournament": "The ZOZO CHAMPIONSHIP",
+      "year": 2019,
+      "fieldSize": 78
+    },
+    {
+      "key": "zurich_classic_of_new_orleans_2026",
+      "display": "Zurich Classic Of New Orleans (2026)",
+      "tournament": "Zurich Classic of New Orleans",
+      "year": 2026,
+      "fieldSize": 1
+    },
+    {
+      "key": "zurich_classic_of_new_orleans_2025",
+      "display": "Zurich Classic Of New Orleans (2025)",
+      "tournament": "Zurich Classic of New Orleans",
+      "year": 2025,
+      "fieldSize": 1
+    },
+    {
+      "key": "zurich_classic_of_new_orleans_2023",
+      "display": "Zurich Classic Of New Orleans (2023)",
+      "tournament": "Zurich Classic of New Orleans",
+      "year": 2023,
+      "fieldSize": 1
+    },
+    {
+      "key": "zurich_classic_of_new_orleans_2022",
+      "display": "Zurich Classic Of New Orleans (2022)",
+      "tournament": "Zurich Classic of New Orleans",
+      "year": 2022,
+      "fieldSize": 1
+    }
+  ],
+  "upcoming": [
+    {
+      "key": "401909147",
+      "display": "PGA Tour Q-School presented by Korn Ferry - Dec 10, 2026",
+      "name": "PGA Tour Q-School presented by Korn Ferry",
+      "id": "401909147",
+      "date": "2026-12-10T05:00:00+00:00",
+      "dateLabel": "Dec 10, 2026",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916371",
+      "display": "The American Express - Jan 21, 2027",
+      "name": "The American Express",
+      "id": "401916371",
+      "date": "2027-01-21T05:00:00+00:00",
+      "dateLabel": "Jan 21, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916372",
+      "display": "The Sentry - Jan 27, 2027",
+      "name": "The Sentry",
+      "id": "401916372",
+      "date": "2027-01-27T05:00:00+00:00",
+      "dateLabel": "Jan 27, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916373",
+      "display": "AT&T Pebble Beach Pro-Am - Feb 04, 2027",
+      "name": "AT&T Pebble Beach Pro-Am",
+      "id": "401916373",
+      "date": "2027-02-04T05:00:00+00:00",
+      "dateLabel": "Feb 04, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916374",
+      "display": "WM Phoenix Open - Feb 11, 2027",
+      "name": "WM Phoenix Open",
+      "id": "401916374",
+      "date": "2027-02-11T05:00:00+00:00",
+      "dateLabel": "Feb 11, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916376",
+      "display": "TBD (Additional Event) - Feb 18, 2027",
+      "name": "TBD (Additional Event)",
+      "id": "401916376",
+      "date": "2027-02-18T05:00:00+00:00",
+      "dateLabel": "Feb 18, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916375",
+      "display": "The Genesis Invitational - Feb 18, 2027",
+      "name": "The Genesis Invitational",
+      "id": "401916375",
+      "date": "2027-02-18T05:00:00+00:00",
+      "dateLabel": "Feb 18, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916377",
+      "display": "Cognizant Classic in The Palm Beaches - Feb 25, 2027",
+      "name": "Cognizant Classic in The Palm Beaches",
+      "id": "401916377",
+      "date": "2027-02-25T05:00:00+00:00",
+      "dateLabel": "Feb 25, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916378",
+      "display": "Cadillac Championship - Mar 04, 2027",
+      "name": "Cadillac Championship",
+      "id": "401916378",
+      "date": "2027-03-04T05:00:00+00:00",
+      "dateLabel": "Mar 04, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    }
+  ],
+  "defaultHistorical": "3m_open_2026",
+  "defaultUpcoming": "401909147",
+  "eventOptions": [
+    "Masters (Apr 2026)",
+    "PGA Championship (May 2026)",
+    "US Open (Jun 2026)",
+    "The Open (Jul 2026)",
+    "All Majors"
+  ]
+}

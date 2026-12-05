@@ -42,15 +42,27 @@ jobs:
         continue-on-error: true
 
       # ── Feature engineering ──────────────────────────────────────────────
+      - name: Apply player IDs
+        run: python features/apply_player_ids.py
+        env:
+          PYTHONPATH: .
+
       - name: Rebuild feature parquet
         run: python features/build_features.py
         env:
           PYTHONPATH: .
 
-      - name: Apply player IDs
-        run: python features/apply_player_ids.py
+      - name: Rebuild OWGR features
+        run: python features/build_owgr_features.py
         env:
           PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Rebuild extended features
+        run: python features/build_extended_features.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
 
       - name: Fit probability calibrator
         run: python scripts/fit_calibrator.py
@@ -64,6 +76,11 @@ jobs:
         env:
           PYTHONPATH: .
 
+      - name: Export static site data
+        run: python scripts/export_site_data.py
+        env:
+          PYTHONPATH: .
+
       # ── Commit updated data files ────────────────────────────────────────
       - name: Commit updated predictions
         uses: stefanzweifel/git-auto-commit-action@v5
@@ -74,6 +91,8 @@ jobs:
             data_files/espn_with_owgr_features.parquet
             models/saved_models/latest_predictions.csv
             models/saved_models/winner_probability_calibrator.json
+            web/public/data/*.json
+            web/public/data/**/*.json
 
       # ── Upload artifacts ─────────────────────────────────────────────────
       - name: Upload latest predictions

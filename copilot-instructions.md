@@ -6,7 +6,7 @@ Short guidance for using GitHub Copilot and for contributors working on this rep
 
 Quick links
 -----------
-- Repository entry point: [predictions.py](predictions.py)
+- Repository entry points: [web/src/App.tsx](web/src/App.tsx) (React site), [scripts/export_site_data.py](scripts/export_site_data.py) (static JSON export)
 - Feature builders: [features/build_features.py](features/build_features.py), [features/build_owgr_features.py](features/build_owgr_features.py)
 - Models: [models/transformer_golfer.py](models/transformer_golfer.py), [models/course_embeddings.py](models/course_embeddings.py)
 - Backtesting / bankroll: [evaluation/backtester.py](evaluation/backtester.py), [betting/bankroll.py](betting/bankroll.py)
@@ -23,12 +23,15 @@ python -m venv venv
 pip install -r requirements.txt
 ```
 
-Run the main script
--------------------
-Run a quick smoke test:
+Run the main app
+----------------
+Export the static JSON, then start the React dev server:
 
 ```powershell
-python predictions.py
+python scripts/export_site_data.py
+cd web
+npm install
+npm run dev
 ```
 
 - Useful command‑line helpers
@@ -55,9 +58,10 @@ Editing guidelines for Copilot / contributors
 - Follow existing code style and naming conventions used in the repository.
 - If you modify behavior, update the related docs under the `docs/` folder.
 - When adding dependencies, update `requirements.txt` and explain why.
-- Layout / UI guidelines:
-  - Streamlit defaults to full-width for tables; use `st.dataframe(df, hide_index=True)` for responsive tables.
-  - Avoid `use_container_width` and avoid setting `width='stretch'` or `width='content'` in code — CI enforces this.
+- Front-end guidelines:
+  - The UI is React/TypeScript under `web/`; do not add Streamlit pages or dependencies.
+  - Keep `web/src/lib/types.ts` in sync with `utils/site_exports.py` when export schemas change.
+  - Run `npm run typecheck`, `npm test`, and `npm run build` before committing UI changes.
 
 Debugging / data-workflow shortcuts
 -----------------------------------
@@ -71,13 +75,14 @@ Debugging / data-workflow shortcuts
 - Check OWGR feature coverage:
   - `python tools/check_owgr_features.py`
 
-- Run the Streamlit UI:
-  - `streamlit run predictions.py`
+- Run the React UI:
+  - `cd web && npm run dev`
+  - Refresh the JSON first with `python scripts/export_site_data.py`
 
-Pre-commit & tests
-------------------
-- Run `pre-commit run --all-files` before committing
-- Run `python -m pytest -q` to execute the test suite
+Tests
+-----
+- Python: `python -m pytest -q` (includes static-export contract tests)
+- Web: `cd web && npm run typecheck && npm test && npm run build`
 
 If you're unsure
 ---------------
@@ -91,7 +96,8 @@ Patch & commit workflow
 
 Testing & verification
 ----------------------
-- This repository does not include an automated test suite by default. After edits, run the modified module(s) locally and verify expected behavior.
+- Run both suites before committing. The Python suite checks model/data helpers and the static-site JSON contract; the web suite checks calculators and export schema assumptions.
+- For UI changes, run the Vite dev server and verify the affected route at desktop and mobile widths.
 
 Security & data
 ---------------

@@ -65,6 +65,11 @@ jobs:
       - name: Export current grid feed
         run: python scripts/export_best_bets.py
 
+      - name: Export static site data
+        run: python scripts/export_site_data.py
+        env:
+          PYTHONPATH: .
+
       - name: Commit updated odds
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
@@ -78,3 +83,5 @@ jobs:
             data_files/odds_raw_latest.csv
             data_files/odds_history/*.parquet
             data_files/odds_history/*.csv
+            web/public/data/*.json
+            web/public/data/**/*.json

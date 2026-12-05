@@ -1,0 +1,130 @@
+name: Update Static Site Data
+
+# Nightly refresh of every artifact the static React site consumes.  The cron
+# runs after the US tournament day has finished so leaderboards, odds, OWGR
+# rankings and predictions are ready for the morning.
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: static-site-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # ── Source data ──────────────────────────────────────────────────────
+      - name: Scrape current ESPN season
+        run: python scrapers/espn_golf.py --year $(date -u +%Y)
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Refresh tournament odds
+        run: python scrapers/rotowire_odds.py --all
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Refresh OWGR rankings
+        run: python tools/update_owgr_weekly.py
+        env:
+          PYTHONUNBUFFERED: 1
+        continue-on-error: true
+
+      # ── Feature engineering ──────────────────────────────────────────────
+      - name: Apply player IDs
+        run: python features/apply_player_ids.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Rebuild features
+        run: python features/build_features.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Rebuild OWGR features
+        run: python features/build_owgr_features.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Rebuild extended features
+        run: python features/build_extended_features.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Fit probability calibrator
+        run: python scripts/fit_calibrator.py
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      # ── Predictions + static export ──────────────────────────────────────
+      - name: Pre-generate predictions
+        run: python scripts/pregenerate_predictions.py --force --days-ahead 90
+        env:
+          PYTHONPATH: .
+        continue-on-error: true
+
+      - name: Export current grid feed
+        run: python scripts/export_best_bets.py
+        env:
+          PYTHONPATH: .
+
+      - name: Export static site data
+        run: python scripts/export_site_data.py
+        env:
+          PYTHONPATH: .
+
+      # ── Commit refreshed artifacts ───────────────────────────────────────
+      - name: Commit updated data
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: nightly static site data refresh [skip ci]"
+          file_pattern: |
+            data_files/*.parquet
+            data_files/*.csv
+            data_files/*.json
+            data_files/predictions_cache/*.parquet
+            data_files/predictions_cache/manifest.json
+            data_files/live_trajectories/*.parquet
+            models/saved_models/latest_predictions.csv
+            models/saved_models/winner_probability_calibrator.json
+            web/public/data/*.json
+            web/public/data/**/*.json
+
+      - name: Upload debug logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nightly-static-site-debug
+          path: |
+            *.log
+            data_files/predictions_cache/manifest.json
+          retention-days: 7

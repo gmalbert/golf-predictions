@@ -1,0 +1,438 @@
+{
+  "available": true,
+  "generated_at": "2026-12-05T20:12:48.886127+00:00",
+  "overall": {
+    "rows": [
+      {
+        "split": "Validation",
+        "AUC-ROC": 0.7507214604591835,
+        "Log Loss": 0.13775144517421722,
+        "Average Precision": 0.043534511626983644,
+        "Brier Score": 0.03383639454841614,
+        "Total Samples": 5169.0,
+        "Positive Samples": 49.0,
+        "Negative Samples": 5120.0,
+        "Class Imbalance Ratio": 0.009479589862642678
+      },
+      {
+        "split": "Test",
+        "AUC-ROC": 0.7135010284637395,
+        "Log Loss": 0.18490226566791534,
+        "Average Precision": 0.022980983081848306,
+        "Brier Score": 0.04833682253956795,
+        "Total Samples": 5170.0,
+        "Positive Samples": 51.0,
+        "Negative Samples": 5119.0,
+        "Class Imbalance Ratio": 0.009864603481624759
+      }
+    ],
+    "validation": {
+      "AUC-ROC": 0.7507214604591835,
+      "Log Loss": 0.13775144517421722,
+      "Average Precision": 0.043534511626983644,
+      "Brier Score": 0.03383639454841614,
+      "Total Samples": 5169,
+      "Positive Samples": 49,
+      "Negative Samples": 5120,
+      "Class Imbalance Ratio": 0.009479589862642678
+    },
+    "test": {
+      "AUC-ROC": 0.7135010284637395,
+      "Log Loss": 0.18490226566791534,
+      "Average Precision": 0.022980983081848306,
+      "Brier Score": 0.04833682253956795,
+      "Total Samples": 5170,
+      "Positive Samples": 51,
+      "Negative Samples": 5119,
+      "Class Imbalance Ratio": 0.009864603481624759
+    }
+  },
+  "top_n": [
+    {
+      "Top N": 1,
+      "Tournaments": 48,
+      "Correct Predictions": 3,
+      "Top-N Accuracy": 0.0625
+    },
+    {
+      "Top N": 5,
+      "Tournaments": 48,
+      "Correct Predictions": 8,
+      "Top-N Accuracy": 0.16666666666666666
+    },
+    {
+      "Top N": 10,
+      "Tournaments": 48,
+      "Correct Predictions": 14,
+      "Top-N Accuracy": 0.2916666666666667
+    },
+    {
+      "Top N": 20,
+      "Tournaments": 48,
+      "Correct Predictions": 23,
+      "Top-N Accuracy": 0.4791666666666667
+    },
+    {
+      "Top N": 50,
+      "Tournaments": 48,
+      "Correct Predictions": 39,
+      "Top-N Accuracy": 0.8125
+    }
+  ],
+  "calibration": {
+    "rows": [
+      {
+        "Bin": 1,
+        "Count": 2994,
+        "Mean Predicted Prob": 0.038244787603616714,
+        "Actual Win Rate": 0.004342017368069473,
+        "Calibration Error": 0.03390277023554724
+      },
+      {
+        "Bin": 2,
+        "Count": 1012,
+        "Mean Predicted Prob": 0.14457857608795166,
+        "Actual Win Rate": 0.014822134387351778,
+        "Calibration Error": 0.12975644170059988
+      },
+      {
+        "Bin": 3,
+        "Count": 507,
+        "Mean Predicted Prob": 0.2443360537290573,
+        "Actual Win Rate": 0.01972386587771203,
+        "Calibration Error": 0.2246121878513453
+      },
+      {
+        "Bin": 4,
+        "Count": 250,
+        "Mean Predicted Prob": 0.3416369557380676,
+        "Actual Win Rate": 0.016,
+        "Calibration Error": 0.3256369557380676
+      },
+      {
+        "Bin": 5,
+        "Count": 155,
+        "Mean Predicted Prob": 0.44468575716018677,
+        "Actual Win Rate": 0.03225806451612903,
+        "Calibration Error": 0.41242769264405776
+      },
+      {
+        "Bin": 6,
+        "Count": 115,
+        "Mean Predicted Prob": 0.5438395738601685,
+        "Actual Win Rate": 0.0,
+        "Calibration Error": 0.5438395738601685
+      },
+      {
+        "Bin": 7,
+        "Count": 70,
+        "Mean Predicted Prob": 0.6465123295783997,
+        "Actual Win Rate": 0.02857142857142857,
+        "Calibration Error": 0.6179409010069711
+      },
+      {
+        "Bin": 8,
+        "Count": 45,
+        "Mean Predicted Prob": 0.7469512224197388,
+        "Actual Win Rate": 0.0,
+        "Calibration Error": 0.7469512224197388
+      },
+      {
+        "Bin": 9,
+        "Count": 22,
+        "Mean Predicted Prob": 0.8366988897323608,
+        "Actual Win Rate": 0.09090909090909091,
+        "Calibration Error": 0.7457897988232699
+      }
+    ],
+    "ece": 0.1253094619475089
+  },
+  "feature_importance": [
+    {
+      "Feature": "owgr_points_current",
+      "Importance (Gain)": 509.6346435546875,
+      "Importance (%)": 5.574338376989702,
+      "Cumulative (%)": 5.574338376989702
+    },
+    {
+      "Feature": "prior_avg_score",
+      "Importance (Gain)": 312.8763732910156,
+      "Importance (%)": 3.4222139270685425,
+      "Cumulative (%)": 8.996552304058245
+    },
+    {
+      "Feature": "prior_top10_rate_10",
+      "Importance (Gain)": 262.0303039550781,
+      "Importance (%)": 2.8660641456458023,
+      "Cumulative (%)": 11.862616449704047
+    },
+    {
+      "Feature": "field_strength",
+      "Importance (Gain)": 258.5240173339844,
+      "Importance (%)": 2.8277126946212783,
+      "Cumulative (%)": 14.690329144325325
+    },
+    {
+      "Feature": "prior_avg_score_10",
+      "Importance (Gain)": 250.81192016601562,
+      "Importance (%)": 2.7433584621251725,
+      "Cumulative (%)": 17.433687606450498
+    },
+    {
+      "Feature": "played_last_30d",
+      "Importance (Gain)": 224.95986938476562,
+      "Importance (%)": 2.460591031346412,
+      "Cumulative (%)": 19.89427863779691
+    },
+    {
+      "Feature": "sg_total_season",
+      "Importance (Gain)": 224.8817901611328,
+      "Importance (%)": 2.459737007746866,
+      "Cumulative (%)": 22.354015645543775
+    },
+    {
+      "Feature": "owgr_rank_52w_ago",
+      "Importance (Gain)": 224.10220336914062,
+      "Importance (%)": 2.451209956794275,
+      "Cumulative (%)": 24.80522560233805
+    },
+    {
+      "Feature": "driving_distance_season",
+      "Importance (Gain)": 222.8524627685547,
+      "Importance (%)": 2.4375404053239564,
+      "Cumulative (%)": 27.24276600766201
+    },
+    {
+      "Feature": "owgr_rank_12w_ago",
+      "Importance (Gain)": 218.04299926757812,
+      "Importance (%)": 2.38493492156165,
+      "Cumulative (%)": 29.62770092922366
+    },
+    {
+      "Feature": "purse_tier",
+      "Importance (Gain)": 205.75428771972656,
+      "Importance (%)": 2.2505220882676853,
+      "Cumulative (%)": 31.878223017491347
+    },
+    {
+      "Feature": "birdie_avg_prev_season",
+      "Importance (Gain)": 199.52369689941406,
+      "Importance (%)": 2.18237244035769,
+      "Cumulative (%)": 34.06059545784904
+    },
+    {
+      "Feature": "owgr_data_staleness_days",
+      "Importance (Gain)": 193.27627563476562,
+      "Importance (%)": 2.11403870254535,
+      "Cumulative (%)": 36.17463416039439
+    },
+    {
+      "Feature": "tournaments_last_365d",
+      "Importance (Gain)": 193.01901245117188,
+      "Importance (%)": 2.111224780737974,
+      "Cumulative (%)": 38.28585894113236
+    },
+    {
+      "Feature": "sg_total_prev_season",
+      "Importance (Gain)": 185.40274047851562,
+      "Importance (%)": 2.0279186757003695,
+      "Cumulative (%)": 40.31377761683273
+    },
+    {
+      "Feature": "sg_off_tee_season",
+      "Importance (Gain)": 183.90525817871094,
+      "Importance (%)": 2.0115393475714165,
+      "Cumulative (%)": 42.325316964404145
+    },
+    {
+      "Feature": "owgr_rank_current",
+      "Importance (Gain)": 180.9257049560547,
+      "Importance (%)": 1.9789492595831109,
+      "Cumulative (%)": 44.304266223987256
+    },
+    {
+      "Feature": "sg_around_green_season",
+      "Importance (Gain)": 179.10304260253906,
+      "Importance (%)": 1.9590131409656053,
+      "Cumulative (%)": 46.26327936495286
+    },
+    {
+      "Feature": "owgr_rank_change_52w",
+      "Importance (Gain)": 178.7127227783203,
+      "Importance (%)": 1.954743857464259,
+      "Cumulative (%)": 48.218023222417116
+    },
+    {
+      "Feature": "sg_putting_season",
+      "Importance (Gain)": 176.52919006347656,
+      "Importance (%)": 1.9308605709496915,
+      "Cumulative (%)": 50.14888379336681
+    }
+  ],
+  "feature_importance_short": [
+    {
+      "feature": "owgr_points_current",
+      "importance": 0.103115514
+    },
+    {
+      "feature": "prior_top10_rate_10",
+      "importance": 0.06802279
+    },
+    {
+      "feature": "prior_avg_score",
+      "importance": 0.050597463
+    },
+    {
+      "feature": "prior_avg_score_10",
+      "importance": 0.047911562
+    },
+    {
+      "feature": "played_last_30d",
+      "importance": 0.041115925
+    },
+    {
+      "feature": "tournaments_last_365d",
+      "importance": 0.039390966
+    },
+    {
+      "feature": "owgr_rank_52w_ago",
+      "importance": 0.037243806
+    },
+    {
+      "feature": "last_event_score",
+      "importance": 0.036878087
+    },
+    {
+      "feature": "owgr_rank_4w_ago",
+      "importance": 0.03685274
+    },
+    {
+      "feature": "last_event_rank",
+      "importance": 0.03612711
+    },
+    {
+      "feature": "days_since_last_event",
+      "importance": 0.034961447
+    },
+    {
+      "feature": "prior_std_score_5",
+      "importance": 0.03479302
+    },
+    {
+      "feature": "prior_std_score_10",
+      "importance": 0.034405347
+    },
+    {
+      "feature": "owgr_rank_change_4w",
+      "importance": 0.033883806
+    },
+    {
+      "feature": "career_best_rank",
+      "importance": 0.033424698
+    },
+    {
+      "feature": "prior_avg_score_5",
+      "importance": 0.033069473
+    },
+    {
+      "feature": "owgr_rank_12w_ago",
+      "importance": 0.03287008
+    },
+    {
+      "feature": "owgr_rank_change_52w",
+      "importance": 0.032356773
+    },
+    {
+      "feature": "prior_count",
+      "importance": 0.032265652
+    },
+    {
+      "feature": "owgr_rank_change_12w",
+      "importance": 0.03182486
+    }
+  ],
+  "backtesting": {
+    "rows": [
+      {
+        "year": 2024,
+        "topN": "Top 1",
+        "accuracy": 0.0
+      },
+      {
+        "year": 2024,
+        "topN": "Top 3",
+        "accuracy": 0.0
+      },
+      {
+        "year": 2024,
+        "topN": "Top 5",
+        "accuracy": 0.0
+      },
+      {
+        "year": 2024,
+        "topN": "Top 10",
+        "accuracy": 0.1
+      },
+      {
+        "year": 2024,
+        "topN": "Top 20",
+        "accuracy": 0.3
+      },
+      {
+        "year": 2025,
+        "topN": "Top 1",
+        "accuracy": 0.11627906976744186
+      },
+      {
+        "year": 2025,
+        "topN": "Top 3",
+        "accuracy": 0.18604651162790697
+      },
+      {
+        "year": 2025,
+        "topN": "Top 5",
+        "accuracy": 0.27906976744186046
+      },
+      {
+        "year": 2025,
+        "topN": "Top 10",
+        "accuracy": 0.4883720930232558
+      },
+      {
+        "year": 2025,
+        "topN": "Top 20",
+        "accuracy": 0.6976744186046512
+      },
+      {
+        "year": 2026,
+        "topN": "Top 1",
+        "accuracy": 0.047619047619047616
+      },
+      {
+        "year": 2026,
+        "topN": "Top 3",
+        "accuracy": 0.07142857142857142
+      },
+      {
+        "year": 2026,
+        "topN": "Top 5",
+        "accuracy": 0.11904761904761904
+      },
+      {
+        "year": 2026,
+        "topN": "Top 10",
+        "accuracy": 0.23809523809523808
+      },
+      {
+        "year": 2026,
+        "topN": "Top 20",
+        "accuracy": 0.42857142857142855
+      }
+    ],
+    "years": [
+      2024,
+      2025,
+      2026
+    ]
+  }
+}
