@@ -116,7 +116,7 @@ def fetch_event_odds(event_id: str) -> list[dict]:
 def build_consensus_df(raw: list[dict], event_name: str, event_id: str) -> pd.DataFrame:
     """
     Convert raw RotoWire player odds into the same consensus format used by
-    odds_consensus_latest.parquet (for compatibility with enrich_predictions_with_odds).
+    odds_consensus_latest.parquet (for compatibility with the static-site odds enrichment).
 
     Output columns:
         player_name, event_label, event_name, event_id,

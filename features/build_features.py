@@ -17,7 +17,8 @@ Key features (no leakage):
 - last_event_score / last_event_rank
 
 Usage:
-    python features/build_features.py --in data_files/espn_pga_2018_2025.parquet \
+    python features/build_features.py
+    python features/build_features.py --in data_files/espn_pga_2018_2026.parquet \
         --out data_files/espn_player_tournament_features.parquet
 """
 from __future__ import annotations
@@ -25,6 +26,43 @@ from pathlib import Path
 import argparse
 import numpy as np
 import pandas as pd
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data_files"
+
+
+def load_espn_data(infile: str | None = None) -> pd.DataFrame:
+    """Load one file or every per-season ESPN parquet (default).
+
+    Using all ``espn_pga_YYYY.parquet`` files keeps the current season in the
+    feature build without requiring a manually refreshed combined file.
+    """
+    if infile:
+        path = Path(infile)
+        if not path.exists():
+            raise FileNotFoundError(f"Input file not found: {path}")
+        frame = pd.read_parquet(path)
+    else:
+        files = [
+            path
+            for path in sorted(DATA_DIR.glob("espn_pga_*.parquet"))
+            if path.stem.replace("espn_pga_", "").isdigit() and len(path.stem.replace("espn_pga_", "")) == 4
+        ]
+        if not files:
+            raise FileNotFoundError("No espn_pga_YYYY.parquet files found in data_files/")
+        print(f"Loading {len(files)} ESPN season files: {', '.join(path.stem for path in files)}")
+        frame = pd.concat([pd.read_parquet(path) for path in files], ignore_index=True)
+        if "year" not in frame.columns:
+            frame["year"] = pd.DatetimeIndex(pd.to_datetime(frame["date"], utc=True)).year
+        subset = [column for column in ("tournament_id", "name", "date", "player_id") if column in frame.columns]
+        if subset:
+            frame = frame.drop_duplicates(subset=subset, keep="last")
+
+    if "player_id" in frame.columns and frame["player_id"].isna().any():
+        raise ValueError(
+            "ESPN rows are missing player_id. Run `python features/apply_player_ids.py` "
+            "before building features."
+        )
+    return frame
 
 
 def parse_score(s):
@@ -173,18 +211,13 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Build player-tournament features')
-    parser.add_argument('--in', dest='infile', type=str, default='data_files/espn_pga_2018_2025.parquet')
-    parser.add_argument('--out', dest='outfile', type=str, default='data_files/espn_player_tournament_features.parquet')
+    parser.add_argument('--in', dest='infile', type=str, default=None)
+    parser.add_argument('--out', dest='outfile', type=str, default=str(DATA_DIR / 'espn_player_tournament_features.parquet'))
 
     args = parser.parse_args()
-    infile = Path(args.infile)
     outfile = Path(args.outfile)
 
-    if not infile.exists():
-        raise FileNotFoundError(f"Input file not found: {infile}")
-
-    print(f"Loading: {infile}")
-    df = pd.read_parquet(infile)
+    df = load_espn_data(args.infile)
     print(f"Rows loaded: {len(df):,}")
 
     feats = build_features(df)

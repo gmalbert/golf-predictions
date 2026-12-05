@@ -1,8 +1,2 @@
-repos:
--   repo: local
-    hooks:
-    - id: no-unnecessary-width-params
-      name: Check for unnecessary width parameters in Streamlit
-      entry: python scripts/check_use_container_width.py
-      language: system
-      files: "\\.py$"
+# Python-only checks live in pytest; the front end has its own npm scripts.
+repos: []

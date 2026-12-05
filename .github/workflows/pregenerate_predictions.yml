@@ -73,6 +73,11 @@ jobs:
       - name: Export current grid feed
         run: python scripts/export_best_bets.py
 
+      - name: Export static site data
+        run: python scripts/export_site_data.py
+        env:
+          PYTHONPATH: .
+
       - name: Commit updated prediction cache
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
@@ -81,3 +86,5 @@ jobs:
             data_files/predictions_cache/*.parquet
             data_files/predictions_cache/manifest.json
             data_files/best_bets_today.json
+            web/public/data/*.json
+            web/public/data/**/*.json

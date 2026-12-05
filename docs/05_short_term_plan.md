@@ -1,5 +1,7 @@
 # 05 – Short-Term Plan (0–3 Months)
 
+> **Status (2026):** the Streamlit front end has been replaced by a static React site under `web/`. Streamlit snippets in this historical plan are superseded by the React pages and `scripts/export_site_data.py`.
+
 > **Objective:** Build a working MVP that scrapes data, trains a baseline
 > model, and displays predictions in the Streamlit app.
 

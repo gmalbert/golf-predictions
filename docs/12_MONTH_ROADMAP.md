@@ -1,5 +1,7 @@
 # Golf Predictions (Fairway Oracle) — 12-Month Feature Roadmap
 
+> **Status (2026):** the front end is now a static React site under `web/` hosted on Cloudflare Pages. Streamlit snippets in this historical roadmap are superseded.
+
 > Generated: 2026-07-31 | Horizon: August 2026 – July 2027
 
 ---

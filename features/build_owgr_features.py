@@ -81,6 +81,49 @@ def find_owgr_rank_at_date(player_id, tournament_date, owgr_df, weeks_back=0):
     }
 
 
+def prepare_owgr_lookup(owgr: pd.DataFrame) -> dict:
+    """Precompute sorted per-player OWGR date arrays for fast lookups."""
+    lookup = {}
+    for player_id, group in owgr.groupby('player_id', sort=False):
+        frame = group.copy()
+        frame['approx_date'] = pd.to_datetime(
+            frame['source_year'].astype(str) + '-W' + frame['source_week'].astype(str).str.zfill(2) + '-0',
+            format='%Y-W%U-%w',
+            errors='coerce',
+        )
+        frame = frame.dropna(subset=['approx_date']).sort_values('approx_date').reset_index(drop=True)
+        if frame.empty:
+            continue
+        lookup[player_id] = {
+            'dates': frame['approx_date'].values.astype('datetime64[ns]'),
+            'rows': frame,
+        }
+    return lookup
+
+
+def find_owgr_rank_fast(tournament_date, prepared: dict | None, weeks_back: int = 0):
+    """Binary-search a prepared per-player OWGR series for the prior ranking."""
+    if not prepared:
+        return None
+    timestamp = pd.Timestamp(tournament_date)
+    if timestamp.tzinfo is not None:
+        timestamp = timestamp.tz_convert(None)
+    target = timestamp - timedelta(weeks=weeks_back)
+    index = int(np.searchsorted(prepared['dates'], target.to_datetime64(), side='right')) - 1
+    if index < 0:
+        return None
+    closest = prepared['rows'].iloc[index]
+    return {
+        'rank_this_week': closest['rank_this_week'],
+        'avg_points': closest['avg_points'],
+        'rank_last_week': closest['rank_last_week'],
+        'total_points': closest['total_points'],
+        'events_played_actual': closest['events_played_actual'],
+        'owgr_data_date': closest['approx_date'],
+        'days_before_tournament': (target - closest['approx_date']).days,
+    }
+
+
 def build_owgr_features(espn_file='data_files/espn_player_tournament_features.parquet',
                        owgr_file='data_files/owgr_rankings_with_ids.parquet',
                        output_file='data_files/espn_with_owgr_features.parquet'):
@@ -102,7 +145,7 @@ def build_owgr_features(espn_file='data_files/espn_player_tournament_features.pa
 
     # Build a per-player index for fast lookups (much faster than filtering the full OWGR df each loop)
     print("\n🔧 Indexing OWGR by player_id for fast lookup...")
-    owgr_map = {pid: grp.reset_index(drop=True) for pid, grp in owgr.groupby('player_id')}
+    owgr_map = prepare_owgr_lookup(owgr)
     print(f"   Indexed {len(owgr_map):,} unique OWGR players")
     
     # Initialize new columns
@@ -131,10 +174,10 @@ def build_owgr_features(espn_file='data_files/espn_player_tournament_features.pa
         # Get OWGR ranks at different time points
         # Use pre-indexed per-player OWGR frames for fast lookup
         player_owgr_df = owgr_map.get(player_id)
-        current = find_owgr_rank_at_date(player_id, tournament_date, player_owgr_df, weeks_back=0)
-        rank_4w = find_owgr_rank_at_date(player_id, tournament_date, player_owgr_df, weeks_back=4)
-        rank_12w = find_owgr_rank_at_date(player_id, tournament_date, player_owgr_df, weeks_back=12)
-        rank_52w = find_owgr_rank_at_date(player_id, tournament_date, player_owgr_df, weeks_back=52)
+        current = find_owgr_rank_fast(tournament_date, player_owgr_df, weeks_back=0)
+        rank_4w = find_owgr_rank_fast(tournament_date, player_owgr_df, weeks_back=4)
+        rank_12w = find_owgr_rank_fast(tournament_date, player_owgr_df, weeks_back=12)
+        rank_52w = find_owgr_rank_fast(tournament_date, player_owgr_df, weeks_back=52)
         
         # Current rank and points
         if current:

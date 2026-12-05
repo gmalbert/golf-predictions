@@ -377,7 +377,7 @@ def save_model(model, feature_cols, importance_df):
     except Exception as e:
         print(f"[WARN] Could not save native XGBoost model: {e}")
 
-    # Always keep v2 paths as well for backwards compatibility with predictions.py
+    # Always keep v2 paths as well for backwards compatibility with earlier model artifacts
     if version == 'v3':
         import shutil
         shutil.copy(model_path, MODEL_DIR / 'winner_predictor_v2.joblib')
@@ -387,7 +387,7 @@ def save_model(model, feature_cols, importance_df):
     # Save feature list
     features_path = MODEL_DIR / f'model_features_{version}.txt'
     features_path.write_text('\n'.join(feature_cols))
-    # Always update v2 path so predictions.py keeps working
+    # Always update v2 path so the saved model remains loadable
     (MODEL_DIR / 'model_features_v2.txt').write_text('\n'.join(feature_cols))
     print(f"[OK] Features saved: {features_path}")
 

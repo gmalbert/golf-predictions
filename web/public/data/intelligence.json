@@ -1,0 +1,2757 @@
+{
+  "generated_at": "2026-12-05T20:12:56.464656+00:00",
+  "tournaments": [
+    "2018 Masters Tournament",
+    "2019 Masters Tournament",
+    "2020 Masters Tournament",
+    "2021 Masters Tournament",
+    "3M Open",
+    "A Military Tribute at The Greenbrier",
+    "AT&T Byron Nelson",
+    "AT&T Pebble Beach Pro-Am",
+    "Arnold Palmer Invitational Pres. By Mastercard",
+    "Arnold Palmer Invitational pres. by Mastercard",
+    "Arnold Palmer Invitational presented by Mastercard",
+    "BMW Championship",
+    "Bank of Utah Championship",
+    "Barbasol Championship",
+    "Barracuda Championship",
+    "Baycurrent Classic",
+    "Bermuda Championship",
+    "Biltmore Championship Asheville",
+    "Black Desert Championship",
+    "Butterfield Bermuda Championship",
+    "CIMB Classic",
+    "Cadillac Championship",
+    "CareerBuilder Challenge",
+    "Charles Schwab Challenge",
+    "Cognizant Classic",
+    "Cognizant Classic in The Palm Beaches",
+    "Corales Puntacana Championship",
+    "Crypto.com Showdown",
+    "Dell Technologies Championship",
+    "Desert Classic",
+    "Farmers Insurance Open",
+    "FedEx St. Jude Championship",
+    "FedEx St. Jude Classic",
+    "Fort Worth Invitational",
+    "Fortinet Championship",
+    "Genesis Open",
+    "Genesis Scottish Open",
+    "Good Good Championship",
+    "Hero World Challenge",
+    "Houston Open",
+    "ISCO Championship",
+    "John Deere Classic",
+    "Masters Tournament",
+    "Mayakoba Golf Classic",
+    "Mayakoba Golf Classic presented by UNIFIN",
+    "Mexico Open at Vidanta",
+    "Mexico Open at VidantaWorld",
+    "Myrtle Beach Classic",
+    "ONEflight Myrtle Beach Classic",
+    "PGA Championship",
+    "PGA TOUR Q-School presented by Korn Ferry",
+    "Presidents Cup",
+    "Procore Championship",
+    "Puerto Rico Open",
+    "Quicken Loans National",
+    "RBC Canadian Open",
+    "RBC Heritage",
+    "Rocket Classic",
+    "Rocket Mortgage Classic",
+    "Ryder Cup",
+    "Safeway Open",
+    "Sanderson Farms Championship",
+    "Sentry Tournament of Champions",
+    "Shriners Children's Open",
+    "Shriners Hospitals for Children Open",
+    "Sony Open in Hawaii",
+    "THE CJ CUP @ NINE BRIDGES",
+    "THE CJ CUP @ SHADOW CREEK",
+    "THE CJ CUP @ SUMMIT",
+    "THE CJ CUP Byron Nelson",
+    "THE CJ CUP in South Carolina",
+    "THE NORTHERN TRUST",
+    "THE PLAYERS Championship",
+    "TOUR Championship",
+    "Texas Children's Houston Open",
+    "The American Express",
+    "The Genesis Invitational",
+    "The Honda Classic",
+    "The Match",
+    "The Match: Champions for Change",
+    "The Match: Champions for Charity",
+    "The Memorial Tournament pres. by Workday",
+    "The Open",
+    "The Open Championship",
+    "The Players Championship",
+    "The RSM Classic",
+    "The Sentry",
+    "The ZOZO CHAMPIONSHIP",
+    "Tour Championship",
+    "Travelers Championship",
+    "Truist Championship",
+    "U.S. Open",
+    "Valero Texas Open",
+    "Valspar Championship",
+    "VidantaWorld Mexico Open",
+    "Vivint Houston Open",
+    "WGC-FedEx St. Jude Invitational",
+    "WGC-HSBC CHAMPIONS",
+    "WGC-Mexico Championship",
+    "WGC-Workday Championship at The Concession",
+    "WM Phoenix Open",
+    "Waste Management Phoenix Open",
+    "Wells Fargo Championship",
+    "World Golf Championships-Mexico Championship",
+    "World Wide Technology Championship",
+    "World Wide Technology Championship at Mayakoba",
+    "Wyndham Championship",
+    "ZOZO CHAMPIONSHIP",
+    "Zurich Classic of New Orleans",
+    "the Memorial Tournament pres. by Nationwide",
+    "the Memorial Tournament pres. by Workday"
+  ],
+  "overviews": {
+    "2018 Masters Tournament": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 87,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Patrick Reed",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "2019 Masters Tournament": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 87,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Tiger Woods",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "2020 Masters Tournament": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 92,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Dustin Johnson",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "2021 Masters Tournament": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 88,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "3M Open": {
+      "course": "Parkland · 7,431 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 1080,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Jackson Koivun",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Kurt Kitayama",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Jhonattan Vegas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Lee Hodges",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Tony Finau",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "A Military Tribute at The Greenbrier": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Joaquín Niemann",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "AT&T Byron Nelson": {
+      "course": "Parkland · 7,468 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 312,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "K.H. Lee",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Sung Kang",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "AT&T Pebble Beach Pro-Am": {
+      "course": "Links · 6,972 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 1020,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Collin Morikawa",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Wyndham Clark",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Justin Rose",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Tom Hoge",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Arnold Palmer Invitational Pres. By Mastercard": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 244,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Tyrrell Hatton",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Francesco Molinari",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Arnold Palmer Invitational pres. by Mastercard": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 453,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Akshay Bhatia",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Russell Henley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Nico Echavarria",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Arnold Palmer Invitational presented by Mastercard": {
+      "course": "Parkland · 7,466 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 120,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "BMW Championship": {
+      "course": "Parkland · 7,500 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 543,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Wyndham Clark",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Keegan Bradley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Patrick Cantlay",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Bank of Utah Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 252,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Austin Smotherman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Michael Brennan",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Barbasol Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 444,
+      "recentWinners": [
+        {
+          "year": 2023,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Shane Lowry",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Troy Merritt",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Barracuda Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 834,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Brian Harman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Cameron Smith",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Abraham Ancer",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Baycurrent Classic": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 150,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Michael Brennan",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Bermuda Championship": {
+      "course": "Links · 7,000 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 78,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Biltmore Championship Asheville": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Jacob Bridgeman",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Black Desert Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Matt McCarty",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Butterfield Bermuda Championship": {
+      "course": "Links · 7,000 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 750,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Austin Smotherman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Adam Schenk",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Rafael Campos",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Camilo Villegas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Séamus Power",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "CIMB Classic": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 78,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Marc Leishman",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Cadillac Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 72,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Cameron Young",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "CareerBuilder Challenge": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Jon Rahm",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Charles Schwab Challenge": {
+      "course": "Parkland · 7,204 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 909,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Russell Henley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Ben Griffin",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Davis Riley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Emiliano Grillo",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Sam Burns",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Cognizant Classic": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 144,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Austin Eckroat",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Cognizant Classic in The Palm Beaches": {
+      "course": "Stadium · 7,054 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 267,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Nico Echavarria",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Joe Highsmith",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Corales Puntacana Championship": {
+      "course": "Resort · 7,677 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 297,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Ryan Fox",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Justin Thomas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Crypto.com Showdown": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 1,
+      "recentWinners": []
+    },
+    "Dell Technologies Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 98,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Bryson DeChambeau",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Desert Classic": {
+      "course": "Desert · 7,060 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Adam Long",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Farmers Insurance Open": {
+      "course": "Parkland · 7,765 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 1082,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Justin Rose",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Harris English",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Matthieu Pavon",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Max Homa",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Patrick Reed",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "FedEx St. Jude Championship": {
+      "course": "Parkland · 7,239 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 398,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Justin Rose",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Lucas Glover",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Sepp Straka",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "FedEx St. Jude Classic": {
+      "course": "Parkland · 7,239 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Dustin Johnson",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Fort Worth Invitational": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 121,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Justin Rose",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Fortinet Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2023,
+          "name": "Sahith Theegala",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Genesis Open": {
+      "course": "Parkland · 7,322 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 144,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "J.B. Holmes",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Genesis Scottish Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 784,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Tom Kim",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Chris Gotterup",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Robert MacIntyre",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Good Good Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 120,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Chad Ramey",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Hero World Challenge": {
+      "course": "Resort · 7,302 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 288,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Houston Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 420,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Jason Kokrak",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Lanto Griffin",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Ian Poulter",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "ISCO Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 468,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Tom Kim",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Chris Gotterup",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Robert MacIntyre",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "John Deere Classic": {
+      "course": "Parkland · 7,268 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 768,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Chris Gotterup",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Brian Campbell",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Emiliano Grillo",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Davis Thompson",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Sepp Straka",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Masters Tournament": {
+      "course": "Parkland · 7,510 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 454,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Justin Rose",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Jon Rahm",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Mayakoba Golf Classic": {
+      "course": "Resort · 7,008 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Brendon Todd",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Mayakoba Golf Classic presented by UNIFIN": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Mexico Open at Vidanta": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Jake Knapp",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Mexico Open at VidantaWorld": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": "Brian Campbell",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Myrtle Beach Classic": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 68,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "ONEflight Myrtle Beach Classic": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 144,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Kristoffer Reitan",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Sepp Straka",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "PGA Championship": {
+      "course": "Parkland · 7,400 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 1249,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Aaron Rai",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Brooks Koepka",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Phil Mickelson",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "PGA TOUR Q-School presented by Korn Ferry": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 509,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": "A.J. Ewart",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Lanto Griffin",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Harrison Endycott",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Presidents Cup": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 4,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": null,
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": null,
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Procore Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 288,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Patton Kizzire",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Puerto Rico Open": {
+      "course": "Resort · 7,513 yd",
+      "purse": "Purse tier 1",
+      "fieldSize": 777,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Akshay Bhatia",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Russell Henley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Nico Echavarria",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Quicken Loans National": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 120,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Francesco Molinari",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "RBC Canadian Open": {
+      "course": "Parkland · 7,108 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 1075,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Bud Cauley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Ryan Fox",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Robert MacIntyre",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Nick Taylor",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "RBC Heritage": {
+      "course": "Links · 7,099 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 1047,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Matt Fitzpatrick",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Justin Thomas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Matt Fitzpatrick",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Patrick Cantlay",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Rocket Classic": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 303,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Michael Thorbjornsen",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Aldrich Potgieter",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Rocket Mortgage Classic": {
+      "course": "Parkland · 7,376 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 937,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Cam Davis",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Rickie Fowler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Tony Finau",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Cam Davis",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2020,
+          "name": "Bryson DeChambeau",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Ryder Cup": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 4,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": null,
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": null,
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Safeway Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 300,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Stewart Cink",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Cameron Champ",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Sanderson Farms Championship": {
+      "course": "Parkland · 7,461 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 852,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": "Steven Fisk",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Kevin Yu",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Luke List",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Mackenzie Hughes",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Sam Burns",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Sentry Tournament of Champions": {
+      "course": "Resort · 7,596 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 221,
+      "recentWinners": [
+        {
+          "year": 2023,
+          "name": "Jon Rahm",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Cameron Smith",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Harris English",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2020,
+          "name": "Justin Thomas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Shriners Children's Open": {
+      "course": "Desert · 7,255 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 264,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "J.T. Poston",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Tom Kim",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Shriners Hospitals for Children Open": {
+      "course": "Desert · 7,255 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 144,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Kevin Na",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Sony Open in Hawaii": {
+      "course": "Parkland · 7,044 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 1273,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Chris Gotterup",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Nick Taylor",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Grayson Murray",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Si Woo Kim",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE CJ CUP @ NINE BRIDGES": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Justin Thomas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Brooks Koepka",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE CJ CUP @ SHADOW CREEK": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 78,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Jason Kokrak",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE CJ CUP @ SUMMIT": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 78,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE CJ CUP Byron Nelson": {
+      "course": "Parkland · 7,468 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 459,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Wyndham Clark",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Taylor Pendrith",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE CJ CUP in South Carolina": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 78,
+      "recentWinners": [
+        {
+          "year": 2022,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE NORTHERN TRUST": {
+      "course": "Parkland · 7,200 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 486,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Cameron Smith",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Tony Finau",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2020,
+          "name": "Dustin Johnson",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Patrick Reed",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Bryson DeChambeau",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "THE PLAYERS Championship": {
+      "course": "Stadium · 7,215 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 853,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Cameron Young",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Justin Thomas",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "TOUR Championship": {
+      "course": "Parkland · 7,346 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 179,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Tommy Fleetwood",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Texas Children's Houston Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 432,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Gary Woodland",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Min Woo Lee",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Stephan Jaeger",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The American Express": {
+      "course": "Desert · 7,060 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 937,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Sepp Straka",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Nick Dunlap",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Jon Rahm",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Hudson Swafford",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Genesis Invitational": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 703,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Jacob Bridgeman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Ludvig Åberg",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Jon Rahm",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Joaquín Niemann",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Honda Classic": {
+      "course": "Stadium · 7,140 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 720,
+      "recentWinners": [
+        {
+          "year": 2023,
+          "name": "Chris Kirk",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Sepp Straka",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Matt Jones",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2020,
+          "name": "Sungjae Im",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Keith Mitchell",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Match": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 160,
+      "recentWinners": [
+        {
+          "year": 2023,
+          "name": "Rickie Fowler",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Match: Champions for Change": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 1,
+      "recentWinners": []
+    },
+    "The Match: Champions for Charity": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 1,
+      "recentWinners": []
+    },
+    "The Memorial Tournament pres. by Workday": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 120,
+      "recentWinners": [
+        {
+          "year": 2023,
+          "name": "Denny McCarthy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Open": {
+      "course": "Links · 7,180 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 783,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Ryan Fox",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Brian Harman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Cameron Smith",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Open Championship": {
+      "course": "Links · 7,180 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Shane Lowry",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Players Championship": {
+      "course": "Stadium · 7,215 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 144,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Webb Simpson",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The RSM Classic": {
+      "course": "Resort · 7,005 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 1083,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Haotong Li",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2026,
+          "name": "Marco Penge",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2026,
+          "name": "Michael Thorbjornsen",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2026,
+          "name": "Max Greyserman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Sami Välimäki",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The Sentry": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 118,
+      "recentWinners": [
+        {
+          "year": 2025,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Chris Kirk",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "The ZOZO CHAMPIONSHIP": {
+      "course": "Parkland · 7,041 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Patrick Cantlay",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Tiger Woods",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Tour Championship": {
+      "course": "Parkland · 7,346 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 90,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Dustin Johnson",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Tiger Woods",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Travelers Championship": {
+      "course": "Parkland · 6,841 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 839,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Keegan Bradley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Tom Kim",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Truist Championship": {
+      "course": "Stadium · 7,521 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 144,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Kristoffer Reitan",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Sepp Straka",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "U.S. Open": {
+      "course": "Links · 7,300 yd",
+      "purse": "Purse tier 5",
+      "fieldSize": 1236,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Wyndham Clark",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "J.J. Spaun",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Bryson DeChambeau",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Wyndham Clark",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Matt Fitzpatrick",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Valero Texas Open": {
+      "course": "Parkland · 7,494 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 1008,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "J.J. Spaun",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Brian Harman",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Akshay Bhatia",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Corey Conners",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "J.J. Spaun",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Valspar Championship": {
+      "course": "Parkland · 7,340 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 885,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Matt Fitzpatrick",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Peter Malnati",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Taylor Moore",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Sam Burns",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "VidantaWorld Mexico Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 120,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Andrew Novak",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Vivint Houston Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 132,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Carlos Ortiz",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "WGC-FedEx St. Jude Invitational": {
+      "course": "Parkland · 7,239 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 207,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Abraham Ancer",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2020,
+          "name": "Justin Thomas",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Brooks Koepka",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "WGC-HSBC CHAMPIONS": {
+      "course": "Parkland · 7,241 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 156,
+      "recentWinners": [
+        {
+          "year": 2019,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Xander Schauffele",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "WGC-Mexico Championship": {
+      "course": "Parkland · 7,049 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 252,
+      "recentWinners": [
+        {
+          "year": 2020,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Martin Trainer",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "WGC-Workday Championship at The Concession": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 72,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Collin Morikawa",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "WM Phoenix Open": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 653,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Chris Gotterup",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Thomas Detry",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Nick Taylor",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Waste Management Phoenix Open": {
+      "course": "Desert · 7,261 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 396,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Brooks Koepka",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2020,
+          "name": "Webb Simpson",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Rickie Fowler",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Wells Fargo Championship": {
+      "course": "Parkland · 7,521 yd",
+      "purse": "Purse tier 4",
+      "fieldSize": 692,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Wyndham Clark",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Rory McIlroy",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Max Homa",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2018,
+          "name": "Jason Day",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "World Golf Championships-Mexico Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 64,
+      "recentWinners": [
+        {
+          "year": 2018,
+          "name": "Phil Mickelson",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "World Wide Technology Championship": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 492,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Blades Brown",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Ben Griffin",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Austin Eckroat",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Erik van Rooyen",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "World Wide Technology Championship at Mayakoba": {
+      "course": "Resort · 7,008 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 264,
+      "recentWinners": [
+        {
+          "year": 2022,
+          "name": "Russell Henley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Viktor Hovland",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Wyndham Championship": {
+      "course": "Parkland · 7,131 yd",
+      "purse": "Purse tier 2",
+      "fieldSize": 1395,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "Michael Brennan",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Cameron Young",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Aaron Rai",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Lucas Glover",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Tom Kim",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "ZOZO CHAMPIONSHIP": {
+      "course": "Parkland · 7,041 yd",
+      "purse": "Purse tier 3",
+      "fieldSize": 312,
+      "recentWinners": [
+        {
+          "year": 2024,
+          "name": "Nico Echavarria",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": "Collin Morikawa",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": "Keegan Bradley",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2021,
+          "name": "Hideki Matsuyama",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "Zurich Classic of New Orleans": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 4,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": null,
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": null,
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2023,
+          "name": null,
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2022,
+          "name": null,
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "the Memorial Tournament pres. by Nationwide": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 240,
+      "recentWinners": [
+        {
+          "year": 2021,
+          "name": "Jon Rahm",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2019,
+          "name": "Patrick Cantlay",
+          "tournament_rank": 1.0
+        }
+      ]
+    },
+    "the Memorial Tournament pres. by Workday": {
+      "course": null,
+      "purse": null,
+      "fieldSize": 218,
+      "recentWinners": [
+        {
+          "year": 2026,
+          "name": "J.T. Poston",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2026,
+          "name": "Ryan Gerard",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2025,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        },
+        {
+          "year": 2024,
+          "name": "Scottie Scheffler",
+          "tournament_rank": 1.0
+        }
+      ]
+    }
+  },
+  "weather": {
+    "Augusta National": [
+      {
+        "date": "2026-12-05",
+        "wave": "early",
+        "wind_mph": 6.6,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "wave": "late",
+        "wind_mph": 8.9,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "early",
+        "wind_mph": 11.0,
+        "scoring_adjustment": 0.049
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "late",
+        "wind_mph": 14.9,
+        "scoring_adjustment": 0.243
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "early",
+        "wind_mph": 11.5,
+        "scoring_adjustment": 0.073
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "late",
+        "wind_mph": 15.5,
+        "scoring_adjustment": 0.275
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "early",
+        "wind_mph": 6.0,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "late",
+        "wind_mph": 8.1,
+        "scoring_adjustment": 0.0
+      }
+    ],
+    "St Andrews (Old Course)": [
+      {
+        "date": "2026-12-05",
+        "wave": "early",
+        "wind_mph": 10.2,
+        "scoring_adjustment": 0.012
+      },
+      {
+        "date": "2026-12-05",
+        "wave": "late",
+        "wind_mph": 13.9,
+        "scoring_adjustment": 0.193
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "early",
+        "wind_mph": 4.8,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "late",
+        "wind_mph": 6.4,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "early",
+        "wind_mph": 12.4,
+        "scoring_adjustment": 0.118
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "late",
+        "wind_mph": 16.7,
+        "scoring_adjustment": 0.336
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "early",
+        "wind_mph": 14.5,
+        "scoring_adjustment": 0.224
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "late",
+        "wind_mph": 19.6,
+        "scoring_adjustment": 0.479
+      }
+    ],
+    "Pebble Beach": [
+      {
+        "date": "2026-12-05",
+        "wave": "early",
+        "wind_mph": 7.7,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "wave": "late",
+        "wind_mph": 10.4,
+        "scoring_adjustment": 0.022
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "early",
+        "wind_mph": 10.8,
+        "scoring_adjustment": 0.039
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "late",
+        "wind_mph": 14.6,
+        "scoring_adjustment": 0.229
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "early",
+        "wind_mph": 9.0,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "late",
+        "wind_mph": 12.1,
+        "scoring_adjustment": 0.107
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "early",
+        "wind_mph": 6.3,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "late",
+        "wind_mph": 8.6,
+        "scoring_adjustment": 0.0
+      }
+    ],
+    "TPC Sawgrass": [
+      {
+        "date": "2026-12-05",
+        "wave": "early",
+        "wind_mph": 5.1,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "wave": "late",
+        "wind_mph": 6.9,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "early",
+        "wind_mph": 6.7,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "late",
+        "wind_mph": 9.1,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "early",
+        "wind_mph": 9.8,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "late",
+        "wind_mph": 13.2,
+        "scoring_adjustment": 0.161
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "early",
+        "wind_mph": 4.2,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "late",
+        "wind_mph": 5.7,
+        "scoring_adjustment": 0.0
+      }
+    ],
+    "Bethpage Black": [
+      {
+        "date": "2026-12-05",
+        "wave": "early",
+        "wind_mph": 9.9,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "wave": "late",
+        "wind_mph": 13.4,
+        "scoring_adjustment": 0.168
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "early",
+        "wind_mph": 9.7,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "late",
+        "wind_mph": 13.1,
+        "scoring_adjustment": 0.157
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "early",
+        "wind_mph": 20.5,
+        "scoring_adjustment": 0.549
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "late",
+        "wind_mph": 27.7,
+        "scoring_adjustment": 1.273
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "early",
+        "wind_mph": 8.7,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "late",
+        "wind_mph": 11.7,
+        "scoring_adjustment": 0.086
+      }
+    ],
+    "__fallback__": [
+      {
+        "date": "2026-12-05",
+        "wave": "early",
+        "wind_mph": 6.6,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "wave": "late",
+        "wind_mph": 8.9,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "early",
+        "wind_mph": 11.0,
+        "scoring_adjustment": 0.049
+      },
+      {
+        "date": "2026-12-06",
+        "wave": "late",
+        "wind_mph": 14.9,
+        "scoring_adjustment": 0.243
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "early",
+        "wind_mph": 11.5,
+        "scoring_adjustment": 0.073
+      },
+      {
+        "date": "2026-12-07",
+        "wave": "late",
+        "wind_mph": 15.5,
+        "scoring_adjustment": 0.275
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "early",
+        "wind_mph": 6.0,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "wave": "late",
+        "wind_mph": 8.1,
+        "scoring_adjustment": 0.0
+      }
+    ]
+  },
+  "courseWeights": {
+    "default": {
+      "sg_ott": 0.25,
+      "sg_app": 0.35,
+      "sg_arg": 0.2,
+      "sg_putt": 0.2
+    },
+    "Augusta National": {
+      "sg_ott": 0.3,
+      "sg_app": 0.4,
+      "sg_arg": 0.15,
+      "sg_putt": 0.15
+    },
+    "Pebble Beach": {
+      "sg_ott": 0.2,
+      "sg_app": 0.35,
+      "sg_arg": 0.2,
+      "sg_putt": 0.25
+    },
+    "Muirfield": {
+      "sg_ott": 0.25,
+      "sg_app": 0.4,
+      "sg_arg": 0.2,
+      "sg_putt": 0.15
+    },
+    "Carnoustie": {
+      "sg_ott": 0.3,
+      "sg_app": 0.35,
+      "sg_arg": 0.2,
+      "sg_putt": 0.15
+    },
+    "Torrey Pines (South)": {
+      "sg_ott": 0.25,
+      "sg_app": 0.35,
+      "sg_arg": 0.2,
+      "sg_putt": 0.2
+    }
+  }
+}

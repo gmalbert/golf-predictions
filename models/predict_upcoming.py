@@ -14,12 +14,13 @@ from scrapers.espn_golf import get_espn_schedule
 DATA_DIR = Path(__file__).parent.parent / 'data_files'
 
 
-def get_upcoming_tournaments(days_ahead=90):
+def get_upcoming_tournaments(days_ahead=90, force_refresh=False):
     """
     Fetch upcoming PGA tournaments from ESPN.
     
     Args:
         days_ahead: How many days ahead to look (default 90)
+        force_refresh: Ignore cached schedule responses and re-download.
     
     Returns:
         DataFrame with upcoming tournaments
@@ -31,7 +32,7 @@ def get_upcoming_tournaments(days_ahead=90):
     events = []
     for year in [current_year, next_year]:
         try:
-            year_events = get_espn_schedule(year)
+            year_events = get_espn_schedule(year, force_refresh=force_refresh)
             events.extend(year_events)
         except Exception as e:
             print(f"Warning: Could not fetch {year} schedule: {e}")

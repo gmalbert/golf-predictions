@@ -17,12 +17,13 @@ from datetime import datetime, timedelta
 from shared_utils import polite_get, DATA_DIR
 
 
-def get_espn_schedule(year: int) -> list[dict]:
+def get_espn_schedule(year: int, force_refresh: bool = False) -> list[dict]:
     """
     Get list of PGA events for a season from ESPN API.
     
     Args:
         year: Season year (e.g., 2024)
+        force_refresh: Ignore the cached scoreboard response and re-download.
     
     Returns:
         List of event dictionaries with id, name, date
@@ -33,7 +34,7 @@ def get_espn_schedule(year: int) -> list[dict]:
         f"scoreboard?dates={year}"
     )
     
-    resp = polite_get(url, use_cache=True)
+    resp = polite_get(url, use_cache=True, force_refresh=force_refresh)
     data = resp.json()
     
     events = data.get("events", [])

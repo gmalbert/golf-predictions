@@ -166,7 +166,7 @@ def pregenerate(force: bool = False, days_ahead: int = DAYS_AHEAD) -> None:
 
     # upcoming first
     print(f"[pregenerate] Fetching upcoming tournaments (next {days_ahead} days)…")
-    upcoming = get_upcoming_tournaments(days_ahead=days_ahead)
+    upcoming = get_upcoming_tournaments(days_ahead=days_ahead, force_refresh=force)
 
     if upcoming.empty:
         print("[pregenerate] No upcoming tournaments found – nothing to cache.")
