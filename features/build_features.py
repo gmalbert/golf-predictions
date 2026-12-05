@@ -127,6 +127,23 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
     # course / tournament history avg (exclude current)
     df['course_history_avg_score'] = df.groupby(['player_id', 'tournament'])['numeric_total_score'].transform(lambda s: s.shift(1).expanding().mean())
 
+    # Course history is deliberately shifted: a row may only see prior visits.
+    # These are rank/score counterparts used by the reduced ranking model.
+    course_grp = df.groupby(['player_id', 'tournament'])
+    df['course_avg_finish_l5'] = course_grp['tournament_rank'].transform(
+        lambda s: s.shift(1).rolling(5, min_periods=1).mean()
+    )
+    df['course_made_cut_pct'] = course_grp['tournament_rank'].transform(
+        lambda s: s.shift(1).rolling(5, min_periods=1).apply(
+            lambda x: np.nanmean((x <= 70).astype(float)), raw=False
+        )
+    )
+    field_score = df.groupby('tournament_id')['numeric_total_score'].transform('mean')
+    df['_strokes_vs_field'] = df['numeric_total_score'] - field_score
+    df['course_avg_strokes_vs_field'] = course_grp['_strokes_vs_field'].transform(
+        lambda s: s.shift(1).rolling(5, min_periods=1).mean()
+    )
+
     # career best rank so far (min rank excluding current)
     df['career_best_rank'] = grp['tournament_rank'].transform(lambda s: s.shift(1).cummin())
 
@@ -140,7 +157,8 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
         'prior_count', 'prior_avg_score', 'prior_std_score', 'last_event_score', 'last_event_rank',
         'prior_avg_score_5', 'prior_avg_score_10', 'prior_std_score_5', 'prior_std_score_10',
         'prior_top10_rate_5', 'prior_top10_rate_10', 'days_since_last_event', 'tournaments_last_365d',
-        'season_to_date_avg_score', 'course_history_avg_score', 'career_best_rank', 'played_last_30d'
+        'season_to_date_avg_score', 'course_history_avg_score', 'course_avg_finish_l5',
+        'course_made_cut_pct', 'course_avg_strokes_vs_field', 'career_best_rank', 'played_last_30d'
     ]
 
     # Ensure columns exist (some may be missing if dataset had insufficient data)

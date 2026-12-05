@@ -21,6 +21,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
+from utils.probability import odds_band_calibration, tournament_metrics
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -85,6 +86,11 @@ def run_backtest(
     df = _load_feature_parquet()
     df["date"] = pd.to_datetime(df["date"], utc=True)
     df = df.sort_values("date").reset_index(drop=True)
+    # One player may appear twice in an upstream feed. Retain the first
+    # forecast-time row and represent dead heats as fractional winner shares.
+    dedupe_keys = [c for c in ["tournament_id", "year", "player_id"] if c in df.columns]
+    if dedupe_keys:
+        df = df.drop_duplicates(dedupe_keys, keep="first")
     df["won"] = (df["tournament_rank"] == 1).astype(int)
 
     tournaments = (
@@ -128,6 +134,7 @@ def run_backtest(
         probs = model.predict_proba(X_te)[:, 1]
         test  = test.copy()
         test["pred_prob"] = probs
+        audit = tournament_metrics(test, "pred_prob", "won")
 
         # Top-N accuracy
         top_n_hits = {}
@@ -165,6 +172,10 @@ def run_backtest(
             "date":       str(t_date.date()),
             "field_size": len(test),
             "auc":        round(auc, 4),
+            "field_log_loss": round(audit["field_log_loss"], 4),
+            "brier": round(audit["brier"], 5),
+            "top5_capture": int(audit["top5_capture"]),
+            "top10_capture": int(audit["top10_capture"]),
             **top_n_hits,
             "bet_amount":  round(bet_amount, 2),
             "bet_profit":  round(bet_profit, 2),
@@ -186,6 +197,8 @@ def run_backtest(
         "top5_accuracy":  f"{results_df['top5_hit'].mean():.1%}",
         "top10_accuracy": f"{results_df['top10_hit'].mean():.1%}",
         "top20_accuracy": f"{results_df['top20_hit'].mean():.1%}",
+        "mean_field_log_loss": round(results_df["field_log_loss"].mean(), 4),
+        "mean_brier": round(results_df["brier"].mean(), 5),
     }
     if simulate_betting:
         total_wagered = results_df["bet_amount"].sum()
