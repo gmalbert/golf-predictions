@@ -95,6 +95,9 @@ def select_features(df):
         'season_to_date_avg_score',  # Current season performance
         'course_history_avg_score',  # Performance at this specific course
         'played_last_30d',           # Recent activity
+        'course_avg_finish_l5',      # prior visits only
+        'course_made_cut_pct',
+        'course_avg_strokes_vs_field',
     ]
     
     # OWGR features (known before tournament)
@@ -291,6 +294,12 @@ def evaluate_model(model, X_train, X_val, X_test, y_train, y_val, y_test, featur
     train_proba = model.predict_proba(X_train)[:, 1]
     val_proba = model.predict_proba(X_val)[:, 1]
     test_proba = model.predict_proba(X_test)[:, 1]
+
+    # Platt calibration is fitted only on the held-out validation years and
+    # applied to test probabilities for an honest calibration comparison.
+    from models.calibration import fit_platt_calibrator
+    calibrator = fit_platt_calibrator(val_proba, y_val)
+    calibrated_test_proba = calibrator.predict_proba(test_proba.reshape(-1, 1))[:, 1]
     
     # Calculate metrics
     train_auc = roc_auc_score(y_train, train_proba)
@@ -304,6 +313,11 @@ def evaluate_model(model, X_train, X_val, X_test, y_train, y_val, y_test, featur
     train_ap = average_precision_score(y_train, train_proba)
     val_ap = average_precision_score(y_val, val_proba)
     test_ap = average_precision_score(y_test, test_proba)
+
+    # Persistable calibration evidence for the audit release gate.
+    from sklearn.metrics import brier_score_loss
+    test_brier = brier_score_loss(y_test, test_proba)
+    calibrated_test_brier = brier_score_loss(y_test, calibrated_test_proba)
     
     print(f"\n>> Performance Metrics:")
     print(f"\n  AUC-ROC (higher is better, max=1.0):")
@@ -320,6 +334,8 @@ def evaluate_model(model, X_train, X_val, X_test, y_train, y_val, y_test, featur
     print(f"    Train: {train_ap:.4f}")
     print(f"    Val:   {val_ap:.4f}")
     print(f"    Test:  {test_ap:.4f}")
+    print(f"\n  Test Brier score: {test_brier:.4f}")
+    print(f"  Calibrated test Brier score: {calibrated_test_brier:.4f}")
     
     # Feature importance
     importance_df = pd.DataFrame({

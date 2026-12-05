@@ -148,6 +148,9 @@ temp/
 chromedriver/
 geckodriver/
 
+# Agent tooling
+.commandcode/
+
 # IDE
 .vscode/settings.json
 .idea/

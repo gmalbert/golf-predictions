@@ -255,6 +255,30 @@ def predict_upcoming_tournament(tournament_name, tournament_id=None, tournament_
     
     # Make predictions
     predictions = predict_field(current_features, model, feature_cols)
+
+    # Apply the validation-fitted Platt scaler when available, before
+    # field-level normalization. Missing calibrator means an older saved model
+    # remains backward compatible.
+    from models.calibration import apply_platt_calibration
+    predictions['win_probability'] = apply_platt_calibration(predictions['win_probability'])
+
+    # A tournament is a mutually exclusive winner market. Keep output coherent
+    # even if the underlying classifier was fitted row-by-row.
+    from utils.probability import normalize_within_field
+    predictions['win_probability'] = normalize_within_field(predictions['win_probability'])
+
+    # Withdrawals are competing risks, not poor scores. Exclude explicitly
+    # flagged players from active recommendations and renormalize the field.
+    import json
+    wd_path = DATA_DIR / 'current_tournament_wds.json'
+    if wd_path.exists():
+        try:
+            withdrawn = {str(item.get('player', '')).strip().lower() for item in json.loads(wd_path.read_text())}
+            predictions['withdrawn'] = predictions['name'].astype(str).str.strip().str.lower().isin(withdrawn)
+            predictions.loc[predictions['withdrawn'], 'win_probability'] = 0.0
+            predictions['win_probability'] = normalize_within_field(predictions['win_probability'])
+        except (OSError, ValueError, TypeError):
+            predictions['withdrawn'] = False
     
     # Apply OWGR-based adjustment to better differentiate elite players
     # The raw model predictions are too flat - boost elite players
@@ -275,10 +299,8 @@ def predict_upcoming_tournament(tournament_name, tournament_id=None, tournament_
         # Drop the temporary column
         predictions = predictions.drop(columns=['quality_multiplier'])
     
-    # Normalize probabilities to sum to 1.0
-    total_prob = predictions['win_probability'].sum()
-    if total_prob > 0:
-        predictions['win_probability'] = predictions['win_probability'] / total_prob
+    # Normalize probabilities to sum to 1.0 after all forecast-time adjustments.
+    predictions['win_probability'] = normalize_within_field(predictions['win_probability'])
     
     # Re-sort by updated probabilities
     predictions = predictions.sort_values('win_probability', ascending=False).reset_index(drop=True)

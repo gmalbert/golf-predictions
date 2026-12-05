@@ -98,6 +98,45 @@ class Bet(Base):
     notes         = Column(String, default="")
 
 
+class OddsSnapshot(Base):
+    """Timestamped market observation for CLV and price-shopping audit trails."""
+    __tablename__ = "odds_snapshots"
+
+    id            = Column(Integer, primary_key=True)
+    tournament    = Column(String, nullable=False)
+    player_name   = Column(String, nullable=False)
+    market        = Column(String, default="outright")
+    bookmaker     = Column(String)
+    american_odds = Column(Integer)
+    novig_prob    = Column(Float)
+    captured_at   = Column(DateTime, default=datetime.utcnow, nullable=False)
+
+
+class WithdrawalEvent(Base):
+    """Competing-risk status, kept separate from finish and scoring data."""
+    __tablename__ = "withdrawal_events"
+
+    id          = Column(Integer, primary_key=True)
+    tournament  = Column(String, nullable=False)
+    player_name = Column(String, nullable=False)
+    status      = Column(String, nullable=False)  # WD / MDF / DQ / suspended
+    reason      = Column(String)
+    reported_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+
+
+class TeeTime(Base):
+    """Tee-time and wave record for weather-wave analysis."""
+    __tablename__ = "tee_times"
+
+    id          = Column(Integer, primary_key=True)
+    tournament  = Column(String, nullable=False)
+    player_name = Column(String, nullable=False)
+    round       = Column(Integer)
+    tee_time    = Column(DateTime)
+    wave        = Column(String)
+    source      = Column(String, default="pga")
+
+
 # ── Initialisation ────────────────────────────────────────────────────────────
 
 def init_db(db_url: str | None = None):
