@@ -1,13 +1,13 @@
 {
   "meta": {
     "sport": "Golf",
-    "generated_at": "2026-12-05T19:41:46.340836+00:00",
+    "generated_at": "2026-12-06T02:00:15.019073+00:00",
     "model_version": "1.0.0",
     "tier_definition": "edge-v1",
     "season": "2026",
     "status": "pipeline_pending",
-    "source_generated_at": null,
-    "notes": "No dated model predictions in the next seven days"
+    "source_generated_at": "2026-12-06T02:00:12.057626+00:00",
+    "notes": "No model/market pairs for the same upcoming event and player"
   },
   "bets": []
 }
