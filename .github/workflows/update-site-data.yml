@@ -104,20 +104,46 @@ jobs:
 
       # ── Commit refreshed artifacts ───────────────────────────────────────
       - name: Commit updated data
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: nightly static site data refresh [skip ci]"
-          file_pattern: |
-            data_files/*.parquet
-            data_files/*.csv
-            data_files/*.json
-            data_files/predictions_cache/*.parquet
-            data_files/predictions_cache/manifest.json
-            data_files/live_trajectories/*.parquet
-            models/saved_models/latest_predictions.csv
-            models/saved_models/winner_probability_calibrator.json
-            web/public/data/*.json
-            web/public/data/**/*.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- \
+            'data_files/*.parquet' \
+            'data_files/*.csv' \
+            'data_files/*.json' \
+            'data_files/predictions_cache/*.parquet' \
+            'data_files/predictions_cache/manifest.json' \
+            'data_files/live_trajectories/*.parquet' \
+            'models/saved_models/latest_predictions.csv' \
+            'models/saved_models/winner_probability_calibrator.json' \
+            'web/public/data/*.json' \
+            'web/public/data/**/*.json'
+
+          if git diff --cached --quiet; then
+            echo "No refreshed data changes to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: nightly static site data refresh [skip ci]"
+
+          # Other data workflows can update main while this refresh is running.
+          # Rebase the generated commit onto the latest tip and retry the push.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$GITHUB_REF_NAME"
+            # On overlap, preserve this run's newly generated artifact version.
+            git rebase -X theirs "origin/$GITHUB_REF_NAME"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying against the latest branch tip."
+            sleep "$((attempt * 2))"
+          done
+
+          echo "Could not push refreshed data after 5 attempts." >&2
+          exit 1
+
 
       - name: Upload debug logs on failure
         if: failure()
