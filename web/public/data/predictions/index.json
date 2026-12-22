@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:12:48.882946+00:00",
+  "generated_at": "2026-12-22T10:00:54.619338+00:00",
   "historical": [
     {
       "key": "3m_open_2026",
@@ -217,6 +217,13 @@
       "tournament": "AT&T Pebble Beach Pro-Am",
       "year": 2019,
       "fieldSize": 156
+    },
+    {
+      "key": "austin_championship_pres_by_compliance_solutions_2026",
+      "display": "Austin Championship PRES. By Compliance Solutions (2026)",
+      "tournament": "Austin Championship pres. by Compliance Solutions",
+      "year": 2026,
+      "fieldSize": 120
     },
     {
       "key": "bank_of_utah_championship_2026",
@@ -828,13 +835,6 @@
       "fieldSize": 160
     },
     {
-      "key": "good_good_championship_2026",
-      "display": "Good Good Championship (2026)",
-      "tournament": "Good Good Championship",
-      "year": 2026,
-      "fieldSize": 120
-    },
-    {
       "key": "hero_world_challenge_2026",
       "display": "Hero World Challenge (2026)",
       "tournament": "Hero World Challenge",
@@ -1337,6 +1337,13 @@
       "tournament": "PGA Championship",
       "year": 2018,
       "fieldSize": 156
+    },
+    {
+      "key": "pga_tour_q_school_presented_by_korn_ferry_2026",
+      "display": "PGA Tour Q-School Presented By Korn Ferry (2026)",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "year": 2026,
+      "fieldSize": 161
     },
     {
       "key": "pga_tour_q_school_presented_by_korn_ferry_2025",
@@ -2594,17 +2601,6 @@
   ],
   "upcoming": [
     {
-      "key": "401909147",
-      "display": "PGA Tour Q-School presented by Korn Ferry - Dec 10, 2026",
-      "name": "PGA Tour Q-School presented by Korn Ferry",
-      "id": "401909147",
-      "date": "2026-12-10T05:00:00+00:00",
-      "dateLabel": "Dec 10, 2026",
-      "hasOdds": false,
-      "fieldSize": 156,
-      "activeFallback": false
-    },
-    {
       "key": "401916371",
       "display": "The American Express - Jan 21, 2027",
       "name": "The American Express",
@@ -2691,10 +2687,32 @@
       "hasOdds": false,
       "fieldSize": 156,
       "activeFallback": false
+    },
+    {
+      "key": "401916379",
+      "display": "THE PLAYERS Championship - Mar 11, 2027",
+      "name": "THE PLAYERS Championship",
+      "id": "401916379",
+      "date": "2027-03-11T05:00:00+00:00",
+      "dateLabel": "Mar 11, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916380",
+      "display": "Arnold Palmer Invitational pres. by Mastercard - Mar 18, 2027",
+      "name": "Arnold Palmer Invitational pres. by Mastercard",
+      "id": "401916380",
+      "date": "2027-03-18T04:00:00+00:00",
+      "dateLabel": "Mar 18, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
     }
   ],
   "defaultHistorical": "3m_open_2026",
-  "defaultUpcoming": "401909147",
+  "defaultUpcoming": "401916371",
   "eventOptions": [
     "Masters (Apr 2026)",
     "PGA Championship (May 2026)",

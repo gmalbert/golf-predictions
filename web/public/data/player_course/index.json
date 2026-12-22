@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:12:52.711012+00:00",
+  "generated_at": "2026-12-22T10:00:57.071869+00:00",
   "tournaments": [
     {
       "key": "2018_masters_tournament_349003d4",
@@ -74,6 +74,13 @@
     {
       "key": "arnold_palmer_invitational_presented_by_mastercard_de085eb4",
       "name": "Arnold Palmer Invitational presented by Mastercard",
+      "rows": 120,
+      "hasSG": true,
+      "hasDriving": true
+    },
+    {
+      "key": "austin_championship_pres_by_compliance_solutions_0b6b6b0e",
+      "name": "Austin Championship pres. by Compliance Solutions",
       "rows": 120,
       "hasSG": true,
       "hasDriving": true
@@ -261,13 +268,6 @@
       "hasDriving": true
     },
     {
-      "key": "good_good_championship_e6cc4a8e",
-      "name": "Good Good Championship",
-      "rows": 120,
-      "hasSG": true,
-      "hasDriving": true
-    },
-    {
       "key": "hero_world_challenge_21387618",
       "name": "Hero World Challenge",
       "rows": 288,
@@ -355,6 +355,13 @@
       "key": "pga_tour_q_school_presented_by_korn_ferry_408b69f4",
       "name": "PGA TOUR Q-School presented by Korn Ferry",
       "rows": 509,
+      "hasSG": true,
+      "hasDriving": true
+    },
+    {
+      "key": "pga_tour_q_school_presented_by_korn_ferry_bb0e79ba",
+      "name": "PGA Tour Q-School presented by Korn Ferry",
+      "rows": 161,
       "hasSG": true,
       "hasDriving": true
     },
@@ -11316,12 +11323,14 @@
         "tournament_rank": 142.0
       }
     ],
-    "Josele Ballester": [
+    "Jose Luis Ballester": [
       {
         "year": 2026,
         "tournament": "The Open",
         "tournament_rank": 46.0
-      },
+      }
+    ],
+    "Josele Ballester": [
       {
         "year": 2025,
         "tournament": "Masters Tournament",
