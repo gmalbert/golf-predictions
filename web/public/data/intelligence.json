@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:18:36.629419+00:00",
+  "generated_at": "2026-12-25T10:03:19.535842+00:00",
   "tournaments": [
     "2018 Masters Tournament",
     "2019 Masters Tournament",
@@ -2430,28 +2430,16 @@
   "weather": {
     "Augusta National": [
       {
-        "date": "2026-12-24",
-        "wave": "early",
-        "wind_mph": 11.2,
-        "scoring_adjustment": 0.062
-      },
-      {
-        "date": "2026-12-24",
-        "wave": "late",
-        "wind_mph": 15.2,
-        "scoring_adjustment": 0.261
-      },
-      {
         "date": "2026-12-25",
         "wave": "early",
-        "wind_mph": 12.6,
-        "scoring_adjustment": 0.131
+        "wind_mph": 10.6,
+        "scoring_adjustment": 0.028
       },
       {
         "date": "2026-12-25",
         "wave": "late",
-        "wind_mph": 17.1,
-        "scoring_adjustment": 0.354
+        "wind_mph": 14.3,
+        "scoring_adjustment": 0.215
       },
       {
         "date": "2026-12-26",
@@ -2468,240 +2456,240 @@
       {
         "date": "2026-12-27",
         "wave": "early",
-        "wind_mph": 9.3,
+        "wind_mph": 9.6,
         "scoring_adjustment": 0.0
       },
       {
         "date": "2026-12-27",
         "wave": "late",
-        "wind_mph": 12.6,
-        "scoring_adjustment": 0.129
+        "wind_mph": 13.0,
+        "scoring_adjustment": 0.15
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "early",
+        "wind_mph": 7.2,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "late",
+        "wind_mph": 9.8,
+        "scoring_adjustment": 0.0
       }
     ],
     "St Andrews (Old Course)": [
       {
-        "date": "2026-12-24",
-        "wave": "early",
-        "wind_mph": 15.4,
-        "scoring_adjustment": 0.271
-      },
-      {
-        "date": "2026-12-24",
-        "wave": "late",
-        "wind_mph": 20.9,
-        "scoring_adjustment": 0.587
-      },
-      {
         "date": "2026-12-25",
         "wave": "early",
-        "wind_mph": 13.9,
-        "scoring_adjustment": 0.195
+        "wind_mph": 10.8,
+        "scoring_adjustment": 0.041
       },
       {
         "date": "2026-12-25",
         "wave": "late",
-        "wind_mph": 18.8,
-        "scoring_adjustment": 0.44
+        "wind_mph": 14.6,
+        "scoring_adjustment": 0.232
       },
       {
         "date": "2026-12-26",
         "wave": "early",
-        "wind_mph": 15.8,
-        "scoring_adjustment": 0.29
+        "wind_mph": 16.4,
+        "scoring_adjustment": 0.319
       },
       {
         "date": "2026-12-26",
         "wave": "late",
-        "wind_mph": 21.4,
-        "scoring_adjustment": 0.637
+        "wind_mph": 22.2,
+        "scoring_adjustment": 0.715
       },
       {
         "date": "2026-12-27",
         "wave": "early",
-        "wind_mph": 18.6,
-        "scoring_adjustment": 0.432
+        "wind_mph": 16.7,
+        "scoring_adjustment": 0.337
       },
       {
         "date": "2026-12-27",
         "wave": "late",
-        "wind_mph": 25.2,
-        "scoring_adjustment": 1.022
+        "wind_mph": 22.7,
+        "scoring_adjustment": 0.765
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "early",
+        "wind_mph": 16.7,
+        "scoring_adjustment": 0.337
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "late",
+        "wind_mph": 22.7,
+        "scoring_adjustment": 0.765
       }
     ],
     "Pebble Beach": [
       {
-        "date": "2026-12-24",
-        "wave": "early",
-        "wind_mph": 18.1,
-        "scoring_adjustment": 0.406
-      },
-      {
-        "date": "2026-12-24",
-        "wave": "late",
-        "wind_mph": 24.5,
-        "scoring_adjustment": 0.951
-      },
-      {
         "date": "2026-12-25",
         "wave": "early",
-        "wind_mph": 26.5,
-        "scoring_adjustment": 1.151
+        "wind_mph": 18.3,
+        "scoring_adjustment": 0.414
       },
       {
         "date": "2026-12-25",
         "wave": "late",
-        "wind_mph": 35.9,
-        "scoring_adjustment": 2.087
+        "wind_mph": 24.7,
+        "scoring_adjustment": 0.972
       },
       {
         "date": "2026-12-26",
         "wave": "early",
-        "wind_mph": 17.9,
-        "scoring_adjustment": 0.395
+        "wind_mph": 27.2,
+        "scoring_adjustment": 1.22
       },
       {
         "date": "2026-12-26",
         "wave": "late",
-        "wind_mph": 24.2,
-        "scoring_adjustment": 0.922
+        "wind_mph": 36.8,
+        "scoring_adjustment": 2.18
       },
       {
         "date": "2026-12-27",
         "wave": "early",
-        "wind_mph": 6.1,
+        "wind_mph": 6.3,
         "scoring_adjustment": 0.0
       },
       {
         "date": "2026-12-27",
         "wave": "late",
-        "wind_mph": 8.2,
+        "wind_mph": 8.5,
         "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "early",
+        "wind_mph": 14.6,
+        "scoring_adjustment": 0.232
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "late",
+        "wind_mph": 19.8,
+        "scoring_adjustment": 0.49
       }
     ],
     "TPC Sawgrass": [
       {
-        "date": "2026-12-24",
-        "wave": "early",
-        "wind_mph": 17.1,
-        "scoring_adjustment": 0.356
-      },
-      {
-        "date": "2026-12-24",
-        "wave": "late",
-        "wind_mph": 23.2,
-        "scoring_adjustment": 0.815
-      },
-      {
         "date": "2026-12-25",
         "wave": "early",
-        "wind_mph": 12.8,
-        "scoring_adjustment": 0.142
+        "wind_mph": 14.0,
+        "scoring_adjustment": 0.202
       },
       {
         "date": "2026-12-25",
         "wave": "late",
-        "wind_mph": 17.4,
-        "scoring_adjustment": 0.368
+        "wind_mph": 19.0,
+        "scoring_adjustment": 0.45
       },
       {
         "date": "2026-12-26",
         "wave": "early",
-        "wind_mph": 6.2,
+        "wind_mph": 9.3,
         "scoring_adjustment": 0.0
       },
       {
         "date": "2026-12-26",
         "wave": "late",
-        "wind_mph": 8.4,
-        "scoring_adjustment": 0.0
+        "wind_mph": 12.6,
+        "scoring_adjustment": 0.132
       },
       {
         "date": "2026-12-27",
         "wave": "early",
-        "wind_mph": 10.1,
-        "scoring_adjustment": 0.004
+        "wind_mph": 5.5,
+        "scoring_adjustment": 0.0
       },
       {
         "date": "2026-12-27",
         "wave": "late",
-        "wind_mph": 13.6,
-        "scoring_adjustment": 0.182
+        "wind_mph": 7.5,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "early",
+        "wind_mph": 5.3,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "late",
+        "wind_mph": 7.1,
+        "scoring_adjustment": 0.0
       }
     ],
     "Bethpage Black": [
       {
-        "date": "2026-12-24",
-        "wave": "early",
-        "wind_mph": 25.5,
-        "scoring_adjustment": 1.046
-      },
-      {
-        "date": "2026-12-24",
-        "wave": "late",
-        "wind_mph": 34.4,
-        "scoring_adjustment": 1.944
-      },
-      {
         "date": "2026-12-25",
-        "wave": "early",
-        "wind_mph": 14.9,
-        "scoring_adjustment": 0.245
-      },
-      {
-        "date": "2026-12-25",
-        "wave": "late",
-        "wind_mph": 20.2,
-        "scoring_adjustment": 0.515
-      },
-      {
-        "date": "2026-12-26",
-        "wave": "early",
-        "wind_mph": 12.1,
-        "scoring_adjustment": 0.107
-      },
-      {
-        "date": "2026-12-26",
-        "wave": "late",
-        "wind_mph": 16.4,
-        "scoring_adjustment": 0.322
-      },
-      {
-        "date": "2026-12-27",
         "wave": "early",
         "wind_mph": 13.9,
-        "scoring_adjustment": 0.195
+        "scoring_adjustment": 0.197
+      },
+      {
+        "date": "2026-12-25",
+        "wave": "late",
+        "wind_mph": 18.9,
+        "scoring_adjustment": 0.443
+      },
+      {
+        "date": "2026-12-26",
+        "wave": "early",
+        "wind_mph": 10.7,
+        "scoring_adjustment": 0.036
+      },
+      {
+        "date": "2026-12-26",
+        "wave": "late",
+        "wind_mph": 14.5,
+        "scoring_adjustment": 0.225
+      },
+      {
+        "date": "2026-12-27",
+        "wave": "early",
+        "wind_mph": 13.2,
+        "scoring_adjustment": 0.16
       },
       {
         "date": "2026-12-27",
         "wave": "late",
-        "wind_mph": 18.8,
-        "scoring_adjustment": 0.44
+        "wind_mph": 17.9,
+        "scoring_adjustment": 0.393
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "early",
+        "wind_mph": 23.7,
+        "scoring_adjustment": 0.866
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "late",
+        "wind_mph": 32.0,
+        "scoring_adjustment": 1.701
       }
     ],
     "__fallback__": [
       {
-        "date": "2026-12-24",
-        "wave": "early",
-        "wind_mph": 11.2,
-        "scoring_adjustment": 0.062
-      },
-      {
-        "date": "2026-12-24",
-        "wave": "late",
-        "wind_mph": 15.2,
-        "scoring_adjustment": 0.261
-      },
-      {
         "date": "2026-12-25",
         "wave": "early",
-        "wind_mph": 12.6,
-        "scoring_adjustment": 0.131
+        "wind_mph": 10.6,
+        "scoring_adjustment": 0.028
       },
       {
         "date": "2026-12-25",
         "wave": "late",
-        "wind_mph": 17.1,
-        "scoring_adjustment": 0.354
+        "wind_mph": 14.3,
+        "scoring_adjustment": 0.215
       },
       {
         "date": "2026-12-26",
@@ -2718,14 +2706,26 @@
       {
         "date": "2026-12-27",
         "wave": "early",
-        "wind_mph": 9.3,
+        "wind_mph": 9.6,
         "scoring_adjustment": 0.0
       },
       {
         "date": "2026-12-27",
         "wave": "late",
-        "wind_mph": 12.6,
-        "scoring_adjustment": 0.129
+        "wind_mph": 13.0,
+        "scoring_adjustment": 0.15
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "early",
+        "wind_mph": 7.2,
+        "scoring_adjustment": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "wave": "late",
+        "wind_mph": 9.8,
+        "scoring_adjustment": 0.0
       }
     ]
   },

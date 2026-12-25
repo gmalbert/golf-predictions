@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:18:36.649951+00:00",
+  "generated_at": "2026-12-25T10:03:19.552257+00:00",
   "modelAvailable": true,
   "oddsAvailable": true,
   "featureFile": "espn_with_extended_features.parquet",
@@ -20,6 +20,6 @@
   },
   "predictions": {
     "historical": 371,
-    "upcoming": 10
+    "upcoming": 11
   }
 }

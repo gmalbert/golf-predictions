@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:18:31.349092+00:00",
+  "generated_at": "2026-12-25T10:03:15.217079+00:00",
   "historical": [
     {
       "key": "3m_open_2026",
@@ -2706,6 +2706,17 @@
       "id": "401916380",
       "date": "2027-03-18T04:00:00+00:00",
       "dateLabel": "Mar 18, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916381",
+      "display": "Texas Children's Houston Open - Mar 25, 2027",
+      "name": "Texas Children's Houston Open",
+      "id": "401916381",
+      "date": "2027-03-25T04:00:00+00:00",
+      "dateLabel": "Mar 25, 2027",
       "hasOdds": false,
       "fieldSize": 156,
       "activeFallback": false
