@@ -1,14 +1,14 @@
 {
   "available": true,
-  "generated_at": "2026-12-29T10:54:20.678760+00:00",
+  "generated_at": "2026-12-30T10:45:20.661806+00:00",
   "overall": {
     "rows": [
       {
         "split": "Validation",
-        "AUC-ROC": 0.7584938704028021,
-        "Log Loss": 0.1389371156692505,
-        "Average Precision": 0.044422589462373915,
-        "Brier Score": 0.03423517197370529,
+        "AUC-ROC": 0.7570967114224557,
+        "Log Loss": 0.14069388806819916,
+        "Average Precision": 0.04453817232717608,
+        "Brier Score": 0.034832458943128586,
         "Total Samples": 5189.0,
         "Positive Samples": 50.0,
         "Negative Samples": 5139.0,
@@ -16,10 +16,10 @@
       },
       {
         "split": "Test",
-        "AUC-ROC": 0.7146588649075658,
-        "Log Loss": 0.18748162686824799,
-        "Average Precision": 0.024902268296142477,
-        "Brier Score": 0.04904153198003769,
+        "AUC-ROC": 0.7154091358387353,
+        "Log Loss": 0.18773487210273743,
+        "Average Precision": 0.024690440804476417,
+        "Brier Score": 0.0491589792072773,
         "Total Samples": 5190.0,
         "Positive Samples": 49.0,
         "Negative Samples": 5141.0,
@@ -27,20 +27,20 @@
       }
     ],
     "validation": {
-      "AUC-ROC": 0.7584938704028021,
-      "Log Loss": 0.1389371156692505,
-      "Average Precision": 0.044422589462373915,
-      "Brier Score": 0.03423517197370529,
+      "AUC-ROC": 0.7570967114224557,
+      "Log Loss": 0.14069388806819916,
+      "Average Precision": 0.04453817232717608,
+      "Brier Score": 0.034832458943128586,
       "Total Samples": 5189,
       "Positive Samples": 50,
       "Negative Samples": 5139,
       "Class Imbalance Ratio": 0.009635767970707265
     },
     "test": {
-      "AUC-ROC": 0.7146588649075658,
-      "Log Loss": 0.18748162686824799,
-      "Average Precision": 0.024902268296142477,
-      "Brier Score": 0.04904153198003769,
+      "AUC-ROC": 0.7154091358387353,
+      "Log Loss": 0.18773487210273743,
+      "Average Precision": 0.024690440804476417,
+      "Brier Score": 0.0491589792072773,
       "Total Samples": 5190,
       "Positive Samples": 49,
       "Negative Samples": 5141,
@@ -57,8 +57,8 @@
     {
       "Top N": 5,
       "Tournaments": 46,
-      "Correct Predictions": 8,
-      "Top-N Accuracy": 0.17391304347826086
+      "Correct Predictions": 7,
+      "Top-N Accuracy": 0.15217391304347827
     },
     {
       "Top N": 10,
@@ -84,75 +84,68 @@
       {
         "Bin": 1,
         "Count": 2967,
-        "Mean Predicted Prob": 0.038809165358543396,
+        "Mean Predicted Prob": 0.038843683898448944,
         "Actual Win Rate": 0.003707448601280755,
-        "Calibration Error": 0.03510171675726264
+        "Calibration Error": 0.03513623529716819
       },
       {
         "Bin": 2,
-        "Count": 1031,
-        "Mean Predicted Prob": 0.14591045677661896,
-        "Actual Win Rate": 0.014548981571290009,
-        "Calibration Error": 0.13136147520532895
+        "Count": 1028,
+        "Mean Predicted Prob": 0.14598624408245087,
+        "Actual Win Rate": 0.013618677042801557,
+        "Calibration Error": 0.1323675670396493
       },
       {
         "Bin": 3,
-        "Count": 511,
-        "Mean Predicted Prob": 0.24426746368408203,
-        "Actual Win Rate": 0.01761252446183953,
-        "Calibration Error": 0.2266549392222425
+        "Count": 512,
+        "Mean Predicted Prob": 0.24382320046424866,
+        "Actual Win Rate": 0.01953125,
+        "Calibration Error": 0.22429195046424866
       },
       {
         "Bin": 4,
-        "Count": 275,
-        "Mean Predicted Prob": 0.34340378642082214,
-        "Actual Win Rate": 0.01818181818181818,
-        "Calibration Error": 0.32522196823900396
+        "Count": 276,
+        "Mean Predicted Prob": 0.3428517282009125,
+        "Actual Win Rate": 0.018115942028985508,
+        "Calibration Error": 0.32473578617192694
       },
       {
         "Bin": 5,
-        "Count": 150,
-        "Mean Predicted Prob": 0.4471489489078522,
-        "Actual Win Rate": 0.02666666666666667,
-        "Calibration Error": 0.4204822822411855
+        "Count": 149,
+        "Mean Predicted Prob": 0.4459768235683441,
+        "Actual Win Rate": 0.03355704697986577,
+        "Calibration Error": 0.41241977658847834
       },
       {
         "Bin": 6,
-        "Count": 117,
-        "Mean Predicted Prob": 0.5425816178321838,
-        "Actual Win Rate": 0.008547008547008548,
-        "Calibration Error": 0.5340346092851753
+        "Count": 118,
+        "Mean Predicted Prob": 0.5437561273574829,
+        "Actual Win Rate": 0.0,
+        "Calibration Error": 0.5437561273574829
       },
       {
         "Bin": 7,
-        "Count": 64,
-        "Mean Predicted Prob": 0.6473262906074524,
-        "Actual Win Rate": 0.03125,
-        "Calibration Error": 0.6160762906074524
+        "Count": 65,
+        "Mean Predicted Prob": 0.6486167311668396,
+        "Actual Win Rate": 0.03076923076923077,
+        "Calibration Error": 0.6178475003976088
       },
       {
         "Bin": 8,
-        "Count": 51,
-        "Mean Predicted Prob": 0.7470688223838806,
+        "Count": 52,
+        "Mean Predicted Prob": 0.7480767965316772,
         "Actual Win Rate": 0.0,
-        "Calibration Error": 0.7470688223838806
+        "Calibration Error": 0.7480767965316772
       },
       {
         "Bin": 9,
         "Count": 23,
-        "Mean Predicted Prob": 0.8330386877059937,
+        "Mean Predicted Prob": 0.8380630612373352,
         "Actual Win Rate": 0.08695652173913043,
-        "Calibration Error": 0.7460821659668633
-      },
-      {
-        "Bin": 10,
-        "Count": 1,
-        "Mean Predicted Prob": 0.9007983207702637,
-        "Actual Win Rate": 0.0,
-        "Calibration Error": 0.9007983207702637
+        "Calibration Error": 0.7511065394982048
       }
     ],
-    "ece": 0.12832016610111574
+    "ece": 0.1284656889707941
   },
   "feature_importance": [
     {
@@ -423,12 +416,12 @@
       {
         "year": 2026,
         "topN": "Top 5",
-        "accuracy": 0.14285714285714285
+        "accuracy": 0.11904761904761904
       },
       {
         "year": 2026,
         "topN": "Top 10",
-        "accuracy": 0.2619047619047619
+        "accuracy": 0.23809523809523808
       },
       {
         "year": 2026,
