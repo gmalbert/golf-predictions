@@ -3,7 +3,7 @@
     "tournament_name": "The American Express",
     "tournament_id": "401916371",
     "tournament_date": "2027-01-21T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:53.890793+00:00",
+    "cached_at": "2026-12-31T10:35:52.132313+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -11,7 +11,7 @@
     "tournament_name": "The Sentry",
     "tournament_id": "401916372",
     "tournament_date": "2027-01-27T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:53.986925+00:00",
+    "cached_at": "2026-12-31T10:35:52.216230+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -19,7 +19,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": "401916373",
     "tournament_date": "2027-02-04T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.085504+00:00",
+    "cached_at": "2026-12-31T10:35:52.299101+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -27,7 +27,7 @@
     "tournament_name": "WM Phoenix Open",
     "tournament_id": "401916374",
     "tournament_date": "2027-02-11T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.180929+00:00",
+    "cached_at": "2026-12-31T10:35:52.443250+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -35,7 +35,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": "401916375",
     "tournament_date": "2027-02-18T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.274140+00:00",
+    "cached_at": "2026-12-31T10:35:52.524331+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -43,7 +43,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": "401916376",
     "tournament_date": "2027-02-18T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.366526+00:00",
+    "cached_at": "2026-12-31T10:35:52.662218+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -51,7 +51,7 @@
     "tournament_name": "Cognizant Classic in The Palm Beaches",
     "tournament_id": "401916377",
     "tournament_date": "2027-02-25T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.459237+00:00",
+    "cached_at": "2026-12-31T10:35:52.743103+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -59,7 +59,7 @@
     "tournament_name": "Cadillac Championship",
     "tournament_id": "401916378",
     "tournament_date": "2027-03-04T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.554253+00:00",
+    "cached_at": "2026-12-31T10:35:52.826561+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -67,7 +67,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": "401916379",
     "tournament_date": "2027-03-11T05:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.647088+00:00",
+    "cached_at": "2026-12-31T10:35:52.909533+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -75,7 +75,7 @@
     "tournament_name": "Arnold Palmer Invitational pres. by Mastercard",
     "tournament_id": "401916380",
     "tournament_date": "2027-03-18T04:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.743575+00:00",
+    "cached_at": "2026-12-31T10:35:52.992375+00:00",
     "rows": 156,
     "type": "upcoming"
   },
@@ -83,7 +83,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:54.890815+00:00",
+    "cached_at": "2026-12-31T10:35:53.117039+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -92,7 +92,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:54.916247+00:00",
+    "cached_at": "2026-12-31T10:35:53.137649+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -101,7 +101,7 @@
     "tournament_name": "PGA TOUR Q-School presented by Korn Ferry",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:54.941285+00:00",
+    "cached_at": "2026-12-31T10:35:53.158476+00:00",
     "rows": 174,
     "type": "historical",
     "year": 2025
@@ -110,7 +110,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:54.966043+00:00",
+    "cached_at": "2026-12-31T10:35:53.179425+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2026
@@ -119,7 +119,7 @@
     "tournament_name": "The American Express",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:54.991041+00:00",
+    "cached_at": "2026-12-31T10:35:53.201296+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -128,7 +128,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.016090+00:00",
+    "cached_at": "2026-12-31T10:35:53.224035+00:00",
     "rows": 147,
     "type": "historical",
     "year": 2026
@@ -137,7 +137,7 @@
     "tournament_name": "WM Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.040996+00:00",
+    "cached_at": "2026-12-31T10:35:53.246944+00:00",
     "rows": 123,
     "type": "historical",
     "year": 2026
@@ -146,7 +146,7 @@
     "tournament_name": "Cognizant Classic in The Palm Beaches",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.065929+00:00",
+    "cached_at": "2026-12-31T10:35:53.269933+00:00",
     "rows": 123,
     "type": "historical",
     "year": 2026
@@ -155,7 +155,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.094031+00:00",
+    "cached_at": "2026-12-31T10:35:53.291707+00:00",
     "rows": 123,
     "type": "historical",
     "year": 2026
@@ -164,7 +164,7 @@
     "tournament_name": "Valspar Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.118864+00:00",
+    "cached_at": "2026-12-31T10:35:53.312561+00:00",
     "rows": 135,
     "type": "historical",
     "year": 2026
@@ -173,7 +173,7 @@
     "tournament_name": "Texas Children's Houston Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.143623+00:00",
+    "cached_at": "2026-12-31T10:35:53.333547+00:00",
     "rows": 135,
     "type": "historical",
     "year": 2026
@@ -182,7 +182,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.168324+00:00",
+    "cached_at": "2026-12-31T10:35:53.355107+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2026
@@ -191,7 +191,7 @@
     "tournament_name": "THE CJ CUP Byron Nelson",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.193473+00:00",
+    "cached_at": "2026-12-31T10:35:53.377140+00:00",
     "rows": 147,
     "type": "historical",
     "year": 2026
@@ -200,7 +200,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.218188+00:00",
+    "cached_at": "2026-12-31T10:35:53.399860+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2026
@@ -209,7 +209,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.243068+00:00",
+    "cached_at": "2026-12-31T10:35:53.422258+00:00",
     "rows": 147,
     "type": "historical",
     "year": 2026
@@ -218,7 +218,7 @@
     "tournament_name": "John Deere Classic",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.267753+00:00",
+    "cached_at": "2026-12-31T10:35:53.445786+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2026
@@ -227,7 +227,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.292599+00:00",
+    "cached_at": "2026-12-31T10:35:53.468020+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2026
@@ -236,7 +236,7 @@
     "tournament_name": "Rocket Classic",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.317096+00:00",
+    "cached_at": "2026-12-31T10:35:53.489954+00:00",
     "rows": 147,
     "type": "historical",
     "year": 2026
@@ -245,7 +245,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.341936+00:00",
+    "cached_at": "2026-12-31T10:35:53.512867+00:00",
     "rows": 147,
     "type": "historical",
     "year": 2026
@@ -254,7 +254,7 @@
     "tournament_name": "Biltmore Championship Asheville",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.369214+00:00",
+    "cached_at": "2026-12-31T10:35:53.535352+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2026
@@ -263,7 +263,7 @@
     "tournament_name": "Bank of Utah Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.393835+00:00",
+    "cached_at": "2026-12-31T10:35:53.557291+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2026
@@ -272,7 +272,7 @@
     "tournament_name": "Butterfield Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.418308+00:00",
+    "cached_at": "2026-12-31T10:35:53.579619+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2026
@@ -281,7 +281,7 @@
     "tournament_name": "VidantaWorld Mexico Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.443056+00:00",
+    "cached_at": "2026-12-31T10:35:53.601311+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2026
@@ -290,7 +290,7 @@
     "tournament_name": "World Wide Technology Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.467503+00:00",
+    "cached_at": "2026-12-31T10:35:53.622395+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2026
@@ -299,7 +299,7 @@
     "tournament_name": "Austin Championship pres. by Compliance Solutions",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.492022+00:00",
+    "cached_at": "2026-12-31T10:35:53.643721+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2026
@@ -308,7 +308,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.518511+00:00",
+    "cached_at": "2026-12-31T10:35:53.665706+00:00",
     "rows": 147,
     "type": "historical",
     "year": 2026
@@ -317,7 +317,7 @@
     "tournament_name": "PGA Tour Q-School presented by Korn Ferry",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:44:55.543368+00:00",
+    "cached_at": "2026-12-31T10:35:53.687342+00:00",
     "rows": 161,
     "type": "historical",
     "year": 2026
@@ -326,7 +326,7 @@
     "tournament_name": "Arnold Palmer Invitational presented by Mastercard",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.567844+00:00",
+    "cached_at": "2026-12-31T10:35:53.708187+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2018
@@ -335,7 +335,7 @@
     "tournament_name": "FedEx St. Jude Classic",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.592589+00:00",
+    "cached_at": "2026-12-31T10:35:53.729182+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2018
@@ -344,7 +344,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.617261+00:00",
+    "cached_at": "2026-12-31T10:35:53.751578+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2018
@@ -353,7 +353,7 @@
     "tournament_name": "Valspar Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.642145+00:00",
+    "cached_at": "2026-12-31T10:35:53.773263+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2018
@@ -362,7 +362,7 @@
     "tournament_name": "Houston Open",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.666740+00:00",
+    "cached_at": "2026-12-31T10:35:53.794352+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2018
@@ -371,7 +371,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.691199+00:00",
+    "cached_at": "2026-12-31T10:35:53.815226+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2018
@@ -380,7 +380,7 @@
     "tournament_name": "Wells Fargo Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.715940+00:00",
+    "cached_at": "2026-12-31T10:35:53.836488+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2018
@@ -389,7 +389,7 @@
     "tournament_name": "Fort Worth Invitational",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.740470+00:00",
+    "cached_at": "2026-12-31T10:35:53.859067+00:00",
     "rows": 121,
     "type": "historical",
     "year": 2018
@@ -398,7 +398,7 @@
     "tournament_name": "Quicken Loans National",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.764911+00:00",
+    "cached_at": "2026-12-31T10:35:53.880751+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2018
@@ -407,7 +407,7 @@
     "tournament_name": "Barbasol Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.789399+00:00",
+    "cached_at": "2026-12-31T10:35:53.901574+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2018
@@ -416,7 +416,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:44:55.814023+00:00",
+    "cached_at": "2026-12-31T10:35:53.923225+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2018
@@ -425,7 +425,7 @@
     "tournament_name": "Desert Classic",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.838569+00:00",
+    "cached_at": "2026-12-31T10:35:53.944939+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -434,7 +434,7 @@
     "tournament_name": "Waste Management Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.863108+00:00",
+    "cached_at": "2026-12-31T10:35:53.968207+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2019
@@ -443,7 +443,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.887872+00:00",
+    "cached_at": "2026-12-31T10:35:53.989965+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -452,7 +452,7 @@
     "tournament_name": "Genesis Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.912572+00:00",
+    "cached_at": "2026-12-31T10:35:54.011508+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -461,7 +461,7 @@
     "tournament_name": "WGC-Mexico Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.936985+00:00",
+    "cached_at": "2026-12-31T10:35:54.033117+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2019
@@ -470,7 +470,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.961408+00:00",
+    "cached_at": "2026-12-31T10:35:54.054928+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2019
@@ -479,7 +479,7 @@
     "tournament_name": "Arnold Palmer Invitational Pres. By Mastercard",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:55.986085+00:00",
+    "cached_at": "2026-12-31T10:35:54.077547+00:00",
     "rows": 123,
     "type": "historical",
     "year": 2019
@@ -488,7 +488,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.010870+00:00",
+    "cached_at": "2026-12-31T10:35:54.099691+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -497,7 +497,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.039382+00:00",
+    "cached_at": "2026-12-31T10:35:54.121075+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -506,7 +506,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.064261+00:00",
+    "cached_at": "2026-12-31T10:35:54.142113+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2019
@@ -515,7 +515,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.088997+00:00",
+    "cached_at": "2026-12-31T10:35:54.163005+00:00",
     "rows": 122,
     "type": "historical",
     "year": 2019
@@ -524,7 +524,7 @@
     "tournament_name": "the Memorial Tournament pres. by Nationwide",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.114852+00:00",
+    "cached_at": "2026-12-31T10:35:54.183622+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2019
@@ -533,7 +533,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.139603+00:00",
+    "cached_at": "2026-12-31T10:35:54.207828+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -542,7 +542,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.167447+00:00",
+    "cached_at": "2026-12-31T10:35:54.230178+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -551,7 +551,7 @@
     "tournament_name": "THE NORTHERN TRUST",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.194849+00:00",
+    "cached_at": "2026-12-31T10:35:54.253788+00:00",
     "rows": 121,
     "type": "historical",
     "year": 2019
@@ -560,7 +560,7 @@
     "tournament_name": "Safeway Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.219610+00:00",
+    "cached_at": "2026-12-31T10:35:54.275209+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -569,7 +569,7 @@
     "tournament_name": "Shriners Hospitals for Children Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.244323+00:00",
+    "cached_at": "2026-12-31T10:35:54.296586+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -578,7 +578,7 @@
     "tournament_name": "Houston Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.269316+00:00",
+    "cached_at": "2026-12-31T10:35:54.318854+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -587,7 +587,7 @@
     "tournament_name": "Mayakoba Golf Classic",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.294053+00:00",
+    "cached_at": "2026-12-31T10:35:54.340768+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2019
@@ -596,7 +596,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:56.318974+00:00",
+    "cached_at": "2026-12-31T10:35:54.362859+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -605,7 +605,7 @@
     "tournament_name": "The American Express",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.344510+00:00",
+    "cached_at": "2026-12-31T10:35:54.384804+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -614,7 +614,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.369572+00:00",
+    "cached_at": "2026-12-31T10:35:54.406169+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -623,7 +623,7 @@
     "tournament_name": "Waste Management Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.394620+00:00",
+    "cached_at": "2026-12-31T10:35:54.427380+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2020
@@ -632,7 +632,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.419887+00:00",
+    "cached_at": "2026-12-31T10:35:54.449566+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -641,7 +641,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.445104+00:00",
+    "cached_at": "2026-12-31T10:35:54.471873+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2020
@@ -650,7 +650,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.470481+00:00",
+    "cached_at": "2026-12-31T10:35:54.494815+00:00",
     "rows": 151,
     "type": "historical",
     "year": 2020
@@ -659,7 +659,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.496128+00:00",
+    "cached_at": "2026-12-31T10:35:54.559937+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -668,7 +668,7 @@
     "tournament_name": "Rocket Mortgage Classic",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.521821+00:00",
+    "cached_at": "2026-12-31T10:35:54.581283+00:00",
     "rows": 157,
     "type": "historical",
     "year": 2020
@@ -677,7 +677,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.547626+00:00",
+    "cached_at": "2026-12-31T10:35:54.602222+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -686,7 +686,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.574900+00:00",
+    "cached_at": "2026-12-31T10:35:54.624347+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -695,7 +695,7 @@
     "tournament_name": "Safeway Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.600465+00:00",
+    "cached_at": "2026-12-31T10:35:54.647102+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -704,7 +704,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.625886+00:00",
+    "cached_at": "2026-12-31T10:35:54.668955+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -713,7 +713,7 @@
     "tournament_name": "Mayakoba Golf Classic presented by UNIFIN",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.651009+00:00",
+    "cached_at": "2026-12-31T10:35:54.691157+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2020
@@ -722,7 +722,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:44:56.676308+00:00",
+    "cached_at": "2026-12-31T10:35:54.713480+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2020
@@ -731,7 +731,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.701801+00:00",
+    "cached_at": "2026-12-31T10:35:54.736103+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2021
@@ -740,7 +740,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.727316+00:00",
+    "cached_at": "2026-12-31T10:35:54.760158+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -749,7 +749,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.754003+00:00",
+    "cached_at": "2026-12-31T10:35:54.783543+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -758,7 +758,7 @@
     "tournament_name": "Valspar Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.779562+00:00",
+    "cached_at": "2026-12-31T10:35:54.806854+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -767,7 +767,7 @@
     "tournament_name": "AT&T Byron Nelson",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.804681+00:00",
+    "cached_at": "2026-12-31T10:35:54.829418+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -776,7 +776,7 @@
     "tournament_name": "Rocket Mortgage Classic",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.829794+00:00",
+    "cached_at": "2026-12-31T10:35:54.851442+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -785,7 +785,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.854795+00:00",
+    "cached_at": "2026-12-31T10:35:54.874302+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -794,7 +794,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:56.880257+00:00",
+    "cached_at": "2026-12-31T10:35:54.896271+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -803,7 +803,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:56.905668+00:00",
+    "cached_at": "2026-12-31T10:35:54.918136+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -812,7 +812,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:56.930857+00:00",
+    "cached_at": "2026-12-31T10:35:54.940283+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2022
@@ -821,7 +821,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:56.956142+00:00",
+    "cached_at": "2026-12-31T10:35:54.962595+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -830,7 +830,7 @@
     "tournament_name": "Rocket Mortgage Classic",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:56.981575+00:00",
+    "cached_at": "2026-12-31T10:35:54.985586+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -839,7 +839,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:57.007071+00:00",
+    "cached_at": "2026-12-31T10:35:55.008407+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -848,7 +848,7 @@
     "tournament_name": "Butterfield Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:57.032198+00:00",
+    "cached_at": "2026-12-31T10:35:55.030316+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2022
@@ -857,7 +857,7 @@
     "tournament_name": "World Wide Technology Championship at Mayakoba",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:57.057398+00:00",
+    "cached_at": "2026-12-31T10:35:55.057180+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2022
@@ -866,7 +866,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.082695+00:00",
+    "cached_at": "2026-12-31T10:35:55.079405+00:00",
     "rows": 146,
     "type": "historical",
     "year": 2023
@@ -875,7 +875,7 @@
     "tournament_name": "The American Express",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.110014+00:00",
+    "cached_at": "2026-12-31T10:35:55.101489+00:00",
     "rows": 157,
     "type": "historical",
     "year": 2023
@@ -884,7 +884,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.135240+00:00",
+    "cached_at": "2026-12-31T10:35:55.124531+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -893,7 +893,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.160191+00:00",
+    "cached_at": "2026-12-31T10:35:55.149647+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -902,7 +902,7 @@
     "tournament_name": "The Honda Classic",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.185321+00:00",
+    "cached_at": "2026-12-31T10:35:55.171878+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2023
@@ -911,7 +911,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.210468+00:00",
+    "cached_at": "2026-12-31T10:35:55.195658+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2023
@@ -920,7 +920,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.235430+00:00",
+    "cached_at": "2026-12-31T10:35:55.221024+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2023
@@ -929,7 +929,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.260355+00:00",
+    "cached_at": "2026-12-31T10:35:55.246034+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -938,7 +938,7 @@
     "tournament_name": "Rocket Mortgage Classic",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.285667+00:00",
+    "cached_at": "2026-12-31T10:35:55.268016+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -947,7 +947,7 @@
     "tournament_name": "The Match",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.310694+00:00",
+    "cached_at": "2026-12-31T10:35:55.294353+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -956,7 +956,7 @@
     "tournament_name": "John Deere Classic",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.335941+00:00",
+    "cached_at": "2026-12-31T10:35:55.316513+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -965,7 +965,7 @@
     "tournament_name": "Genesis Scottish Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.361235+00:00",
+    "cached_at": "2026-12-31T10:35:55.341533+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -974,7 +974,7 @@
     "tournament_name": "Barbasol Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.386664+00:00",
+    "cached_at": "2026-12-31T10:35:55.364579+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -983,7 +983,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.412113+00:00",
+    "cached_at": "2026-12-31T10:35:55.386874+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -992,7 +992,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.437530+00:00",
+    "cached_at": "2026-12-31T10:35:55.410372+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -1001,7 +1001,7 @@
     "tournament_name": "Fortinet Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.465657+00:00",
+    "cached_at": "2026-12-31T10:35:55.436278+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -1010,7 +1010,7 @@
     "tournament_name": "ZOZO CHAMPIONSHIP",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.491090+00:00",
+    "cached_at": "2026-12-31T10:35:55.461353+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2023
@@ -1019,7 +1019,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:57.516375+00:00",
+    "cached_at": "2026-12-31T10:35:55.485329+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -1028,7 +1028,7 @@
     "tournament_name": "The American Express",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.541590+00:00",
+    "cached_at": "2026-12-31T10:35:55.509859+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1037,7 +1037,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.566965+00:00",
+    "cached_at": "2026-12-31T10:35:55.533007+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1046,7 +1046,7 @@
     "tournament_name": "WM Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.591910+00:00",
+    "cached_at": "2026-12-31T10:35:55.555543+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2024
@@ -1055,7 +1055,7 @@
     "tournament_name": "Mexico Open at Vidanta",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.616806+00:00",
+    "cached_at": "2026-12-31T10:35:55.577874+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2024
@@ -1064,7 +1064,7 @@
     "tournament_name": "Cognizant Classic",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.641838+00:00",
+    "cached_at": "2026-12-31T10:35:55.600399+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2024
@@ -1073,7 +1073,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.666989+00:00",
+    "cached_at": "2026-12-31T10:35:55.622296+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2024
@@ -1082,7 +1082,7 @@
     "tournament_name": "Valspar Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.692106+00:00",
+    "cached_at": "2026-12-31T10:35:55.643399+00:00",
     "rows": 152,
     "type": "historical",
     "year": 2024
@@ -1091,7 +1091,7 @@
     "tournament_name": "Texas Children's Houston Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.716886+00:00",
+    "cached_at": "2026-12-31T10:35:55.664573+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2024
@@ -1100,7 +1100,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.741801+00:00",
+    "cached_at": "2026-12-31T10:35:55.687591+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1109,7 +1109,7 @@
     "tournament_name": "THE CJ CUP Byron Nelson",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.766706+00:00",
+    "cached_at": "2026-12-31T10:35:55.710628+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1118,7 +1118,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.791787+00:00",
+    "cached_at": "2026-12-31T10:35:55.733110+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1127,7 +1127,7 @@
     "tournament_name": "Rocket Mortgage Classic",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.816714+00:00",
+    "cached_at": "2026-12-31T10:35:55.756913+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1136,7 +1136,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.841463+00:00",
+    "cached_at": "2026-12-31T10:35:55.779823+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1145,7 +1145,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.871307+00:00",
+    "cached_at": "2026-12-31T10:35:55.802201+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1154,7 +1154,7 @@
     "tournament_name": "Procore Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.896041+00:00",
+    "cached_at": "2026-12-31T10:35:55.824062+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2024
@@ -1163,7 +1163,7 @@
     "tournament_name": "Sanderson Farms Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.921064+00:00",
+    "cached_at": "2026-12-31T10:35:55.849495+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2024
@@ -1172,7 +1172,7 @@
     "tournament_name": "Black Desert Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.945935+00:00",
+    "cached_at": "2026-12-31T10:35:55.870774+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2024
@@ -1181,7 +1181,7 @@
     "tournament_name": "Shriners Children's Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.970754+00:00",
+    "cached_at": "2026-12-31T10:35:55.892266+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2024
@@ -1190,7 +1190,7 @@
     "tournament_name": "World Wide Technology Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:57.995294+00:00",
+    "cached_at": "2026-12-31T10:35:55.913244+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2024
@@ -1199,7 +1199,7 @@
     "tournament_name": "Butterfield Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:58.019818+00:00",
+    "cached_at": "2026-12-31T10:35:55.933906+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2024
@@ -1208,7 +1208,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:58.044597+00:00",
+    "cached_at": "2026-12-31T10:35:55.954822+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1217,7 +1217,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.069560+00:00",
+    "cached_at": "2026-12-31T10:35:55.975774+00:00",
     "rows": 143,
     "type": "historical",
     "year": 2025
@@ -1226,7 +1226,7 @@
     "tournament_name": "The American Express",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.094622+00:00",
+    "cached_at": "2026-12-31T10:35:55.996721+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1235,7 +1235,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.124061+00:00",
+    "cached_at": "2026-12-31T10:35:56.018193+00:00",
     "rows": 155,
     "type": "historical",
     "year": 2025
@@ -1244,7 +1244,7 @@
     "tournament_name": "Mexico Open at VidantaWorld",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.148852+00:00",
+    "cached_at": "2026-12-31T10:35:56.039319+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2025
@@ -1253,7 +1253,7 @@
     "tournament_name": "Valspar Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.173937+00:00",
+    "cached_at": "2026-12-31T10:35:56.061053+00:00",
     "rows": 154,
     "type": "historical",
     "year": 2025
@@ -1262,7 +1262,7 @@
     "tournament_name": "Texas Children's Houston Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.198969+00:00",
+    "cached_at": "2026-12-31T10:35:56.083219+00:00",
     "rows": 153,
     "type": "historical",
     "year": 2025
@@ -1271,7 +1271,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.224064+00:00",
+    "cached_at": "2026-12-31T10:35:56.104604+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2025
@@ -1280,7 +1280,7 @@
     "tournament_name": "THE CJ CUP Byron Nelson",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.249068+00:00",
+    "cached_at": "2026-12-31T10:35:56.129166+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1289,7 +1289,7 @@
     "tournament_name": "Rocket Classic",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.274184+00:00",
+    "cached_at": "2026-12-31T10:35:56.150821+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1298,7 +1298,7 @@
     "tournament_name": "3M Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.299102+00:00",
+    "cached_at": "2026-12-31T10:35:56.172267+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1307,7 +1307,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.323992+00:00",
+    "cached_at": "2026-12-31T10:35:56.193462+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1316,7 +1316,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.348729+00:00",
+    "cached_at": "2026-12-31T10:35:56.214461+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2022
@@ -1325,7 +1325,7 @@
     "tournament_name": "Genesis Scottish Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:58.373607+00:00",
+    "cached_at": "2026-12-31T10:35:56.235832+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1334,7 +1334,7 @@
     "tournament_name": "ISCO Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:58.398406+00:00",
+    "cached_at": "2026-12-31T10:35:56.256898+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1343,7 +1343,7 @@
     "tournament_name": "Genesis Scottish Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.423342+00:00",
+    "cached_at": "2026-12-31T10:35:56.277664+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1352,7 +1352,7 @@
     "tournament_name": "ISCO Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:58.448132+00:00",
+    "cached_at": "2026-12-31T10:35:56.298610+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1361,7 +1361,7 @@
     "tournament_name": "Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.472674+00:00",
+    "cached_at": "2026-12-31T10:35:56.319148+00:00",
     "rows": 91,
     "type": "historical",
     "year": 2022
@@ -1370,7 +1370,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.498025+00:00",
+    "cached_at": "2026-12-31T10:35:56.340074+00:00",
     "rows": 158,
     "type": "historical",
     "year": 2022
@@ -1379,7 +1379,7 @@
     "tournament_name": "The Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.522674+00:00",
+    "cached_at": "2026-12-31T10:35:56.360711+00:00",
     "rows": 158,
     "type": "historical",
     "year": 2022
@@ -1388,7 +1388,7 @@
     "tournament_name": "WGC-FedEx St. Jude Invitational",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:58.546930+00:00",
+    "cached_at": "2026-12-31T10:35:56.381444+00:00",
     "rows": 63,
     "type": "historical",
     "year": 2019
@@ -1397,7 +1397,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:44:58.571186+00:00",
+    "cached_at": "2026-12-31T10:35:56.402139+00:00",
     "rows": 63,
     "type": "historical",
     "year": 2019
@@ -1406,7 +1406,7 @@
     "tournament_name": "WGC-Workday Championship at The Concession",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.595353+00:00",
+    "cached_at": "2026-12-31T10:35:56.424863+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2021
@@ -1415,7 +1415,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.619847+00:00",
+    "cached_at": "2026-12-31T10:35:56.446280+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2021
@@ -1424,7 +1424,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.644604+00:00",
+    "cached_at": "2026-12-31T10:35:56.468251+00:00",
     "rows": 157,
     "type": "historical",
     "year": 2021
@@ -1433,7 +1433,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.668956+00:00",
+    "cached_at": "2026-12-31T10:35:56.490515+00:00",
     "rows": 66,
     "type": "historical",
     "year": 2021
@@ -1442,7 +1442,7 @@
     "tournament_name": "WGC-FedEx St. Jude Invitational",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.693281+00:00",
+    "cached_at": "2026-12-31T10:35:56.511717+00:00",
     "rows": 66,
     "type": "historical",
     "year": 2021
@@ -1451,7 +1451,7 @@
     "tournament_name": "Sanderson Farms Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.718184+00:00",
+    "cached_at": "2026-12-31T10:35:56.532759+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2021
@@ -1460,7 +1460,7 @@
     "tournament_name": "Butterfield Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.742972+00:00",
+    "cached_at": "2026-12-31T10:35:56.554133+00:00",
     "rows": 126,
     "type": "historical",
     "year": 2021
@@ -1469,7 +1469,7 @@
     "tournament_name": "World Wide Technology Championship at Mayakoba",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.770604+00:00",
+    "cached_at": "2026-12-31T10:35:56.576477+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2021
@@ -1478,7 +1478,7 @@
     "tournament_name": "Houston Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.795733+00:00",
+    "cached_at": "2026-12-31T10:35:56.597983+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2021
@@ -1487,7 +1487,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:44:58.821306+00:00",
+    "cached_at": "2026-12-31T10:35:56.619318+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -1496,7 +1496,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.846389+00:00",
+    "cached_at": "2026-12-31T10:35:56.640971+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2022
@@ -1505,7 +1505,7 @@
     "tournament_name": "The American Express",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.871386+00:00",
+    "cached_at": "2026-12-31T10:35:56.662816+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -1514,7 +1514,7 @@
     "tournament_name": "The Honda Classic",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.896496+00:00",
+    "cached_at": "2026-12-31T10:35:56.684496+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2022
@@ -1523,7 +1523,7 @@
     "tournament_name": "Arnold Palmer Invitational pres. by Mastercard",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.921352+00:00",
+    "cached_at": "2026-12-31T10:35:56.706355+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2022
@@ -1532,7 +1532,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.946181+00:00",
+    "cached_at": "2026-12-31T10:35:56.728256+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2022
@@ -1541,7 +1541,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.971120+00:00",
+    "cached_at": "2026-12-31T10:35:56.751016+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2022
@@ -1550,7 +1550,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:58.996306+00:00",
+    "cached_at": "2026-12-31T10:35:56.773160+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -1559,7 +1559,7 @@
     "tournament_name": "Genesis Scottish Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:59.021348+00:00",
+    "cached_at": "2026-12-31T10:35:56.795320+00:00",
     "rows": 160,
     "type": "historical",
     "year": 2022
@@ -1568,7 +1568,7 @@
     "tournament_name": "FedEx St. Jude Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:59.046214+00:00",
+    "cached_at": "2026-12-31T10:35:56.816880+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2022
@@ -1577,7 +1577,7 @@
     "tournament_name": "Sanderson Farms Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:59.071263+00:00",
+    "cached_at": "2026-12-31T10:35:56.838526+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2022
@@ -1586,7 +1586,7 @@
     "tournament_name": "ZOZO CHAMPIONSHIP",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:44:59.095992+00:00",
+    "cached_at": "2026-12-31T10:35:56.860238+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2022
@@ -1595,7 +1595,7 @@
     "tournament_name": "WM Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.121113+00:00",
+    "cached_at": "2026-12-31T10:35:56.882336+00:00",
     "rows": 134,
     "type": "historical",
     "year": 2023
@@ -1604,7 +1604,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.146347+00:00",
+    "cached_at": "2026-12-31T10:35:56.904670+00:00",
     "rows": 129,
     "type": "historical",
     "year": 2023
@@ -1613,7 +1613,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.171947+00:00",
+    "cached_at": "2026-12-31T10:35:56.926632+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2023
@@ -1622,7 +1622,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.197336+00:00",
+    "cached_at": "2026-12-31T10:35:56.948579+00:00",
     "rows": 143,
     "type": "historical",
     "year": 2023
@@ -1631,7 +1631,7 @@
     "tournament_name": "Wells Fargo Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.222897+00:00",
+    "cached_at": "2026-12-31T10:35:56.970909+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -1640,7 +1640,7 @@
     "tournament_name": "The Memorial Tournament pres. by Workday",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.248113+00:00",
+    "cached_at": "2026-12-31T10:35:56.994454+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2023
@@ -1649,7 +1649,7 @@
     "tournament_name": "FedEx St. Jude Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.273236+00:00",
+    "cached_at": "2026-12-31T10:35:57.016047+00:00",
     "rows": 70,
     "type": "historical",
     "year": 2023
@@ -1658,7 +1658,7 @@
     "tournament_name": "Shriners Children's Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:44:59.298515+00:00",
+    "cached_at": "2026-12-31T10:35:57.038691+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2023
@@ -1667,7 +1667,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.323901+00:00",
+    "cached_at": "2026-12-31T10:35:57.062095+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2024
@@ -1676,7 +1676,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.349288+00:00",
+    "cached_at": "2026-12-31T10:35:57.086442+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1685,7 +1685,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.374806+00:00",
+    "cached_at": "2026-12-31T10:35:57.110330+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2024
@@ -1694,7 +1694,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.402307+00:00",
+    "cached_at": "2026-12-31T10:35:57.134120+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1703,7 +1703,7 @@
     "tournament_name": "John Deere Classic",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.427900+00:00",
+    "cached_at": "2026-12-31T10:35:57.158531+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2024
@@ -1712,7 +1712,7 @@
     "tournament_name": "The Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.453161+00:00",
+    "cached_at": "2026-12-31T10:35:57.187863+00:00",
     "rows": 157,
     "type": "historical",
     "year": 2024
@@ -1721,7 +1721,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.478448+00:00",
+    "cached_at": "2026-12-31T10:35:57.211145+00:00",
     "rows": 157,
     "type": "historical",
     "year": 2024
@@ -1730,7 +1730,7 @@
     "tournament_name": "FedEx St. Jude Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.504719+00:00",
+    "cached_at": "2026-12-31T10:35:57.235107+00:00",
     "rows": 70,
     "type": "historical",
     "year": 2024
@@ -1739,7 +1739,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.533663+00:00",
+    "cached_at": "2026-12-31T10:35:57.257528+00:00",
     "rows": 50,
     "type": "historical",
     "year": 2024
@@ -1748,7 +1748,7 @@
     "tournament_name": "TOUR Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.558565+00:00",
+    "cached_at": "2026-12-31T10:35:57.279000+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2024
@@ -1757,7 +1757,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:44:59.584211+00:00",
+    "cached_at": "2026-12-31T10:35:57.300328+00:00",
     "rows": 20,
     "type": "historical",
     "year": 2024
@@ -1766,7 +1766,7 @@
     "tournament_name": "The Sentry",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.610460+00:00",
+    "cached_at": "2026-12-31T10:35:57.322726+00:00",
     "rows": 59,
     "type": "historical",
     "year": 2025
@@ -1775,7 +1775,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.639891+00:00",
+    "cached_at": "2026-12-31T10:35:57.345401+00:00",
     "rows": 80,
     "type": "historical",
     "year": 2025
@@ -1784,7 +1784,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.666346+00:00",
+    "cached_at": "2026-12-31T10:35:57.368038+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1793,7 +1793,7 @@
     "tournament_name": "Arnold Palmer Invitational pres. by Mastercard",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.691399+00:00",
+    "cached_at": "2026-12-31T10:35:57.389954+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1802,7 +1802,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.716476+00:00",
+    "cached_at": "2026-12-31T10:35:57.411385+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1811,7 +1811,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.742515+00:00",
+    "cached_at": "2026-12-31T10:35:57.433676+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2025
@@ -1820,7 +1820,7 @@
     "tournament_name": "Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.767902+00:00",
+    "cached_at": "2026-12-31T10:35:57.455869+00:00",
     "rows": 95,
     "type": "historical",
     "year": 2025
@@ -1829,7 +1829,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.793321+00:00",
+    "cached_at": "2026-12-31T10:35:57.477586+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1838,7 +1838,7 @@
     "tournament_name": "Corales Puntacana Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.818472+00:00",
+    "cached_at": "2026-12-31T10:35:57.499737+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1847,7 +1847,7 @@
     "tournament_name": "Truist Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.843485+00:00",
+    "cached_at": "2026-12-31T10:35:57.521325+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1856,7 +1856,7 @@
     "tournament_name": "ONEflight Myrtle Beach Classic",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.868239+00:00",
+    "cached_at": "2026-12-31T10:35:57.584716+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1865,7 +1865,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.893813+00:00",
+    "cached_at": "2026-12-31T10:35:57.606629+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1874,7 +1874,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.919357+00:00",
+    "cached_at": "2026-12-31T10:35:57.629608+00:00",
     "rows": 135,
     "type": "historical",
     "year": 2025
@@ -1883,7 +1883,7 @@
     "tournament_name": "the Memorial Tournament pres. by Workday",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.944368+00:00",
+    "cached_at": "2026-12-31T10:35:57.652318+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1892,7 +1892,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.970006+00:00",
+    "cached_at": "2026-12-31T10:35:57.675040+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1901,7 +1901,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:44:59.995429+00:00",
+    "cached_at": "2026-12-31T10:35:57.697241+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2025
@@ -1910,7 +1910,7 @@
     "tournament_name": "The Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:00.020955+00:00",
+    "cached_at": "2026-12-31T10:35:57.719674+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1919,7 +1919,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:00.049229+00:00",
+    "cached_at": "2026-12-31T10:35:57.742323+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -1928,7 +1928,7 @@
     "tournament_name": "FedEx St. Jude Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:00.074164+00:00",
+    "cached_at": "2026-12-31T10:35:57.764145+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2025
@@ -1937,7 +1937,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:00.098966+00:00",
+    "cached_at": "2026-12-31T10:35:57.785999+00:00",
     "rows": 20,
     "type": "historical",
     "year": 2025
@@ -1946,7 +1946,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.123881+00:00",
+    "cached_at": "2026-12-31T10:35:57.806860+00:00",
     "rows": 80,
     "type": "historical",
     "year": 2026
@@ -1955,7 +1955,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.151183+00:00",
+    "cached_at": "2026-12-31T10:35:57.827335+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -1964,7 +1964,7 @@
     "tournament_name": "Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.176736+00:00",
+    "cached_at": "2026-12-31T10:35:57.850735+00:00",
     "rows": 91,
     "type": "historical",
     "year": 2026
@@ -1973,7 +1973,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.202497+00:00",
+    "cached_at": "2026-12-31T10:35:57.871805+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -1982,7 +1982,7 @@
     "tournament_name": "the Memorial Tournament pres. by Workday",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.227855+00:00",
+    "cached_at": "2026-12-31T10:35:57.892134+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -1991,7 +1991,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.253659+00:00",
+    "cached_at": "2026-12-31T10:35:57.912946+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -2000,7 +2000,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.278836+00:00",
+    "cached_at": "2026-12-31T10:35:57.933778+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -2009,7 +2009,7 @@
     "tournament_name": "Genesis Scottish Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.304413+00:00",
+    "cached_at": "2026-12-31T10:35:57.955199+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -2018,7 +2018,7 @@
     "tournament_name": "ISCO Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.329989+00:00",
+    "cached_at": "2026-12-31T10:35:57.975905+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -2027,7 +2027,7 @@
     "tournament_name": "The Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.355841+00:00",
+    "cached_at": "2026-12-31T10:35:57.996793+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -2036,7 +2036,7 @@
     "tournament_name": "Corales Puntacana Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.381411+00:00",
+    "cached_at": "2026-12-31T10:35:58.017474+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2026
@@ -2045,7 +2045,7 @@
     "tournament_name": "FedEx St. Jude Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.406419+00:00",
+    "cached_at": "2026-12-31T10:35:58.037816+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2026
@@ -2054,7 +2054,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:00.431203+00:00",
+    "cached_at": "2026-12-31T10:35:58.058594+00:00",
     "rows": 50,
     "type": "historical",
     "year": 2026
@@ -2063,7 +2063,7 @@
     "tournament_name": "CareerBuilder Challenge",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:00.456237+00:00",
+    "cached_at": "2026-12-31T10:35:58.080505+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2018
@@ -2072,7 +2072,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:00.481469+00:00",
+    "cached_at": "2026-12-31T10:35:58.101450+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2018
@@ -2081,7 +2081,7 @@
     "tournament_name": "THE NORTHERN TRUST",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:00.506596+00:00",
+    "cached_at": "2026-12-31T10:35:58.122278+00:00",
     "rows": 119,
     "type": "historical",
     "year": 2018
@@ -2090,7 +2090,7 @@
     "tournament_name": "Dell Technologies Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:00.531349+00:00",
+    "cached_at": "2026-12-31T10:35:58.145826+00:00",
     "rows": 98,
     "type": "historical",
     "year": 2018
@@ -2099,7 +2099,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:00.556055+00:00",
+    "cached_at": "2026-12-31T10:35:58.166211+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2018
@@ -2108,7 +2108,7 @@
     "tournament_name": "Tour Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:00.580545+00:00",
+    "cached_at": "2026-12-31T10:35:58.186384+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2018
@@ -2117,7 +2117,7 @@
     "tournament_name": "Sentry Tournament of Champions",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.604992+00:00",
+    "cached_at": "2026-12-31T10:35:58.206503+00:00",
     "rows": 34,
     "type": "historical",
     "year": 2019
@@ -2126,7 +2126,7 @@
     "tournament_name": "Farmers Insurance Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.630199+00:00",
+    "cached_at": "2026-12-31T10:35:58.227797+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2135,7 +2135,7 @@
     "tournament_name": "2019 Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.655235+00:00",
+    "cached_at": "2026-12-31T10:35:58.248707+00:00",
     "rows": 87,
     "type": "historical",
     "year": 2019
@@ -2144,7 +2144,7 @@
     "tournament_name": "Wells Fargo Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.680654+00:00",
+    "cached_at": "2026-12-31T10:35:58.269392+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2153,7 +2153,7 @@
     "tournament_name": "AT&T Byron Nelson",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.705872+00:00",
+    "cached_at": "2026-12-31T10:35:58.291000+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2162,7 +2162,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.731232+00:00",
+    "cached_at": "2026-12-31T10:35:58.313962+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2171,7 +2171,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.756860+00:00",
+    "cached_at": "2026-12-31T10:35:58.335528+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2180,7 +2180,7 @@
     "tournament_name": "Rocket Mortgage Classic",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.782592+00:00",
+    "cached_at": "2026-12-31T10:35:58.357250+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2189,7 +2189,7 @@
     "tournament_name": "Barbasol Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.808267+00:00",
+    "cached_at": "2026-12-31T10:35:58.378586+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2198,7 +2198,7 @@
     "tournament_name": "The Open Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.833816+00:00",
+    "cached_at": "2026-12-31T10:35:58.400485+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2207,7 +2207,7 @@
     "tournament_name": "Wyndham Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.859395+00:00",
+    "cached_at": "2026-12-31T10:35:58.422586+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2216,7 +2216,7 @@
     "tournament_name": "Sanderson Farms Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:00.884897+00:00",
+    "cached_at": "2026-12-31T10:35:58.444069+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2225,7 +2225,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:00.913675+00:00",
+    "cached_at": "2026-12-31T10:35:58.464855+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2020
@@ -2234,7 +2234,7 @@
     "tournament_name": "The Honda Classic",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:00.940344+00:00",
+    "cached_at": "2026-12-31T10:35:58.485450+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2020
@@ -2243,7 +2243,7 @@
     "tournament_name": "Vivint Houston Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:00.965998+00:00",
+    "cached_at": "2026-12-31T10:35:58.506356+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2020
@@ -2252,7 +2252,7 @@
     "tournament_name": "Waste Management Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:00.991814+00:00",
+    "cached_at": "2026-12-31T10:35:58.527451+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2021
@@ -2261,7 +2261,7 @@
     "tournament_name": "THE PLAYERS Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.017687+00:00",
+    "cached_at": "2026-12-31T10:35:58.549323+00:00",
     "rows": 154,
     "type": "historical",
     "year": 2021
@@ -2270,7 +2270,7 @@
     "tournament_name": "The Honda Classic",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.043119+00:00",
+    "cached_at": "2026-12-31T10:35:58.570506+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2021
@@ -2279,7 +2279,7 @@
     "tournament_name": "Valero Texas Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.068361+00:00",
+    "cached_at": "2026-12-31T10:35:58.591971+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2021
@@ -2288,7 +2288,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.093490+00:00",
+    "cached_at": "2026-12-31T10:35:58.613039+00:00",
     "rows": 134,
     "type": "historical",
     "year": 2021
@@ -2297,7 +2297,7 @@
     "tournament_name": "Wells Fargo Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.118593+00:00",
+    "cached_at": "2026-12-31T10:35:58.635004+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -2306,7 +2306,7 @@
     "tournament_name": "the Memorial Tournament pres. by Nationwide",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.146991+00:00",
+    "cached_at": "2026-12-31T10:35:58.657036+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2021
@@ -2315,7 +2315,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.172684+00:00",
+    "cached_at": "2026-12-31T10:35:58.678659+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -2324,7 +2324,7 @@
     "tournament_name": "THE NORTHERN TRUST",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.198222+00:00",
+    "cached_at": "2026-12-31T10:35:58.701174+00:00",
     "rows": 123,
     "type": "historical",
     "year": 2021
@@ -2333,7 +2333,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.223250+00:00",
+    "cached_at": "2026-12-31T10:35:58.722889+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2021
@@ -2342,7 +2342,7 @@
     "tournament_name": "THE CJ CUP @ SUMMIT",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:01.248387+00:00",
+    "cached_at": "2026-12-31T10:35:58.744495+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2021
@@ -2351,7 +2351,7 @@
     "tournament_name": "WM Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:01.273866+00:00",
+    "cached_at": "2026-12-31T10:35:58.766793+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2022
@@ -2360,7 +2360,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:01.299243+00:00",
+    "cached_at": "2026-12-31T10:35:58.789402+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2022
@@ -2369,7 +2369,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:01.324856+00:00",
+    "cached_at": "2026-12-31T10:35:58.812288+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2022
@@ -2378,7 +2378,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:01.350352+00:00",
+    "cached_at": "2026-12-31T10:35:58.833887+00:00",
     "rows": 68,
     "type": "historical",
     "year": 2022
@@ -2387,7 +2387,7 @@
     "tournament_name": "TOUR Championship",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:01.375992+00:00",
+    "cached_at": "2026-12-31T10:35:58.854958+00:00",
     "rows": 29,
     "type": "historical",
     "year": 2022
@@ -2396,7 +2396,7 @@
     "tournament_name": "THE CJ CUP in South Carolina",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:01.402873+00:00",
+    "cached_at": "2026-12-31T10:35:58.876759+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2022
@@ -2405,7 +2405,7 @@
     "tournament_name": "Sentry Tournament of Champions",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:01.427621+00:00",
+    "cached_at": "2026-12-31T10:35:58.898891+00:00",
     "rows": 39,
     "type": "historical",
     "year": 2023
@@ -2414,7 +2414,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:01.453101+00:00",
+    "cached_at": "2026-12-31T10:35:58.922238+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -2423,7 +2423,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:01.478682+00:00",
+    "cached_at": "2026-12-31T10:35:58.944948+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -2432,7 +2432,7 @@
     "tournament_name": "John Deere Classic",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:01.504025+00:00",
+    "cached_at": "2026-12-31T10:35:58.966668+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -2441,7 +2441,7 @@
     "tournament_name": "Sanderson Farms Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:01.529209+00:00",
+    "cached_at": "2026-12-31T10:35:58.988154+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2025
@@ -2450,7 +2450,7 @@
     "tournament_name": "2020 Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.554235+00:00",
+    "cached_at": "2026-12-31T10:35:59.010070+00:00",
     "rows": 92,
     "type": "historical",
     "year": 2020
@@ -2459,7 +2459,7 @@
     "tournament_name": "World Golf Championships-Mexico Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:01.581345+00:00",
+    "cached_at": "2026-12-31T10:35:59.031287+00:00",
     "rows": 64,
     "type": "historical",
     "year": 2018
@@ -2468,7 +2468,7 @@
     "tournament_name": "CIMB Classic",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:01.606413+00:00",
+    "cached_at": "2026-12-31T10:35:59.053092+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2018
@@ -2477,7 +2477,7 @@
     "tournament_name": "THE CJ CUP @ NINE BRIDGES",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:01.631236+00:00",
+    "cached_at": "2026-12-31T10:35:59.132389+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2018
@@ -2486,7 +2486,7 @@
     "tournament_name": "Sony Open in Hawaii",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.656371+00:00",
+    "cached_at": "2026-12-31T10:35:59.154895+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -2495,7 +2495,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.681171+00:00",
+    "cached_at": "2026-12-31T10:35:59.176962+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2019
@@ -2504,7 +2504,7 @@
     "tournament_name": "Tour Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.705823+00:00",
+    "cached_at": "2026-12-31T10:35:59.198889+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2019
@@ -2513,7 +2513,7 @@
     "tournament_name": "THE CJ CUP @ NINE BRIDGES",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.730499+00:00",
+    "cached_at": "2026-12-31T10:35:59.220420+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2019
@@ -2522,7 +2522,7 @@
     "tournament_name": "The ZOZO CHAMPIONSHIP",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.755261+00:00",
+    "cached_at": "2026-12-31T10:35:59.242379+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2019
@@ -2531,7 +2531,7 @@
     "tournament_name": "Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.780051+00:00",
+    "cached_at": "2026-12-31T10:35:59.263960+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2019
@@ -2540,7 +2540,7 @@
     "tournament_name": "WGC-HSBC CHAMPIONS",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:01.804800+00:00",
+    "cached_at": "2026-12-31T10:35:59.285517+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2019
@@ -2549,7 +2549,7 @@
     "tournament_name": "Arnold Palmer Invitational Pres. By Mastercard",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.829729+00:00",
+    "cached_at": "2026-12-31T10:35:59.307878+00:00",
     "rows": 121,
     "type": "historical",
     "year": 2020
@@ -2558,7 +2558,7 @@
     "tournament_name": "Charles Schwab Challenge",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.855071+00:00",
+    "cached_at": "2026-12-31T10:35:59.330710+00:00",
     "rows": 148,
     "type": "historical",
     "year": 2020
@@ -2567,7 +2567,7 @@
     "tournament_name": "RBC Canadian Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.880242+00:00",
+    "cached_at": "2026-12-31T10:35:59.353443+00:00",
     "rows": 148,
     "type": "historical",
     "year": 2020
@@ -2576,7 +2576,7 @@
     "tournament_name": "WGC-FedEx St. Jude Invitational",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.905027+00:00",
+    "cached_at": "2026-12-31T10:35:59.375055+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2020
@@ -2585,7 +2585,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.929837+00:00",
+    "cached_at": "2026-12-31T10:35:59.396440+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2020
@@ -2594,7 +2594,7 @@
     "tournament_name": "PGA Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.955060+00:00",
+    "cached_at": "2026-12-31T10:35:59.418099+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2020
@@ -2603,7 +2603,7 @@
     "tournament_name": "THE NORTHERN TRUST",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:01.980011+00:00",
+    "cached_at": "2026-12-31T10:35:59.440351+00:00",
     "rows": 123,
     "type": "historical",
     "year": 2020
@@ -2612,7 +2612,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:02.004613+00:00",
+    "cached_at": "2026-12-31T10:35:59.461965+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2020
@@ -2621,7 +2621,7 @@
     "tournament_name": "Tour Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:02.028987+00:00",
+    "cached_at": "2026-12-31T10:35:59.482595+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2020
@@ -2630,7 +2630,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:02.054088+00:00",
+    "cached_at": "2026-12-31T10:35:59.504409+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2020
@@ -2639,7 +2639,7 @@
     "tournament_name": "THE CJ CUP @ SHADOW CREEK",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:02.078909+00:00",
+    "cached_at": "2026-12-31T10:35:59.526897+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2020
@@ -2648,7 +2648,7 @@
     "tournament_name": "The ZOZO CHAMPIONSHIP",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:02.103898+00:00",
+    "cached_at": "2026-12-31T10:35:59.549134+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2020
@@ -2657,7 +2657,7 @@
     "tournament_name": "Sentry Tournament of Champions",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:02.128660+00:00",
+    "cached_at": "2026-12-31T10:35:59.571135+00:00",
     "rows": 42,
     "type": "historical",
     "year": 2021
@@ -2666,7 +2666,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:02.154061+00:00",
+    "cached_at": "2026-12-31T10:35:59.594132+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2021
@@ -2675,7 +2675,7 @@
     "tournament_name": "2021 Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:02.179356+00:00",
+    "cached_at": "2026-12-31T10:35:59.616763+00:00",
     "rows": 88,
     "type": "historical",
     "year": 2021
@@ -2684,7 +2684,7 @@
     "tournament_name": "U.S. Open",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:02.204676+00:00",
+    "cached_at": "2026-12-31T10:35:59.639287+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2021
@@ -2693,7 +2693,7 @@
     "tournament_name": "TOUR Championship",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:02.230296+00:00",
+    "cached_at": "2026-12-31T10:35:59.662162+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2021
@@ -2702,7 +2702,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:02.254703+00:00",
+    "cached_at": "2026-12-31T10:35:59.687418+00:00",
     "rows": 20,
     "type": "historical",
     "year": 2021
@@ -2711,7 +2711,7 @@
     "tournament_name": "Sentry Tournament of Champions",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:02.279069+00:00",
+    "cached_at": "2026-12-31T10:35:59.709344+00:00",
     "rows": 38,
     "type": "historical",
     "year": 2022
@@ -2720,7 +2720,7 @@
     "tournament_name": "Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:02.303946+00:00",
+    "cached_at": "2026-12-31T10:35:59.732854+00:00",
     "rows": 88,
     "type": "historical",
     "year": 2023
@@ -2729,7 +2729,7 @@
     "tournament_name": "The Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:02.329237+00:00",
+    "cached_at": "2026-12-31T10:35:59.755542+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -2738,7 +2738,7 @@
     "tournament_name": "Barracuda Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:02.354620+00:00",
+    "cached_at": "2026-12-31T10:35:59.777529+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2023
@@ -2747,7 +2747,7 @@
     "tournament_name": "WGC-HSBC CHAMPIONS",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:02.379567+00:00",
+    "cached_at": "2026-12-31T10:35:59.798969+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2018
@@ -2756,7 +2756,7 @@
     "tournament_name": "Sentry Tournament of Champions",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:02.403975+00:00",
+    "cached_at": "2026-12-31T10:35:59.820010+00:00",
     "rows": 34,
     "type": "historical",
     "year": 2018
@@ -2765,7 +2765,7 @@
     "tournament_name": "2018 Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:02.428908+00:00",
+    "cached_at": "2026-12-31T10:35:59.842588+00:00",
     "rows": 87,
     "type": "historical",
     "year": 2018
@@ -2774,7 +2774,7 @@
     "tournament_name": "The Players Championship",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:02.454316+00:00",
+    "cached_at": "2026-12-31T10:35:59.868217+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2018
@@ -2783,7 +2783,7 @@
     "tournament_name": "Valspar Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:02.480062+00:00",
+    "cached_at": "2026-12-31T10:35:59.912138+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2023
@@ -2792,7 +2792,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:02.538736+00:00",
+    "cached_at": "2026-12-31T10:35:59.980590+00:00",
     "rows": 50,
     "type": "historical",
     "year": 2023
@@ -2801,7 +2801,7 @@
     "tournament_name": "The Sentry",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.565084+00:00",
+    "cached_at": "2026-12-31T10:36:00.003214+00:00",
     "rows": 59,
     "type": "historical",
     "year": 2024
@@ -2810,7 +2810,7 @@
     "tournament_name": "AT&T Pebble Beach Pro-Am",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.590307+00:00",
+    "cached_at": "2026-12-31T10:36:00.027367+00:00",
     "rows": 80,
     "type": "historical",
     "year": 2024
@@ -2819,7 +2819,7 @@
     "tournament_name": "The Genesis Invitational",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.616510+00:00",
+    "cached_at": "2026-12-31T10:36:00.050778+00:00",
     "rows": 70,
     "type": "historical",
     "year": 2024
@@ -2828,7 +2828,7 @@
     "tournament_name": "Arnold Palmer Invitational pres. by Mastercard",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.643559+00:00",
+    "cached_at": "2026-12-31T10:36:00.075195+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2024
@@ -2837,7 +2837,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.670081+00:00",
+    "cached_at": "2026-12-31T10:36:00.098307+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2024
@@ -2846,7 +2846,7 @@
     "tournament_name": "Masters Tournament",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.700759+00:00",
+    "cached_at": "2026-12-31T10:36:00.120944+00:00",
     "rows": 89,
     "type": "historical",
     "year": 2024
@@ -2855,7 +2855,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.727558+00:00",
+    "cached_at": "2026-12-31T10:36:00.143713+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2024
@@ -2864,7 +2864,7 @@
     "tournament_name": "Corales Puntacana Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.752414+00:00",
+    "cached_at": "2026-12-31T10:36:00.165821+00:00",
     "rows": 69,
     "type": "historical",
     "year": 2024
@@ -2873,7 +2873,7 @@
     "tournament_name": "Wells Fargo Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.777387+00:00",
+    "cached_at": "2026-12-31T10:36:00.187671+00:00",
     "rows": 68,
     "type": "historical",
     "year": 2024
@@ -2882,7 +2882,7 @@
     "tournament_name": "Myrtle Beach Classic",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.802371+00:00",
+    "cached_at": "2026-12-31T10:36:00.209650+00:00",
     "rows": 68,
     "type": "historical",
     "year": 2024
@@ -2891,7 +2891,7 @@
     "tournament_name": "the Memorial Tournament pres. by Workday",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.827105+00:00",
+    "cached_at": "2026-12-31T10:36:00.232222+00:00",
     "rows": 73,
     "type": "historical",
     "year": 2024
@@ -2900,7 +2900,7 @@
     "tournament_name": "Travelers Championship",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:02.851884+00:00",
+    "cached_at": "2026-12-31T10:36:00.254463+00:00",
     "rows": 71,
     "type": "historical",
     "year": 2024
@@ -2909,7 +2909,7 @@
     "tournament_name": "WM Phoenix Open",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:02.877063+00:00",
+    "cached_at": "2026-12-31T10:36:00.276988+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2025
@@ -2918,7 +2918,7 @@
     "tournament_name": "Procore Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:02.904318+00:00",
+    "cached_at": "2026-12-31T10:36:00.301606+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2025
@@ -2927,7 +2927,7 @@
     "tournament_name": "Bank of Utah Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:02.930241+00:00",
+    "cached_at": "2026-12-31T10:36:00.324161+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2025
@@ -2936,7 +2936,7 @@
     "tournament_name": "World Wide Technology Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:02.955347+00:00",
+    "cached_at": "2026-12-31T10:36:00.345255+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2025
@@ -2945,7 +2945,7 @@
     "tournament_name": "Butterfield Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:02.980481+00:00",
+    "cached_at": "2026-12-31T10:36:00.365956+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2025
@@ -2954,7 +2954,7 @@
     "tournament_name": "The RSM Classic",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:03.005871+00:00",
+    "cached_at": "2026-12-31T10:36:00.386793+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2025
@@ -2963,7 +2963,7 @@
     "tournament_name": "The Honda Classic",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:03.031146+00:00",
+    "cached_at": "2026-12-31T10:36:00.409127+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2019
@@ -2972,7 +2972,7 @@
     "tournament_name": "John Deere Classic",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:03.056584+00:00",
+    "cached_at": "2026-12-31T10:36:00.432146+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2981,7 +2981,7 @@
     "tournament_name": "A Military Tribute at The Greenbrier",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:03.082062+00:00",
+    "cached_at": "2026-12-31T10:36:00.454226+00:00",
     "rows": 156,
     "type": "historical",
     "year": 2019
@@ -2990,7 +2990,7 @@
     "tournament_name": "Sentry Tournament of Champions",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:03.113176+00:00",
+    "cached_at": "2026-12-31T10:36:00.475307+00:00",
     "rows": 34,
     "type": "historical",
     "year": 2020
@@ -2999,7 +2999,7 @@
     "tournament_name": "ZOZO CHAMPIONSHIP",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:03.141136+00:00",
+    "cached_at": "2026-12-31T10:36:00.496914+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2021
@@ -3008,7 +3008,7 @@
     "tournament_name": "Sanderson Farms Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.172758+00:00",
+    "cached_at": "2026-12-31T10:36:00.519099+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2023
@@ -3017,7 +3017,7 @@
     "tournament_name": "World Wide Technology Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.198087+00:00",
+    "cached_at": "2026-12-31T10:36:00.541647+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2023
@@ -3026,7 +3026,7 @@
     "tournament_name": "Butterfield Bermuda Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.223269+00:00",
+    "cached_at": "2026-12-31T10:36:00.563354+00:00",
     "rows": 132,
     "type": "historical",
     "year": 2023
@@ -3035,7 +3035,7 @@
     "tournament_name": "PGA TOUR Q-School presented by Korn Ferry",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.248814+00:00",
+    "cached_at": "2026-12-31T10:36:00.584955+00:00",
     "rows": 165,
     "type": "historical",
     "year": 2023
@@ -3044,7 +3044,7 @@
     "tournament_name": "WGC-Mexico Championship",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:03.274507+00:00",
+    "cached_at": "2026-12-31T10:36:00.606675+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2020
@@ -3053,7 +3053,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:03.300709+00:00",
+    "cached_at": "2026-12-31T10:36:00.628694+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2020
@@ -3062,7 +3062,7 @@
     "tournament_name": "TOUR Championship",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.325783+00:00",
+    "cached_at": "2026-12-31T10:36:00.649175+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2023
@@ -3071,7 +3071,7 @@
     "tournament_name": "ZOZO CHAMPIONSHIP",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:03.353346+00:00",
+    "cached_at": "2026-12-31T10:36:00.670750+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2024
@@ -3080,7 +3080,7 @@
     "tournament_name": "Cognizant Classic in The Palm Beaches",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:03.378616+00:00",
+    "cached_at": "2026-12-31T10:36:00.692783+00:00",
     "rows": 144,
     "type": "historical",
     "year": 2025
@@ -3089,7 +3089,7 @@
     "tournament_name": "RBC Heritage",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.403508+00:00",
+    "cached_at": "2026-12-31T10:36:00.714563+00:00",
     "rows": 82,
     "type": "historical",
     "year": 2026
@@ -3098,7 +3098,7 @@
     "tournament_name": "Baycurrent Classic",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:03.428189+00:00",
+    "cached_at": "2026-12-31T10:36:00.736599+00:00",
     "rows": 78,
     "type": "historical",
     "year": 2025
@@ -3107,7 +3107,7 @@
     "tournament_name": "Arnold Palmer Invitational pres. by Mastercard",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.452936+00:00",
+    "cached_at": "2026-12-31T10:36:00.758622+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -3116,7 +3116,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.477579+00:00",
+    "cached_at": "2026-12-31T10:36:00.780149+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -3125,7 +3125,7 @@
     "tournament_name": "Cadillac Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.502997+00:00",
+    "cached_at": "2026-12-31T10:36:00.801261+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -3134,7 +3134,7 @@
     "tournament_name": "Truist Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.527819+00:00",
+    "cached_at": "2026-12-31T10:36:00.822869+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -3143,7 +3143,7 @@
     "tournament_name": "ONEflight Myrtle Beach Classic",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.552419+00:00",
+    "cached_at": "2026-12-31T10:36:00.844389+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -3152,7 +3152,7 @@
     "tournament_name": "TOUR Championship",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.576969+00:00",
+    "cached_at": "2026-12-31T10:36:00.868875+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2026
@@ -3161,7 +3161,7 @@
     "tournament_name": "Baycurrent Classic",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.601626+00:00",
+    "cached_at": "2026-12-31T10:36:00.890622+00:00",
     "rows": 72,
     "type": "historical",
     "year": 2026
@@ -3170,7 +3170,7 @@
     "tournament_name": "PGA TOUR Q-School presented by Korn Ferry",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:03.626701+00:00",
+    "cached_at": "2026-12-31T10:36:00.912753+00:00",
     "rows": 170,
     "type": "historical",
     "year": 2024
@@ -3179,7 +3179,7 @@
     "tournament_name": "Arnold Palmer Invitational pres. by Mastercard",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.651605+00:00",
+    "cached_at": "2026-12-31T10:36:00.934516+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2023
@@ -3188,7 +3188,7 @@
     "tournament_name": "Puerto Rico Open",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.676409+00:00",
+    "cached_at": "2026-12-31T10:36:00.956443+00:00",
     "rows": 120,
     "type": "historical",
     "year": 2023
@@ -3197,7 +3197,7 @@
     "tournament_name": "BMW Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:03.700929+00:00",
+    "cached_at": "2026-12-31T10:36:00.978021+00:00",
     "rows": 49,
     "type": "historical",
     "year": 2025
@@ -3206,7 +3206,7 @@
     "tournament_name": "TOUR Championship",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:03.725637+00:00",
+    "cached_at": "2026-12-31T10:36:00.999405+00:00",
     "rows": 30,
     "type": "historical",
     "year": 2025
@@ -3215,7 +3215,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:03.749994+00:00",
+    "cached_at": "2026-12-31T10:36:01.020699+00:00",
     "rows": 20,
     "type": "historical",
     "year": 2026
@@ -3224,7 +3224,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:03.774353+00:00",
+    "cached_at": "2026-12-31T10:36:01.056487+00:00",
     "rows": 18,
     "type": "historical",
     "year": 2018
@@ -3233,7 +3233,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:03.799073+00:00",
+    "cached_at": "2026-12-31T10:36:01.077681+00:00",
     "rows": 20,
     "type": "historical",
     "year": 2022
@@ -3242,7 +3242,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:03.823585+00:00",
+    "cached_at": "2026-12-31T10:36:01.098736+00:00",
     "rows": 20,
     "type": "historical",
     "year": 2023
@@ -3251,7 +3251,7 @@
     "tournament_name": "The Match",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:03.847581+00:00",
+    "cached_at": "2026-12-31T10:36:01.119889+00:00",
     "rows": 3,
     "type": "historical",
     "year": 2021
@@ -3260,7 +3260,7 @@
     "tournament_name": "Hero World Challenge",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:03.871701+00:00",
+    "cached_at": "2026-12-31T10:36:01.141672+00:00",
     "rows": 18,
     "type": "historical",
     "year": 2019
@@ -3269,7 +3269,7 @@
     "tournament_name": "Ryder Cup",
     "tournament_id": null,
     "tournament_date": "2018-01-01",
-    "cached_at": "2026-12-30T10:45:03.895229+00:00",
+    "cached_at": "2026-12-31T10:36:01.163789+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2018
@@ -3278,7 +3278,7 @@
     "tournament_name": "Presidents Cup",
     "tournament_id": null,
     "tournament_date": "2019-01-01",
-    "cached_at": "2026-12-30T10:45:03.918819+00:00",
+    "cached_at": "2026-12-31T10:36:01.185305+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2019
@@ -3287,7 +3287,7 @@
     "tournament_name": "The Match: Champions for Charity",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:03.942459+00:00",
+    "cached_at": "2026-12-31T10:36:01.207107+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2020
@@ -3296,7 +3296,7 @@
     "tournament_name": "The Match: Champions for Change",
     "tournament_id": null,
     "tournament_date": "2020-01-01",
-    "cached_at": "2026-12-30T10:45:03.966511+00:00",
+    "cached_at": "2026-12-31T10:36:01.228783+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2020
@@ -3305,7 +3305,7 @@
     "tournament_name": "Ryder Cup",
     "tournament_id": null,
     "tournament_date": "2021-01-01",
-    "cached_at": "2026-12-30T10:45:03.993381+00:00",
+    "cached_at": "2026-12-31T10:36:01.250293+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2021
@@ -3314,7 +3314,7 @@
     "tournament_name": "Zurich Classic of New Orleans",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:04.017001+00:00",
+    "cached_at": "2026-12-31T10:36:01.271671+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2022
@@ -3323,7 +3323,7 @@
     "tournament_name": "The Match",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:04.041027+00:00",
+    "cached_at": "2026-12-31T10:36:01.293749+00:00",
     "rows": 2,
     "type": "historical",
     "year": 2022
@@ -3332,7 +3332,7 @@
     "tournament_name": "the Memorial Tournament pres. by Workday",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:04.064685+00:00",
+    "cached_at": "2026-12-31T10:36:01.314719+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2022
@@ -3341,7 +3341,7 @@
     "tournament_name": "Presidents Cup",
     "tournament_id": null,
     "tournament_date": "2022-01-01",
-    "cached_at": "2026-12-30T10:45:04.090289+00:00",
+    "cached_at": "2026-12-31T10:36:01.336185+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2022
@@ -3350,7 +3350,7 @@
     "tournament_name": "Zurich Classic of New Orleans",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:04.114206+00:00",
+    "cached_at": "2026-12-31T10:36:01.358063+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2023
@@ -3359,7 +3359,7 @@
     "tournament_name": "Ryder Cup",
     "tournament_id": null,
     "tournament_date": "2023-01-01",
-    "cached_at": "2026-12-30T10:45:04.138127+00:00",
+    "cached_at": "2026-12-31T10:36:01.379539+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2023
@@ -3368,7 +3368,7 @@
     "tournament_name": "Presidents Cup",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:04.162030+00:00",
+    "cached_at": "2026-12-31T10:36:01.400163+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2024
@@ -3377,7 +3377,7 @@
     "tournament_name": "Crypto.com Showdown",
     "tournament_id": null,
     "tournament_date": "2024-01-01",
-    "cached_at": "2026-12-30T10:45:04.189053+00:00",
+    "cached_at": "2026-12-31T10:36:01.421146+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2024
@@ -3386,7 +3386,7 @@
     "tournament_name": "Zurich Classic of New Orleans",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:04.213146+00:00",
+    "cached_at": "2026-12-31T10:36:01.442967+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2025
@@ -3395,7 +3395,7 @@
     "tournament_name": "Ryder Cup",
     "tournament_id": null,
     "tournament_date": "2025-01-01",
-    "cached_at": "2026-12-30T10:45:04.238231+00:00",
+    "cached_at": "2026-12-31T10:36:01.464435+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2025
@@ -3404,7 +3404,7 @@
     "tournament_name": "Zurich Classic of New Orleans",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:04.262272+00:00",
+    "cached_at": "2026-12-31T10:36:01.485297+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2026
@@ -3413,7 +3413,7 @@
     "tournament_name": "Presidents Cup",
     "tournament_id": null,
     "tournament_date": "2026-01-01",
-    "cached_at": "2026-12-30T10:45:04.286479+00:00",
+    "cached_at": "2026-12-31T10:36:01.507271+00:00",
     "rows": 1,
     "type": "historical",
     "year": 2026
@@ -3422,7 +3422,7 @@
     "tournament_name": "Texas Children's Houston Open",
     "tournament_id": "401916381",
     "tournament_date": "2027-03-25T04:00:00+00:00",
-    "cached_at": "2026-12-30T10:44:54.846242+00:00",
+    "cached_at": "2026-12-31T10:35:53.079320+00:00",
     "rows": 156,
     "type": "upcoming"
   }
