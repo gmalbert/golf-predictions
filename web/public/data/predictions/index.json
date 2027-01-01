@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:36:17.773799+00:00",
+  "generated_at": "2027-01-01T11:06:14.629453+00:00",
   "historical": [
     {
       "key": "3m_open_2026",
@@ -2717,6 +2717,17 @@
       "id": "401916381",
       "date": "2027-03-25T04:00:00+00:00",
       "dateLabel": "Mar 25, 2027",
+      "hasOdds": false,
+      "fieldSize": 156,
+      "activeFallback": false
+    },
+    {
+      "key": "401916382",
+      "display": "Valero Texas Open - Apr 01, 2027",
+      "name": "Valero Texas Open",
+      "id": "401916382",
+      "date": "2027-04-01T04:00:00+00:00",
+      "dateLabel": "Apr 01, 2027",
       "hasOdds": false,
       "fieldSize": 156,
       "activeFallback": false
